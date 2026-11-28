@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T12:11:29+00:00",
+  "checked_at": "2026-11-28T19:57:13+00:00",
   "sources": [
     {
       "id": "remoteok",
@@ -9,12 +9,12 @@
     {
       "id": "arbeitnow",
       "items": 300,
-      "new_candidates": 0
+      "new_candidates": 1
     },
     {
       "id": "startup",
       "items": 50,
-      "new_candidates": 0
+      "new_candidates": 1
     },
     {
       "id": "remotive",
@@ -23,12 +23,13 @@
     },
     {
       "id": "news_fellowships",
-      "items": 10,
+      "items": 9,
       "new_candidates": 0
     },
     {
       "id": "news_paid_training",
-      "error": "FetchError"
+      "items": 34,
+      "new_candidates": 0
     },
     {
       "id": "news_ai_tasks",
@@ -37,17 +38,17 @@
     },
     {
       "id": "news_hackathons",
-      "items": 61,
+      "items": 62,
       "new_candidates": 0
     },
     {
       "id": "news_grants",
-      "items": 33,
+      "items": 70,
       "new_candidates": 0
     },
     {
       "id": "news_bounties",
-      "items": 28,
+      "items": 30,
       "new_candidates": 0
     },
     {
@@ -63,7 +64,7 @@
     {
       "id": "jobicy",
       "items": 100,
-      "new_candidates": 0
+      "new_candidates": 4
     },
     {
       "id": "hn_ai",
@@ -82,12 +83,12 @@
     },
     {
       "id": "social_youtube",
-      "items": 98,
+      "items": 99,
       "new_candidates": 0
     },
     {
       "id": "social_x",
-      "items": 100,
+      "items": 53,
       "new_candidates": 0
     },
     {
@@ -198,104 +199,103 @@
   ],
   "selected": [
     {
-      "source": "Stripe careers (direct)",
-      "source_id": "direct_stripe",
-      "kind": "greenhouse",
-      "title": "Engineering Manager, Terminal Enterprise Features",
-      "url": "https://stripe.com/jobs/search?gh_jid=8311735",
-      "location": "Toronto",
-      "company": "Stripe",
-      "published": null,
-      "salary": "",
-      "remote": false,
+      "source": "Jobicy",
+      "source_id": "jobicy",
+      "kind": "jobicy",
+      "title": "Senior/Staff Software Engineer, Data Pipeline",
+      "url": "https://jobicy.com/jobs/164676-senior-staff-software-engineer-data-pipeline",
+      "location": "Europe",
+      "company": "Bloomreach",
+      "published": 1795876881.0,
+      "salary": "39700–49500 EUR / yearly",
+      "remote": true,
       "discovery_only": false,
-      "relocation_employer": true,
+      "relocation_employer": false,
       "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Toronto — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793289070.0663292,
+      "score": 10,
+      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1795895833.0752656,
       "category": "job"
     },
     {
-      "source": "Datadog careers (direct)",
-      "source_id": "direct_datadog",
-      "kind": "greenhouse",
-      "title": "Manager I, Engineering - Agent Data Plane",
-      "url": "https://careers.datadoghq.com/detail/8333737?gh_jid=8333737",
-      "location": "Madrid, Spain",
-      "company": "Datadog",
-      "published": null,
-      "salary": "",
-      "remote": false,
+      "source": "Jobicy",
+      "source_id": "jobicy",
+      "kind": "jobicy",
+      "title": "Senior Application Security Engineer",
+      "url": "https://jobicy.com/jobs/164672-senior-application-security-engineer-5",
+      "location": "EMEA, LATAM, Canada, USA",
+      "company": "RevenueCat",
+      "published": 1795876849.0,
+      "salary": "230000–230000 USD / yearly",
+      "remote": true,
       "discovery_only": false,
-      "relocation_employer": true,
+      "relocation_employer": false,
       "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Madrid, Spain — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793289070.0663292,
+      "score": 10,
+      "region": "Kaugtöö: EMEA, LATAM, Canada, USA — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1795895833.0752656,
       "category": "job"
     },
     {
-      "source": "Anthropic careers (direct)",
-      "source_id": "direct_anthropic",
-      "kind": "greenhouse",
-      "title": "Senior Engineer, Bioinformatics",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5467083008",
-      "location": "San Francisco, CA",
-      "company": "Anthropic",
-      "published": null,
-      "salary": "",
-      "remote": false,
+      "source": "Jobicy",
+      "source_id": "jobicy",
+      "kind": "jobicy",
+      "title": "Staff Developer Relations Engineer",
+      "url": "https://jobicy.com/jobs/164665-staff-developer-relations-engineer",
+      "location": "Europe, USA",
+      "company": "Chainguard",
+      "published": 1795871650.0,
+      "salary": "151000–178000 USD / yearly",
+      "remote": true,
       "discovery_only": false,
-      "relocation_employer": true,
+      "relocation_employer": false,
       "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco, CA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793306469.32119,
+      "score": 10,
+      "region": "Kaugtöö: Europe, USA — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1795895833.0752656,
       "category": "job"
     },
     {
-      "source": "Anthropic careers (direct)",
-      "source_id": "direct_anthropic",
-      "kind": "greenhouse",
-      "title": "Staff / Senior Data Center Security Engineer",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5419154008",
-      "location": "Remote-Friendly (Travel Required) | San Francisco, CA",
-      "company": "Anthropic",
-      "published": null,
+      "source": "Arbeitnow",
+      "source_id": "arbeitnow",
+      "kind": "arbeitnow",
+      "title": "Solutions Engineer: ERP Integrations Expert (d/f/m)",
+      "url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-solutions-engineer-erp-integrations-expert-149931",
+      "location": "🇪🇺 Europe (remote)",
+      "company": "Luminovo GmbH",
+      "published": 1795891219.0,
       "salary": "",
       "remote": false,
       "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "relocation_employer": false,
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Remote-Friendly (Travel Required) | San Francisco, CA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793306469.32119,
+      "score": 8,
+      "region": "Kaugtöö: 🇪🇺 Europe (remote) — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1795895833.0752656,
       "category": "job"
     },
     {
-      "source": "OpenAI careers (direct)",
-      "source_id": "direct_openai",
-      "kind": "ashby",
-      "title": "Research Scientist / Research Engineer - Web Understanding and Structured Retrieval, Search",
-      "url": "https://jobs.ashbyhq.com/openai/1441816f-6429-426e-8f6d-8e5930a818f9",
-      "location": "San Francisco",
-      "company": "OpenAI",
-      "published": null,
+      "source": "Jobicy",
+      "source_id": "jobicy",
+      "kind": "jobicy",
+      "title": "NOC Engineer",
+      "url": "https://jobicy.com/jobs/164673-noc-engineer",
+      "location": "EMEA",
+      "company": "Consensys",
+      "published": 1795876851.0,
       "salary": "",
-      "remote": false,
+      "remote": true,
       "discovery_only": false,
-      "relocation_employer": true,
+      "relocation_employer": false,
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793306469.32119,
+      "score": 8,
+      "region": "Kaugtöö: EMEA — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1795895833.0752656,
       "category": "job"
     }
   ],
-  "queued_candidates": 394
+  "queued_candidates": 395
 }
