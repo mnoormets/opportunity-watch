@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T19:57:13+00:00",
+  "checked_at": "2026-11-29T01:02:02+00:00",
   "sources": [
     {
       "id": "remoteok",
@@ -9,21 +9,16 @@
     {
       "id": "arbeitnow",
       "items": 300,
-      "new_candidates": 1
+      "new_candidates": 0
     },
     {
       "id": "startup",
       "items": 50,
-      "new_candidates": 1
-    },
-    {
-      "id": "remotive",
-      "items": 16,
       "new_candidates": 0
     },
     {
       "id": "news_fellowships",
-      "items": 9,
+      "items": 10,
       "new_candidates": 0
     },
     {
@@ -33,22 +28,22 @@
     },
     {
       "id": "news_ai_tasks",
-      "items": 5,
+      "items": 4,
       "new_candidates": 0
     },
     {
       "id": "news_hackathons",
-      "items": 62,
+      "items": 29,
       "new_candidates": 0
     },
     {
       "id": "news_grants",
-      "items": 70,
+      "items": 71,
       "new_candidates": 0
     },
     {
       "id": "news_bounties",
-      "items": 30,
+      "items": 55,
       "new_candidates": 0
     },
     {
@@ -64,7 +59,7 @@
     {
       "id": "jobicy",
       "items": 100,
-      "new_candidates": 4
+      "new_candidates": 0
     },
     {
       "id": "hn_ai",
@@ -82,33 +77,13 @@
       "new_candidates": 0
     },
     {
-      "id": "social_youtube",
-      "items": 99,
-      "new_candidates": 0
-    },
-    {
-      "id": "social_x",
-      "items": 53,
-      "new_candidates": 0
-    },
-    {
-      "id": "social_tiktok",
-      "items": 100,
-      "new_candidates": 0
-    },
-    {
       "id": "news_corps",
       "items": 2,
       "new_candidates": 0
     },
     {
-      "id": "news_clients",
-      "items": 1,
-      "new_candidates": 0
-    },
-    {
       "id": "direct_seb",
-      "items": 161,
+      "items": 160,
       "new_candidates": 0
     },
     {
@@ -199,103 +174,103 @@
   ],
   "selected": [
     {
-      "source": "Jobicy",
-      "source_id": "jobicy",
-      "kind": "jobicy",
-      "title": "Senior/Staff Software Engineer, Data Pipeline",
-      "url": "https://jobicy.com/jobs/164676-senior-staff-software-engineer-data-pipeline",
-      "location": "Europe",
-      "company": "Bloomreach",
-      "published": 1795876881.0,
-      "salary": "39700–49500 EUR / yearly",
+      "source": "Startup Jobs",
+      "source_id": "startup",
+      "kind": "rss_jobs",
+      "title": "Senior Engineering Manager at Gradle Inc.",
+      "url": "https://startup.jobs/senior-engineering-manager-gradle-inc-10901631",
+      "location": "",
+      "company": "",
+      "published": 1795790205.0,
+      "salary": "",
       "remote": true,
       "discovery_only": false,
       "relocation_employer": false,
       "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 10,
-      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "score": 8,
+      "region": "Kaugtöö Eestist — kuulutuses ülemaailmne või Eestit hõlmav piirkond",
       "found_at": 1795895833.0752656,
       "category": "job"
     },
     {
-      "source": "Jobicy",
-      "source_id": "jobicy",
-      "kind": "jobicy",
-      "title": "Senior Application Security Engineer",
-      "url": "https://jobicy.com/jobs/164672-senior-application-security-engineer-5",
-      "location": "EMEA, LATAM, Canada, USA",
-      "company": "RevenueCat",
-      "published": 1795876849.0,
-      "salary": "230000–230000 USD / yearly",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": false,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 10,
-      "region": "Kaugtöö: EMEA, LATAM, Canada, USA — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1795895833.0752656,
-      "category": "job"
-    },
-    {
-      "source": "Jobicy",
-      "source_id": "jobicy",
-      "kind": "jobicy",
-      "title": "Staff Developer Relations Engineer",
-      "url": "https://jobicy.com/jobs/164665-staff-developer-relations-engineer",
-      "location": "Europe, USA",
-      "company": "Chainguard",
-      "published": 1795871650.0,
-      "salary": "151000–178000 USD / yearly",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": false,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 10,
-      "region": "Kaugtöö: Europe, USA — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1795895833.0752656,
-      "category": "job"
-    },
-    {
-      "source": "Arbeitnow",
-      "source_id": "arbeitnow",
-      "kind": "arbeitnow",
-      "title": "Solutions Engineer: ERP Integrations Expert (d/f/m)",
-      "url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-solutions-engineer-erp-integrations-expert-149931",
-      "location": "🇪🇺 Europe (remote)",
-      "company": "Luminovo GmbH",
-      "published": 1795891219.0,
+      "source": "SEB careers (direct)",
+      "source_id": "direct_seb",
+      "kind": "lever",
+      "title": "Cloud Engineer | SEB, Solna",
+      "url": "https://jobs.eu.lever.co/seb/ded58586-67f3-487e-818e-b5eb6c9d4419",
+      "location": "Solna",
+      "company": "SEB",
+      "published": null,
       "salary": "",
       "remote": false,
       "discovery_only": false,
-      "relocation_employer": false,
+      "relocation_employer": true,
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 8,
-      "region": "Kaugtöö: 🇪🇺 Europe (remote) — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1795895833.0752656,
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: Solna — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793363929.575921,
       "category": "job"
     },
     {
-      "source": "Jobicy",
-      "source_id": "jobicy",
-      "kind": "jobicy",
-      "title": "NOC Engineer",
-      "url": "https://jobicy.com/jobs/164673-noc-engineer",
-      "location": "EMEA",
-      "company": "Consensys",
-      "published": 1795876851.0,
+      "source": "Stripe careers (direct)",
+      "source_id": "direct_stripe",
+      "kind": "greenhouse",
+      "title": "Marketing Operations Program Manager",
+      "url": "https://stripe.com/jobs/search?gh_jid=8283786",
+      "location": "US Remote",
+      "company": "Stripe",
+      "published": null,
       "salary": "",
-      "remote": true,
+      "remote": false,
       "discovery_only": false,
-      "relocation_employer": false,
+      "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 8,
-      "region": "Kaugtöö: EMEA — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1795895833.0752656,
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: US Remote — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793363929.575921,
+      "category": "job"
+    },
+    {
+      "source": "SEB careers (direct)",
+      "source_id": "direct_seb",
+      "kind": "lever",
+      "title": "Performance Marketing Specialist | SEB Stockholm",
+      "url": "https://jobs.eu.lever.co/seb/38a73f28-d106-4bdd-86d3-4e44d542cd34",
+      "location": "Stockholm",
+      "company": "SEB",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: Stockholm — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793383866.3706496,
+      "category": "job"
+    },
+    {
+      "source": "Anthropic careers (direct)",
+      "source_id": "direct_anthropic",
+      "kind": "greenhouse",
+      "title": "Content Strategy Lead, Executive Programs",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468266008",
+      "location": "San Francisco, CA | New York City, NY",
+      "company": "Anthropic",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793383866.3706496,
       "category": "job"
     }
   ],
-  "queued_candidates": 395
+  "queued_candidates": 386
 }
