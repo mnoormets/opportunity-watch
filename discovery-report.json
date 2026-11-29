@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T08:34:27+00:00",
+  "checked_at": "2026-11-29T17:09:02+00:00",
   "sources": [
     {
       "id": "remoteok",
@@ -23,12 +23,12 @@
     },
     {
       "id": "news_fellowships",
-      "items": 8,
+      "items": 9,
       "new_candidates": 0
     },
     {
       "id": "news_paid_training",
-      "items": 46,
+      "items": 44,
       "new_candidates": 0
     },
     {
@@ -38,17 +38,16 @@
     },
     {
       "id": "news_hackathons",
-      "items": 29,
-      "new_candidates": 0
-    },
-    {
-      "id": "news_grants",
       "items": 32,
       "new_candidates": 0
     },
     {
+      "id": "news_grants",
+      "error": "FetchError"
+    },
+    {
       "id": "news_bounties",
-      "items": 53,
+      "items": 52,
       "new_candidates": 0
     },
     {
@@ -64,7 +63,7 @@
     {
       "id": "jobicy",
       "items": 100,
-      "new_candidates": 0
+      "new_candidates": 1
     },
     {
       "id": "hn_ai",
@@ -83,7 +82,7 @@
     },
     {
       "id": "social_youtube",
-      "items": 100,
+      "items": 97,
       "new_candidates": 0
     },
     {
@@ -108,7 +107,7 @@
     },
     {
       "id": "direct_seb",
-      "items": 160,
+      "items": 162,
       "new_candidates": 0
     },
     {
@@ -199,92 +198,32 @@
   ],
   "selected": [
     {
-      "source": "Anthropic careers (direct)",
-      "source_id": "direct_anthropic",
-      "kind": "greenhouse",
-      "title": "Data Center Electrical Engineer – Design",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468392008",
-      "location": "Remote-Friendly, United States",
-      "company": "Anthropic",
-      "published": null,
+      "source": "Jobicy",
+      "source_id": "jobicy",
+      "kind": "jobicy",
+      "title": "Senior Technical Product Manager - AI Compute Platform",
+      "url": "https://jobicy.com/jobs/164847-senior-technical-product-manager-ai-compute-platform-2",
+      "location": "Europe",
+      "company": "Nebius",
+      "published": 1795944630.0,
       "salary": "",
-      "remote": false,
+      "remote": true,
       "discovery_only": false,
-      "relocation_employer": true,
+      "relocation_employer": false,
       "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Remote-Friendly, United States — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793383866.3706496,
-      "category": "job"
-    },
-    {
-      "source": "Anthropic careers (direct)",
-      "source_id": "direct_anthropic",
-      "kind": "greenhouse",
-      "title": "Data Center Power Generation and Microgrids Engineer",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468374008",
-      "location": "Remote-Friendly, United States",
-      "company": "Anthropic",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Remote-Friendly, United States — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793383866.3706496,
-      "category": "job"
-    },
-    {
-      "source": "Anthropic careers (direct)",
-      "source_id": "direct_anthropic",
-      "kind": "greenhouse",
-      "title": "Data Center Substation, Protection & Automation Engineer",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468380008",
-      "location": "Remote-Friendly, United States",
-      "company": "Anthropic",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Remote-Friendly, United States — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793383866.3706496,
-      "category": "job"
-    },
-    {
-      "source": "OpenAI careers (direct)",
-      "source_id": "direct_openai",
-      "kind": "ashby",
-      "title": "Applied AI Delivery Lead - London",
-      "url": "https://jobs.ashbyhq.com/openai/ec0aa7c7-8995-4e01-9939-594a94549f85",
-      "location": "London, UK",
-      "company": "OpenAI",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: London, UK — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793383866.3706496,
+      "score": 8,
+      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1795972142.281547,
       "category": "job"
     },
     {
       "source": "Stripe careers (direct)",
       "source_id": "direct_stripe",
       "kind": "greenhouse",
-      "title": "Blockchain Security Engineer, Bridge",
-      "url": "https://stripe.com/jobs/search?gh_jid=8336819",
-      "location": "Luxembourg",
+      "title": "Engineering Manager, Commerce Systems",
+      "url": "https://stripe.com/jobs/search?gh_jid=8330131",
+      "location": "N/A",
       "company": "Stripe",
       "published": null,
       "salary": "",
@@ -294,10 +233,70 @@
       "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
-      "region": "Kolimine pärast pakkumist: Luxembourg — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "region": "Kolimine pärast pakkumist: N/A — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793383866.3706496,
+      "category": "job"
+    },
+    {
+      "source": "Stripe careers (direct)",
+      "source_id": "direct_stripe",
+      "kind": "greenhouse",
+      "title": "Software Engineer, Secure Devices",
+      "url": "https://stripe.com/jobs/search?gh_jid=7982720",
+      "location": "New York, New York",
+      "company": "Stripe",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: New York, New York — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793383866.3706496,
+      "category": "job"
+    },
+    {
+      "source": "Stripe careers (direct)",
+      "source_id": "direct_stripe",
+      "kind": "greenhouse",
+      "title": "Staff Full Stack Software Engineer, Link - Consumer Preference",
+      "url": "https://stripe.com/jobs/search?gh_jid=8257354",
+      "location": "San Francisco, NYC, Seattle",
+      "company": "Stripe",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: San Francisco, NYC, Seattle — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793383866.3706496,
+      "category": "job"
+    },
+    {
+      "source": "Datadog careers (direct)",
+      "source_id": "direct_datadog",
+      "kind": "greenhouse",
+      "title": "Senior Product Manager, Chat, Video, and Collaboration Integrations",
+      "url": "https://careers.datadoghq.com/detail/8335047?gh_jid=8335047",
+      "location": "New York, New York, USA",
+      "company": "Datadog",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: New York, New York, USA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
       "found_at": 1793383866.3706496,
       "category": "job"
     }
   ],
-  "queued_candidates": 381
+  "queued_candidates": 377
 }
