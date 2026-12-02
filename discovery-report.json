@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T05:51:52+00:00",
+  "checked_at": "2026-12-02T00:28:42+00:00",
   "sources": [
     {
       "id": "remoteok",
@@ -18,27 +18,27 @@
     },
     {
       "id": "remotive",
-      "items": 15,
+      "items": 16,
       "new_candidates": 0
     },
     {
       "id": "news_fellowships",
-      "items": 5,
+      "items": 6,
       "new_candidates": 0
     },
     {
       "id": "news_paid_training",
-      "items": 36,
+      "items": 38,
       "new_candidates": 0
     },
     {
       "id": "news_ai_tasks",
-      "items": 5,
+      "items": 6,
       "new_candidates": 0
     },
     {
       "id": "news_hackathons",
-      "items": 30,
+      "items": 22,
       "new_candidates": 0
     },
     {
@@ -48,7 +48,7 @@
     },
     {
       "id": "news_bounties",
-      "items": 28,
+      "items": 30,
       "new_candidates": 0
     },
     {
@@ -68,12 +68,12 @@
     },
     {
       "id": "hn_ai",
-      "items": 0,
+      "items": 14,
       "new_candidates": 0
     },
     {
       "id": "hn_ml",
-      "items": 0,
+      "items": 4,
       "new_candidates": 0
     },
     {
@@ -83,12 +83,12 @@
     },
     {
       "id": "social_youtube",
-      "items": 100,
+      "items": 96,
       "new_candidates": 0
     },
     {
       "id": "social_x",
-      "items": 100,
+      "items": 68,
       "new_candidates": 0
     },
     {
@@ -98,7 +98,7 @@
     },
     {
       "id": "news_corps",
-      "items": 2,
+      "items": 4,
       "new_candidates": 0
     },
     {
@@ -108,12 +108,12 @@
     },
     {
       "id": "direct_seb",
-      "items": 142,
-      "new_candidates": 1
+      "items": 145,
+      "new_candidates": 2
     },
     {
       "id": "direct_welo",
-      "items": 476,
+      "items": 467,
       "new_candidates": 0
     },
     {
@@ -128,33 +128,33 @@
     },
     {
       "id": "direct_anthropic",
-      "items": 629,
-      "new_candidates": 1
+      "items": 635,
+      "new_candidates": 4
     },
     {
       "id": "direct_openai",
-      "items": 864,
+      "items": 865,
       "new_candidates": 1
     },
     {
       "id": "direct_stripe",
-      "items": 768,
+      "items": 764,
       "new_candidates": 1
     },
     {
       "id": "direct_datadog",
-      "items": 391,
-      "new_candidates": 0
+      "items": 388,
+      "new_candidates": 1
     },
     {
       "id": "direct_hpiq",
       "items": 27,
-      "new_candidates": 1
+      "new_candidates": 0
     },
     {
       "id": "direct_roblox",
-      "items": 260,
-      "new_candidates": 0
+      "items": 262,
+      "new_candidates": 1
     },
     {
       "id": "direct_gitlab",
@@ -163,12 +163,12 @@
     },
     {
       "id": "direct_cohere",
-      "items": 118,
+      "items": 119,
       "new_candidates": 0
     },
     {
       "id": "direct_n8n",
-      "items": 83,
+      "items": 87,
       "new_candidates": 0
     },
     {
@@ -199,13 +199,13 @@
   ],
   "selected": [
     {
-      "source": "Stripe careers (direct)",
-      "source_id": "direct_stripe",
-      "kind": "greenhouse",
-      "title": "Engineering Manager, Infrastructure (Privy)",
-      "url": "https://stripe.com/jobs/search?gh_jid=8346417",
-      "location": "NYC-Privy",
-      "company": "Stripe",
+      "source": "Cohere careers (direct)",
+      "source_id": "direct_cohere",
+      "kind": "ashby",
+      "title": "Senior Security Operations Engineer",
+      "url": "https://jobs.ashbyhq.com/cohere/1a765f7b-ba66-43b1-8b17-86467a897ac4",
+      "location": "United States",
+      "company": "Cohere",
       "published": null,
       "salary": "",
       "remote": false,
@@ -214,90 +214,86 @@
       "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
-      "region": "Kolimine pärast pakkumist: NYC-Privy — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "region": "Kolimine pärast pakkumist: United States — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
       "found_at": 1793662820.0158765,
       "category": "job"
     },
     {
-      "source": "Datadog careers (direct)",
-      "source_id": "direct_datadog",
-      "kind": "greenhouse",
-      "title": "Regional Manager, Sales Engineering - Key Accounts (West)",
-      "url": "https://careers.datadoghq.com/detail/8231877?gh_jid=8231877",
-      "location": "California, USA, Remote; Washington, USA, Remote",
-      "company": "Datadog",
+      "source": "OpenAI careers (direct)",
+      "source_id": "direct_openai",
+      "kind": "ashby",
+      "title": "EDA Cloud & Developer Infrastructure Engineer",
+      "url": "https://jobs.ashbyhq.com/openai/4f2d9849-ad00-48d5-a22f-0cb943723999",
+      "location": "San Francisco",
+      "company": "OpenAI",
       "published": null,
       "salary": "",
-      "remote": false,
+      "remote": true,
       "discovery_only": false,
       "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
-      "region": "Kolimine pärast pakkumist: California, USA, Remote; Washington, USA, Remote — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793662820.0158765,
+      "region": "Kolimine pärast pakkumist: San Francisco — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793678477.479024,
       "category": "job"
     },
     {
-      "source": "Datadog careers (direct)",
-      "source_id": "direct_datadog",
-      "kind": "greenhouse",
-      "title": "Video Script Writer",
-      "url": "https://careers.datadoghq.com/detail/8346246?gh_jid=8346246",
-      "location": "New York, New York, USA",
-      "company": "Datadog",
+      "source": "SEB careers (direct)",
+      "source_id": "direct_seb",
+      "kind": "lever",
+      "title": "Business Developer /Analyst (Biznesa attīstības speciālists/-e / analītiķis/-e) | SEB, Riga",
+      "url": "https://jobs.eu.lever.co/seb/e5488947-6c31-442d-9a9b-824fbf58f393",
+      "location": "Rīga",
+      "company": "SEB",
       "published": null,
       "salary": "",
       "remote": false,
       "discovery_only": false,
       "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
-      "region": "Kolimine pärast pakkumist: New York, New York, USA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793662820.0158765,
+      "region": "Kolimine pärast pakkumist: Rīga — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793706398.1219654,
       "category": "job"
     },
     {
-      "source": "Roblox careers (direct)",
-      "source_id": "direct_roblox",
-      "kind": "greenhouse",
-      "title": "Senior Machine Learning Engineer - Economy ML",
-      "url": "https://careers.roblox.com/jobs/7729109?gh_jid=7729109",
-      "location": "San Mateo, CA, United States",
-      "company": "Roblox",
+      "source": "SEB careers (direct)",
+      "source_id": "direct_seb",
+      "kind": "lever",
+      "title": "Business Developer /Analyst in Mobile Business Application Team | SEB, Vilnius",
+      "url": "https://jobs.eu.lever.co/seb/0257b833-eef6-4aff-a0b5-25db37186135",
+      "location": "Vilnius",
+      "company": "SEB",
       "published": null,
       "salary": "",
       "remote": false,
       "discovery_only": false,
       "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
-      "region": "Kolimine pärast pakkumist: San Mateo, CA, United States — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793662820.0158765,
+      "region": "Kolimine pärast pakkumist: Vilnius — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793706398.1219654,
       "category": "job"
     },
     {
-      "source": "Roblox careers (direct)",
-      "source_id": "direct_roblox",
-      "kind": "greenhouse",
-      "title": "Senior Software Engineer (Machine Learning) - Economy ML",
-      "url": "https://careers.roblox.com/jobs/8275414?gh_jid=8275414",
-      "location": "San Mateo, CA, United States",
-      "company": "Roblox",
+      "source": "SEB careers (direct)",
+      "source_id": "direct_seb",
+      "kind": "lever",
+      "title": "Finance Developer (Finanšu izstrādātājs(-a)) in General Ledger and Internal Accounting Team | SEB, Riga",
+      "url": "https://jobs.eu.lever.co/seb/134cce14-b969-47fa-8538-eb66e41b9862",
+      "location": "Rīga",
+      "company": "SEB",
       "published": null,
       "salary": "",
       "remote": false,
       "discovery_only": false,
       "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
-      "region": "Kolimine pärast pakkumist: San Mateo, CA, United States — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793662820.0158765,
+      "region": "Kolimine pärast pakkumist: Rīga — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793706398.1219654,
       "category": "job"
     }
   ],
-  "queued_candidates": 364
+  "queued_candidates": 369
 }
