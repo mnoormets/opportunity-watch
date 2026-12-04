@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-03T21:13:12+00:00",
+  "checked_at": "2026-12-04T10:39:20+00:00",
   "sources": [
     {
       "id": "remoteok",
       "items": 100,
-      "new_candidates": 0
+      "new_candidates": 2
     },
     {
       "id": "arbeitnow",
       "items": 300,
-      "new_candidates": 0
+      "new_candidates": 1
     },
     {
       "id": "startup",
@@ -18,17 +18,17 @@
     },
     {
       "id": "remotive",
-      "items": 15,
+      "items": 16,
       "new_candidates": 0
     },
     {
       "id": "news_fellowships",
-      "items": 21,
+      "items": 19,
       "new_candidates": 0
     },
     {
       "id": "news_paid_training",
-      "items": 52,
+      "items": 58,
       "new_candidates": 0
     },
     {
@@ -38,17 +38,17 @@
     },
     {
       "id": "news_hackathons",
-      "items": 29,
+      "items": 28,
       "new_candidates": 0
     },
     {
       "id": "news_grants",
-      "items": 66,
+      "items": 32,
       "new_candidates": 0
     },
     {
       "id": "news_bounties",
-      "items": 47,
+      "items": 44,
       "new_candidates": 0
     },
     {
@@ -64,16 +64,16 @@
     {
       "id": "jobicy",
       "items": 100,
-      "new_candidates": 2
+      "new_candidates": 1
     },
     {
       "id": "hn_ai",
-      "items": 10,
-      "new_candidates": 0
+      "items": 9,
+      "new_candidates": 1
     },
     {
       "id": "hn_ml",
-      "items": 7,
+      "items": 6,
       "new_candidates": 0
     },
     {
@@ -83,7 +83,7 @@
     },
     {
       "id": "social_youtube",
-      "items": 97,
+      "items": 100,
       "new_candidates": 0
     },
     {
@@ -98,7 +98,7 @@
     },
     {
       "id": "news_corps",
-      "items": 4,
+      "items": 2,
       "new_candidates": 0
     },
     {
@@ -108,12 +108,12 @@
     },
     {
       "id": "direct_seb",
-      "items": 151,
-      "new_candidates": 0
+      "items": 148,
+      "new_candidates": 1
     },
     {
       "id": "direct_welo",
-      "items": 472,
+      "items": 474,
       "new_candidates": 0
     },
     {
@@ -128,23 +128,23 @@
     },
     {
       "id": "direct_anthropic",
-      "items": 647,
+      "items": 650,
       "new_candidates": 1
     },
     {
       "id": "direct_openai",
-      "items": 882,
-      "new_candidates": 8
+      "items": 885,
+      "new_candidates": 1
     },
     {
       "id": "direct_stripe",
-      "items": 760,
-      "new_candidates": 2
+      "items": 759,
+      "new_candidates": 0
     },
     {
       "id": "direct_datadog",
-      "items": 386,
-      "new_candidates": 4
+      "items": 387,
+      "new_candidates": 0
     },
     {
       "id": "direct_hpiq",
@@ -153,22 +153,22 @@
     },
     {
       "id": "direct_roblox",
-      "items": 260,
-      "new_candidates": 1
+      "items": 258,
+      "new_candidates": 0
     },
     {
       "id": "direct_gitlab",
-      "items": 239,
+      "items": 235,
       "new_candidates": 0
     },
     {
       "id": "direct_cohere",
-      "items": 118,
-      "new_candidates": 1
+      "items": 113,
+      "new_candidates": 0
     },
     {
       "id": "direct_n8n",
-      "items": 83,
+      "items": 82,
       "new_candidates": 0
     },
     {
@@ -202,90 +202,30 @@
       "source": "Jobicy",
       "source_id": "jobicy",
       "kind": "jobicy",
-      "title": "Frontend Software Engineer",
-      "url": "https://jobicy.com/jobs/166705-frontend-software-engineer-2",
-      "location": "EMEA, LATAM",
-      "company": "Amplemarket",
-      "published": 1796315711.0,
+      "title": "Application Security Engineer",
+      "url": "https://jobicy.com/jobs/166911-application-security-engineer-4",
+      "location": "Europe",
+      "company": "Solidgate",
+      "published": 1796358940.0,
       "salary": "",
       "remote": true,
       "discovery_only": false,
       "relocation_employer": false,
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 8,
-      "region": "Kaugtöö: EMEA, LATAM — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796332392.3315444,
+      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1796380760.3846912,
       "category": "job"
     },
     {
-      "source": "Jobicy",
-      "source_id": "jobicy",
-      "kind": "jobicy",
-      "title": "Engineering Manager",
-      "url": "https://jobicy.com/jobs/166702-engineering-manager-19",
-      "location": "EMEA, LATAM, Canada, USA",
-      "company": "Amplemarket",
-      "published": 1796315704.0,
-      "salary": "",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": false,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 8,
-      "region": "Kaugtöö: EMEA, LATAM, Canada, USA — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796332392.3315444,
-      "category": "job"
-    },
-    {
-      "source": "Anthropic careers (direct)",
-      "source_id": "direct_anthropic",
-      "kind": "greenhouse",
-      "title": "Applied AI Architect, Beneficial Deployments (Global & Public Health)",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471361008",
-      "location": "San Francisco, CA | New York City, NY",
-      "company": "Anthropic",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793749164.8054566,
-      "category": "job"
-    },
-    {
-      "source": "Anthropic careers (direct)",
-      "source_id": "direct_anthropic",
-      "kind": "greenhouse",
-      "title": "Applied AI Architect, Public Sector (State & Local Government)",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5455618008",
-      "location": "San Francisco, CA | New York City, NY | Washington, DC",
-      "company": "Anthropic",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY | Washington, DC — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793749164.8054566,
-      "category": "job"
-    },
-    {
-      "source": "Hacker News: ai",
-      "source_id": "hn_ai",
-      "kind": "hn",
-      "title": "Virtusan | Senior AI Engineer | REMOTE (EU) | Full-time Virtusan is a device-agnostic health coaching platform for sleep, stress and recovery. Users connect any wearable, and our coach app builds personal programs from a",
-      "url": "https://news.ycombinator.com/item?id=50727185",
-      "location": "",
-      "company": "",
-      "published": 1796205528.0,
+      "source": "Arbeitnow",
+      "source_id": "arbeitnow",
+      "kind": "arbeitnow",
+      "title": "Data Engineer (Senior /Staff level)",
+      "url": "https://www.arbeitnow.com/jobs/companies/joko/remote-data-engineer-senior-staff-level-226028",
+      "location": "Remote",
+      "company": "Joko",
+      "published": 1796355783.0,
       "salary": "",
       "remote": true,
       "discovery_only": false,
@@ -294,9 +234,68 @@
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 8,
       "region": "Kaugtöö Eestist — kuulutuses ülemaailmne või Eestit hõlmav piirkond",
-      "found_at": 1796248330.9112182,
+      "found_at": 1796380760.3846912,
+      "category": "job"
+    },
+    {
+      "source": "Remote OK",
+      "source_id": "remoteok",
+      "kind": "remoteok",
+      "title": "Senior AI Engineer - Grafana AI/ML | Germany | Remote",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138496",
+      "location": "Europe",
+      "company": "Grafana Labs",
+      "published": 1796277621.0,
+      "salary": "",
+      "remote": true,
+      "discovery_only": false,
+      "relocation_employer": false,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 8,
+      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1796380760.3846912,
+      "category": "job"
+    },
+    {
+      "source": "Remote OK",
+      "source_id": "remoteok",
+      "kind": "remoteok",
+      "title": "Staff Software Engineer",
+      "url": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-freenome-1138495",
+      "location": "Worldwide",
+      "company": "Freenome",
+      "published": 1796276422.0,
+      "salary": "",
+      "remote": true,
+      "discovery_only": false,
+      "relocation_employer": false,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 8,
+      "region": "Kaugtöö: Worldwide — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1796380760.3846912,
+      "category": "job"
+    },
+    {
+      "source": "Hacker News: ai",
+      "source_id": "hn_ai",
+      "kind": "hn",
+      "title": "Axion Lab | Founding Product Engineer | REMOTE (Europe) | Full-time | High equity Axion Lab is an early-stage firm building AI-native sustainability services for private markets. You'd be our first full-time engineer, wo",
+      "url": "https://news.ycombinator.com/item?id=50757835",
+      "location": "",
+      "company": "",
+      "published": 1796371621.0,
+      "salary": "",
+      "remote": true,
+      "discovery_only": false,
+      "relocation_employer": false,
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 8,
+      "region": "Kaugtöö Eestist — kuulutuses ülemaailmne või Eestit hõlmav piirkond",
+      "found_at": 1796380760.3846912,
       "category": "secondary"
     }
   ],
-  "queued_candidates": 391
+  "queued_candidates": 383
 }
