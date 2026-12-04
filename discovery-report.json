@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-04T10:39:20+00:00",
+  "checked_at": "2026-12-04T19:25:55+00:00",
   "sources": [
     {
       "id": "remoteok",
       "items": 100,
-      "new_candidates": 2
+      "new_candidates": 0
     },
     {
       "id": "arbeitnow",
       "items": 300,
-      "new_candidates": 1
+      "new_candidates": 0
     },
     {
       "id": "startup",
@@ -23,12 +23,12 @@
     },
     {
       "id": "news_fellowships",
-      "items": 19,
+      "items": 12,
       "new_candidates": 0
     },
     {
       "id": "news_paid_training",
-      "items": 58,
+      "items": 30,
       "new_candidates": 0
     },
     {
@@ -38,17 +38,17 @@
     },
     {
       "id": "news_hackathons",
-      "items": 28,
+      "items": 49,
       "new_candidates": 0
     },
     {
       "id": "news_grants",
-      "items": 32,
+      "items": 33,
       "new_candidates": 0
     },
     {
       "id": "news_bounties",
-      "items": 44,
+      "items": 46,
       "new_candidates": 0
     },
     {
@@ -58,22 +58,21 @@
     },
     {
       "id": "news_estonia",
-      "items": 0,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "jobicy",
       "items": 100,
-      "new_candidates": 1
+      "new_candidates": 5
     },
     {
       "id": "hn_ai",
-      "items": 9,
-      "new_candidates": 1
+      "items": 10,
+      "new_candidates": 0
     },
     {
       "id": "hn_ml",
-      "items": 6,
+      "items": 5,
       "new_candidates": 0
     },
     {
@@ -83,7 +82,7 @@
     },
     {
       "id": "social_youtube",
-      "items": 100,
+      "items": 99,
       "new_candidates": 0
     },
     {
@@ -108,12 +107,12 @@
     },
     {
       "id": "direct_seb",
-      "items": 148,
+      "items": 150,
       "new_candidates": 1
     },
     {
       "id": "direct_welo",
-      "items": 474,
+      "items": 472,
       "new_candidates": 0
     },
     {
@@ -128,23 +127,23 @@
     },
     {
       "id": "direct_anthropic",
-      "items": 650,
-      "new_candidates": 1
+      "items": 656,
+      "new_candidates": 2
     },
     {
       "id": "direct_openai",
-      "items": 885,
-      "new_candidates": 1
+      "items": 880,
+      "new_candidates": 0
     },
     {
       "id": "direct_stripe",
-      "items": 759,
-      "new_candidates": 0
+      "items": 752,
+      "new_candidates": 1
     },
     {
       "id": "direct_datadog",
-      "items": 387,
-      "new_candidates": 0
+      "items": 391,
+      "new_candidates": 2
     },
     {
       "id": "direct_hpiq",
@@ -153,12 +152,12 @@
     },
     {
       "id": "direct_roblox",
-      "items": 258,
-      "new_candidates": 0
+      "items": 256,
+      "new_candidates": 1
     },
     {
       "id": "direct_gitlab",
-      "items": 235,
+      "items": 230,
       "new_candidates": 0
     },
     {
@@ -168,7 +167,7 @@
     },
     {
       "id": "direct_n8n",
-      "items": 82,
+      "items": 84,
       "new_candidates": 0
     },
     {
@@ -202,50 +201,11 @@
       "source": "Jobicy",
       "source_id": "jobicy",
       "kind": "jobicy",
-      "title": "Application Security Engineer",
-      "url": "https://jobicy.com/jobs/166911-application-security-engineer-4",
+      "title": "Freelance Campaign Manager, Tech, AI (UK / Europe)",
+      "url": "https://jobicy.com/jobs/167472-freelance-campaign-manager-tech-ai-uk-europe",
       "location": "Europe",
-      "company": "Solidgate",
-      "published": 1796358940.0,
-      "salary": "",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": false,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 8,
-      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796380760.3846912,
-      "category": "job"
-    },
-    {
-      "source": "Arbeitnow",
-      "source_id": "arbeitnow",
-      "kind": "arbeitnow",
-      "title": "Data Engineer (Senior /Staff level)",
-      "url": "https://www.arbeitnow.com/jobs/companies/joko/remote-data-engineer-senior-staff-level-226028",
-      "location": "Remote",
-      "company": "Joko",
-      "published": 1796355783.0,
-      "salary": "",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": false,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 8,
-      "region": "Kaugtöö Eestist — kuulutuses ülemaailmne või Eestit hõlmav piirkond",
-      "found_at": 1796380760.3846912,
-      "category": "job"
-    },
-    {
-      "source": "Remote OK",
-      "source_id": "remoteok",
-      "kind": "remoteok",
-      "title": "Senior AI Engineer - Grafana AI/ML | Germany | Remote",
-      "url": "https://remoteok.com/remote-jobs/remote-senior-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138496",
-      "location": "Europe",
-      "company": "Grafana Labs",
-      "published": 1796277621.0,
+      "company": "Kyra",
+      "published": 1796398892.0,
       "salary": "",
       "remote": true,
       "discovery_only": false,
@@ -254,18 +214,18 @@
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 8,
       "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796380760.3846912,
+      "found_at": 1796412355.2211258,
       "category": "job"
     },
     {
-      "source": "Remote OK",
-      "source_id": "remoteok",
-      "kind": "remoteok",
-      "title": "Staff Software Engineer",
-      "url": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-freenome-1138495",
-      "location": "Worldwide",
-      "company": "Freenome",
-      "published": 1796276422.0,
+      "source": "Jobicy",
+      "source_id": "jobicy",
+      "kind": "jobicy",
+      "title": "Engineering Manager",
+      "url": "https://jobicy.com/jobs/167471-engineering-manager-20",
+      "location": "Europe",
+      "company": "Thrill Labs",
+      "published": 1796398889.0,
       "salary": "",
       "remote": true,
       "discovery_only": false,
@@ -273,29 +233,70 @@
       "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 8,
-      "region": "Kaugtöö: Worldwide — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796380760.3846912,
+      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1796412355.2211258,
       "category": "job"
     },
     {
-      "source": "Hacker News: ai",
-      "source_id": "hn_ai",
-      "kind": "hn",
-      "title": "Axion Lab | Founding Product Engineer | REMOTE (Europe) | Full-time | High equity Axion Lab is an early-stage firm building AI-native sustainability services for private markets. You'd be our first full-time engineer, wo",
-      "url": "https://news.ycombinator.com/item?id=50757835",
-      "location": "",
-      "company": "",
-      "published": 1796371621.0,
+      "source": "Jobicy",
+      "source_id": "jobicy",
+      "kind": "jobicy",
+      "title": "Senior Back End Engineer",
+      "url": "https://jobicy.com/jobs/167467-senior-back-end-engineer-3",
+      "location": "Europe",
+      "company": "Thrill Labs",
+      "published": 1796398880.0,
       "salary": "",
       "remote": true,
       "discovery_only": false,
       "relocation_employer": false,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 8,
-      "region": "Kaugtöö Eestist — kuulutuses ülemaailmne või Eestit hõlmav piirkond",
-      "found_at": 1796380760.3846912,
-      "category": "secondary"
+      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1796412355.2211258,
+      "category": "job"
+    },
+    {
+      "source": "Jobicy",
+      "source_id": "jobicy",
+      "kind": "jobicy",
+      "title": "Senior Back End Engineer - Sportsbook",
+      "url": "https://jobicy.com/jobs/167463-senior-back-end-engineer-sportsbook",
+      "location": "EMEA",
+      "company": "Thrill Labs",
+      "published": 1796398834.0,
+      "salary": "",
+      "remote": true,
+      "discovery_only": false,
+      "relocation_employer": false,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 8,
+      "region": "Kaugtöö: EMEA — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1796412355.2211258,
+      "category": "job"
+    },
+    {
+      "source": "Jobicy",
+      "source_id": "jobicy",
+      "kind": "jobicy",
+      "title": "Senior Front End Engineer",
+      "url": "https://jobicy.com/jobs/167457-senior-front-end-engineer",
+      "location": "Europe",
+      "company": "Thrill Labs",
+      "published": 1796398790.0,
+      "salary": "",
+      "remote": true,
+      "discovery_only": false,
+      "relocation_employer": false,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 8,
+      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1796412355.2211258,
+      "category": "job"
     }
   ],
-  "queued_candidates": 383
+  "queued_candidates": 377
 }
