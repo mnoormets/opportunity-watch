@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-04T19:25:55+00:00",
+  "checked_at": "2026-12-05T01:58:31+00:00",
   "sources": [
     {
       "id": "remoteok",
-      "items": 100,
+      "items": 99,
       "new_candidates": 0
     },
     {
       "id": "arbeitnow",
       "items": 300,
-      "new_candidates": 0
+      "new_candidates": 1
     },
     {
       "id": "startup",
@@ -23,32 +23,32 @@
     },
     {
       "id": "news_fellowships",
-      "items": 12,
+      "items": 19,
       "new_candidates": 0
     },
     {
       "id": "news_paid_training",
-      "items": 30,
+      "items": 53,
       "new_candidates": 0
     },
     {
       "id": "news_ai_tasks",
-      "items": 7,
+      "items": 6,
       "new_candidates": 0
     },
     {
       "id": "news_hackathons",
-      "items": 49,
+      "items": 52,
       "new_candidates": 0
     },
     {
       "id": "news_grants",
-      "items": 33,
+      "items": 66,
       "new_candidates": 0
     },
     {
       "id": "news_bounties",
-      "items": 46,
+      "items": 45,
       "new_candidates": 0
     },
     {
@@ -58,16 +58,17 @@
     },
     {
       "id": "news_estonia",
-      "error": "FetchError"
+      "items": 0,
+      "new_candidates": 0
     },
     {
       "id": "jobicy",
       "items": 100,
-      "new_candidates": 5
+      "new_candidates": 0
     },
     {
       "id": "hn_ai",
-      "items": 10,
+      "items": 8,
       "new_candidates": 0
     },
     {
@@ -107,8 +108,8 @@
     },
     {
       "id": "direct_seb",
-      "items": 150,
-      "new_candidates": 1
+      "items": 139,
+      "new_candidates": 0
     },
     {
       "id": "direct_welo",
@@ -127,37 +128,37 @@
     },
     {
       "id": "direct_anthropic",
-      "items": 656,
-      "new_candidates": 2
+      "items": 666,
+      "new_candidates": 3
     },
     {
       "id": "direct_openai",
-      "items": 880,
-      "new_candidates": 0
-    },
-    {
-      "id": "direct_stripe",
-      "items": 752,
-      "new_candidates": 1
-    },
-    {
-      "id": "direct_datadog",
-      "items": 391,
+      "items": 884,
       "new_candidates": 2
     },
     {
-      "id": "direct_hpiq",
-      "items": 26,
+      "id": "direct_stripe",
+      "items": 750,
       "new_candidates": 0
     },
     {
-      "id": "direct_roblox",
-      "items": 256,
+      "id": "direct_datadog",
+      "items": 392,
+      "new_candidates": 0
+    },
+    {
+      "id": "direct_hpiq",
+      "items": 27,
       "new_candidates": 1
     },
     {
+      "id": "direct_roblox",
+      "items": 257,
+      "new_candidates": 0
+    },
+    {
       "id": "direct_gitlab",
-      "items": 230,
+      "items": 231,
       "new_candidates": 0
     },
     {
@@ -167,7 +168,7 @@
     },
     {
       "id": "direct_n8n",
-      "items": 84,
+      "items": 87,
       "new_candidates": 0
     },
     {
@@ -198,105 +199,101 @@
   ],
   "selected": [
     {
-      "source": "Jobicy",
-      "source_id": "jobicy",
-      "kind": "jobicy",
-      "title": "Freelance Campaign Manager, Tech, AI (UK / Europe)",
-      "url": "https://jobicy.com/jobs/167472-freelance-campaign-manager-tech-ai-uk-europe",
-      "location": "Europe",
-      "company": "Kyra",
-      "published": 1796398892.0,
+      "source": "Arbeitnow",
+      "source_id": "arbeitnow",
+      "kind": "arbeitnow",
+      "title": "Content Writer",
+      "url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-content-writer-37635",
+      "location": "Remote (Europe)",
+      "company": "Duna",
+      "published": 1796420429.0,
       "salary": "",
-      "remote": true,
+      "remote": false,
       "discovery_only": false,
       "relocation_employer": false,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 8,
-      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796412355.2211258,
+      "region": "Kaugtöö: Remote (Europe) — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1796435911.4578438,
       "category": "job"
     },
     {
-      "source": "Jobicy",
-      "source_id": "jobicy",
-      "kind": "jobicy",
-      "title": "Engineering Manager",
-      "url": "https://jobicy.com/jobs/167471-engineering-manager-20",
-      "location": "Europe",
-      "company": "Thrill Labs",
-      "published": 1796398889.0,
+      "source": "Stripe careers (direct)",
+      "source_id": "direct_stripe",
+      "kind": "greenhouse",
+      "title": "Creative Engineer, Stripe Creative Lab",
+      "url": "https://stripe.com/jobs/search?gh_jid=8283782",
+      "location": "New York, US, Canada, Remote",
+      "company": "Stripe",
+      "published": null,
       "salary": "",
-      "remote": true,
+      "remote": false,
       "discovery_only": false,
-      "relocation_employer": false,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "relocation_employer": true,
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 8,
-      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796412355.2211258,
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: New York, US, Canada, Remote — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793855070.021448,
       "category": "job"
     },
     {
-      "source": "Jobicy",
-      "source_id": "jobicy",
-      "kind": "jobicy",
-      "title": "Senior Back End Engineer",
-      "url": "https://jobicy.com/jobs/167467-senior-back-end-engineer-3",
-      "location": "Europe",
-      "company": "Thrill Labs",
-      "published": 1796398880.0,
+      "source": "Stripe careers (direct)",
+      "source_id": "direct_stripe",
+      "kind": "greenhouse",
+      "title": "Data Analyst, SF",
+      "url": "https://stripe.com/jobs/search?gh_jid=8189909",
+      "location": "San Francisco",
+      "company": "Stripe",
+      "published": null,
       "salary": "",
-      "remote": true,
+      "remote": false,
       "discovery_only": false,
-      "relocation_employer": false,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "relocation_employer": true,
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 8,
-      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796412355.2211258,
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: San Francisco — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793855070.021448,
       "category": "job"
     },
     {
-      "source": "Jobicy",
-      "source_id": "jobicy",
-      "kind": "jobicy",
-      "title": "Senior Back End Engineer - Sportsbook",
-      "url": "https://jobicy.com/jobs/167463-senior-back-end-engineer-sportsbook",
-      "location": "EMEA",
-      "company": "Thrill Labs",
-      "published": 1796398834.0,
+      "source": "Stripe careers (direct)",
+      "source_id": "direct_stripe",
+      "kind": "greenhouse",
+      "title": "Demo Engineer",
+      "url": "https://stripe.com/jobs/search?gh_jid=8338344",
+      "location": "Chicago",
+      "company": "Stripe",
+      "published": null,
       "salary": "",
-      "remote": true,
+      "remote": false,
       "discovery_only": false,
-      "relocation_employer": false,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "relocation_employer": true,
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 8,
-      "region": "Kaugtöö: EMEA — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796412355.2211258,
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: Chicago — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793855070.021448,
       "category": "job"
     },
     {
-      "source": "Jobicy",
-      "source_id": "jobicy",
-      "kind": "jobicy",
-      "title": "Senior Front End Engineer",
-      "url": "https://jobicy.com/jobs/167457-senior-front-end-engineer",
-      "location": "Europe",
-      "company": "Thrill Labs",
-      "published": 1796398790.0,
+      "source": "Stripe careers (direct)",
+      "source_id": "direct_stripe",
+      "kind": "greenhouse",
+      "title": "Senior Staff Engineer, Big Data Infrastructure",
+      "url": "https://stripe.com/jobs/search?gh_jid=8317306",
+      "location": "San Francsico",
+      "company": "Stripe",
+      "published": null,
       "salary": "",
-      "remote": true,
+      "remote": false,
       "discovery_only": false,
-      "relocation_employer": false,
+      "relocation_employer": true,
       "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 8,
-      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796412355.2211258,
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: San Francsico — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793855070.021448,
       "category": "job"
     }
   ],
-  "queued_candidates": 377
+  "queued_candidates": 372
 }
