@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-05T01:58:31+00:00",
+  "checked_at": "2026-12-05T10:11:20+00:00",
   "sources": [
     {
       "id": "remoteok",
       "items": 99,
-      "new_candidates": 0
+      "new_candidates": 1
     },
     {
       "id": "arbeitnow",
       "items": 300,
-      "new_candidates": 1
+      "new_candidates": 0
     },
     {
       "id": "startup",
@@ -18,17 +18,17 @@
     },
     {
       "id": "remotive",
-      "items": 16,
+      "items": 15,
       "new_candidates": 0
     },
     {
       "id": "news_fellowships",
-      "items": 19,
+      "items": 18,
       "new_candidates": 0
     },
     {
       "id": "news_paid_training",
-      "items": 53,
+      "items": 52,
       "new_candidates": 0
     },
     {
@@ -38,17 +38,17 @@
     },
     {
       "id": "news_hackathons",
-      "items": 52,
+      "items": 51,
       "new_candidates": 0
     },
     {
       "id": "news_grants",
-      "items": 66,
+      "items": 65,
       "new_candidates": 0
     },
     {
       "id": "news_bounties",
-      "items": 45,
+      "items": 50,
       "new_candidates": 0
     },
     {
@@ -68,7 +68,7 @@
     },
     {
       "id": "hn_ai",
-      "items": 8,
+      "items": 7,
       "new_candidates": 0
     },
     {
@@ -83,7 +83,7 @@
     },
     {
       "id": "social_youtube",
-      "items": 99,
+      "items": 98,
       "new_candidates": 0
     },
     {
@@ -128,13 +128,13 @@
     },
     {
       "id": "direct_anthropic",
-      "items": 666,
-      "new_candidates": 3
+      "items": 668,
+      "new_candidates": 1
     },
     {
       "id": "direct_openai",
       "items": 884,
-      "new_candidates": 2
+      "new_candidates": 0
     },
     {
       "id": "direct_stripe",
@@ -149,7 +149,7 @@
     {
       "id": "direct_hpiq",
       "items": 27,
-      "new_candidates": 1
+      "new_candidates": 0
     },
     {
       "id": "direct_roblox",
@@ -199,88 +199,32 @@
   ],
   "selected": [
     {
-      "source": "Arbeitnow",
-      "source_id": "arbeitnow",
-      "kind": "arbeitnow",
-      "title": "Content Writer",
-      "url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-content-writer-37635",
-      "location": "Remote (Europe)",
-      "company": "Duna",
-      "published": 1796420429.0,
+      "source": "Remote OK",
+      "source_id": "remoteok",
+      "kind": "remoteok",
+      "title": "Staff Engineer, Mobile",
+      "url": "https://remoteok.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
+      "location": "Worldwide",
+      "company": "Healthie",
+      "published": 1796362810.0,
       "salary": "",
-      "remote": false,
+      "remote": true,
       "discovery_only": false,
       "relocation_employer": false,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 8,
-      "region": "Kaugtöö: Remote (Europe) — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796435911.4578438,
+      "region": "Kaugtöö: Worldwide — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1796465480.2182274,
       "category": "job"
     },
     {
       "source": "Stripe careers (direct)",
       "source_id": "direct_stripe",
       "kind": "greenhouse",
-      "title": "Creative Engineer, Stripe Creative Lab",
-      "url": "https://stripe.com/jobs/search?gh_jid=8283782",
-      "location": "New York, US, Canada, Remote",
-      "company": "Stripe",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: New York, US, Canada, Remote — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793855070.021448,
-      "category": "job"
-    },
-    {
-      "source": "Stripe careers (direct)",
-      "source_id": "direct_stripe",
-      "kind": "greenhouse",
-      "title": "Data Analyst, SF",
-      "url": "https://stripe.com/jobs/search?gh_jid=8189909",
-      "location": "San Francisco",
-      "company": "Stripe",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793855070.021448,
-      "category": "job"
-    },
-    {
-      "source": "Stripe careers (direct)",
-      "source_id": "direct_stripe",
-      "kind": "greenhouse",
-      "title": "Demo Engineer",
-      "url": "https://stripe.com/jobs/search?gh_jid=8338344",
-      "location": "Chicago",
-      "company": "Stripe",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Chicago — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793855070.021448,
-      "category": "job"
-    },
-    {
-      "source": "Stripe careers (direct)",
-      "source_id": "direct_stripe",
-      "kind": "greenhouse",
-      "title": "Senior Staff Engineer, Big Data Infrastructure",
-      "url": "https://stripe.com/jobs/search?gh_jid=8317306",
-      "location": "San Francsico",
+      "title": "Marketing Lead, DACH",
+      "url": "https://stripe.com/jobs/search?gh_jid=8288541",
+      "location": "Berlin, Germany",
       "company": "Stripe",
       "published": null,
       "salary": "",
@@ -290,10 +234,69 @@
       "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francsico — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793855070.021448,
+      "region": "Kolimine pärast pakkumist: Berlin, Germany — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793884025.2663147,
+      "category": "job"
+    },
+    {
+      "source": "Stripe careers (direct)",
+      "source_id": "direct_stripe",
+      "kind": "greenhouse",
+      "title": "Regional Field Marketing Manager, EMEA Commercial",
+      "url": "https://stripe.com/jobs/search?gh_jid=7634113",
+      "location": "France",
+      "company": "Stripe",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: France — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793884025.2663147,
+      "category": "job"
+    },
+    {
+      "source": "Anthropic careers (direct)",
+      "source_id": "direct_anthropic",
+      "kind": "greenhouse",
+      "title": "Applied Scientist, Engineering",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468939008",
+      "location": "San Francisco, CA",
+      "company": "Anthropic",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: San Francisco, CA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793911022.5014954,
+      "category": "job"
+    },
+    {
+      "source": "Anthropic careers (direct)",
+      "source_id": "direct_anthropic",
+      "kind": "greenhouse",
+      "title": "Research Scientist, Discovery (Engineering & Applied Sciences)",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468937008",
+      "location": "San Francisco, CA",
+      "company": "Anthropic",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: San Francisco, CA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793911022.5014954,
       "category": "job"
     }
   ],
-  "queued_candidates": 372
+  "queued_candidates": 369
 }
