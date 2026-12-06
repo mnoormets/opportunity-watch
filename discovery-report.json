@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-06T17:01:30+00:00",
+  "checked_at": "2026-12-06T23:09:26+00:00",
   "sources": [
     {
       "id": "remoteok",
       "items": 99,
-      "new_candidates": 1
+      "new_candidates": 0
     },
     {
       "id": "arbeitnow",
@@ -23,21 +23,22 @@
     },
     {
       "id": "news_fellowships",
-      "items": 14,
+      "items": 15,
       "new_candidates": 0
     },
     {
       "id": "news_paid_training",
-      "error": "FetchError"
+      "items": 50,
+      "new_candidates": 0
     },
     {
       "id": "news_ai_tasks",
-      "items": 8,
+      "items": 7,
       "new_candidates": 0
     },
     {
       "id": "news_hackathons",
-      "items": 59,
+      "items": 61,
       "new_candidates": 0
     },
     {
@@ -47,7 +48,7 @@
     },
     {
       "id": "news_bounties",
-      "items": 37,
+      "items": 34,
       "new_candidates": 0
     },
     {
@@ -63,11 +64,11 @@
     {
       "id": "jobicy",
       "items": 100,
-      "new_candidates": 1
+      "new_candidates": 0
     },
     {
       "id": "hn_ai",
-      "items": 9,
+      "items": 8,
       "new_candidates": 0
     },
     {
@@ -82,11 +83,13 @@
     },
     {
       "id": "social_youtube",
-      "error": "FetchError"
+      "items": 98,
+      "new_candidates": 0
     },
     {
       "id": "social_x",
-      "error": "FetchError"
+      "items": 100,
+      "new_candidates": 0
     },
     {
       "id": "social_tiktok",
@@ -125,7 +128,7 @@
     },
     {
       "id": "direct_anthropic",
-      "items": 667,
+      "items": 666,
       "new_candidates": 0
     },
     {
@@ -150,8 +153,8 @@
     },
     {
       "id": "direct_roblox",
-      "items": 257,
-      "new_candidates": 0
+      "items": 259,
+      "new_candidates": 1
     },
     {
       "id": "direct_gitlab",
@@ -196,52 +199,12 @@
   ],
   "selected": [
     {
-      "source": "Jobicy",
-      "source_id": "jobicy",
-      "kind": "jobicy",
-      "title": "Senior AI & ML Engineer - AML Search Quality",
-      "url": "https://jobicy.com/jobs/167709-senior-ai-ml-engineer-aml-search-quality",
-      "location": "Europe",
-      "company": "SEON",
-      "published": 1796545992.0,
-      "salary": "22860182–30928404 HUF / yearly",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": false,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 10,
-      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796576490.352622,
-      "category": "job"
-    },
-    {
-      "source": "Remote OK",
-      "source_id": "remoteok",
-      "kind": "remoteok",
-      "title": "Manager, Solution Engineering (Acquisition)",
-      "url": "https://remoteok.com/remote-jobs/remote-manager-solution-engineering-acquisition-snowflake-1138607",
-      "location": "Europe",
-      "company": "Snowflake",
-      "published": 1796458803.0,
-      "salary": "",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": false,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 8,
-      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796576490.352622,
-      "category": "job"
-    },
-    {
       "source": "Anthropic careers (direct)",
       "source_id": "direct_anthropic",
       "kind": "greenhouse",
-      "title": "Applied AI Architect, Democratic Partnerships",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5473198008",
-      "location": "San Francisco, CA | New York City, NY",
+      "title": "Staff+ Software Engineer, STEM",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468901008",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
       "company": "Anthropic",
       "published": null,
       "salary": "",
@@ -251,37 +214,55 @@
       "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793998718.8169196,
-      "category": "job"
-    },
-    {
-      "source": "Anthropic careers (direct)",
-      "source_id": "direct_anthropic",
-      "kind": "greenhouse",
-      "title": "Web Design Manager",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472952008",
-      "location": "San Francisco, CA | New York City, NY",
-      "company": "Anthropic",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793998718.8169196,
+      "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY | Seattle, WA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1794011880.051568,
       "category": "job"
     },
     {
       "source": "OpenAI careers (direct)",
       "source_id": "direct_openai",
       "kind": "ashby",
-      "title": "Forward Deployed Engineer (FDE), Life Sciences - NYC",
-      "url": "https://jobs.ashbyhq.com/openai/a12c3c93-51df-437d-862f-4892367fea32",
-      "location": "New York City",
+      "title": "Research Engineer / Research Scientist - Post Training, Memory",
+      "url": "https://jobs.ashbyhq.com/openai/29074a51-9cb3-47c9-a8a7-f283cd14fa6c",
+      "location": "San Francisco",
+      "company": "OpenAI",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: San Francisco — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1794011880.051568,
+      "category": "job"
+    },
+    {
+      "source": "OpenAI careers (direct)",
+      "source_id": "direct_openai",
+      "kind": "ashby",
+      "title": "Research Engineer / Research Scientist - Post Training, Personalization",
+      "url": "https://jobs.ashbyhq.com/openai/1bf678c5-1058-45ca-b9bd-b0029fccd60e",
+      "location": "San Francisco",
+      "company": "OpenAI",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: San Francisco — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1794011880.051568,
+      "category": "job"
+    },
+    {
+      "source": "OpenAI careers (direct)",
+      "source_id": "direct_openai",
+      "kind": "ashby",
+      "title": "Research Engineer/Research Scientist - Post Training, North Stars",
+      "url": "https://jobs.ashbyhq.com/openai/171ebca6-de53-4d6e-a312-30332f353957",
+      "location": "San Francisco",
       "company": "OpenAI",
       "published": null,
       "salary": "",
@@ -290,10 +271,29 @@
       "relocation_employer": true,
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
-      "region": "Kolimine pärast pakkumist: New York City — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793998718.8169196,
+      "region": "Kolimine pärast pakkumist: San Francisco — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1794011880.051568,
+      "category": "job"
+    },
+    {
+      "source": "OpenAI careers (direct)",
+      "source_id": "direct_openai",
+      "kind": "ashby",
+      "title": "Research Engineer/Research Scientist- Post Training, Model Experience",
+      "url": "https://jobs.ashbyhq.com/openai/872ca3d0-c8c0-4585-9a34-7f9ed6b4dbf9",
+      "location": "San Francisco",
+      "company": "OpenAI",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: San Francisco — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1794011880.051568,
       "category": "job"
     }
   ],
-  "queued_candidates": 335
+  "queued_candidates": 324
 }
