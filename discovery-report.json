@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-06T08:07:08+00:00",
+  "checked_at": "2026-12-06T17:01:30+00:00",
   "sources": [
     {
       "id": "remoteok",
       "items": 99,
-      "new_candidates": 0
+      "new_candidates": 1
     },
     {
       "id": "arbeitnow",
@@ -18,37 +18,36 @@
     },
     {
       "id": "remotive",
-      "items": 15,
+      "items": 14,
       "new_candidates": 0
     },
     {
       "id": "news_fellowships",
-      "items": 15,
+      "items": 14,
       "new_candidates": 0
     },
     {
       "id": "news_paid_training",
-      "items": 48,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_ai_tasks",
-      "items": 7,
+      "items": 8,
       "new_candidates": 0
     },
     {
       "id": "news_hackathons",
-      "items": 56,
+      "items": 59,
       "new_candidates": 0
     },
     {
       "id": "news_grants",
-      "items": 67,
+      "items": 68,
       "new_candidates": 0
     },
     {
       "id": "news_bounties",
-      "items": 38,
+      "items": 37,
       "new_candidates": 0
     },
     {
@@ -64,11 +63,11 @@
     {
       "id": "jobicy",
       "items": 100,
-      "new_candidates": 4
+      "new_candidates": 1
     },
     {
       "id": "hn_ai",
-      "items": 7,
+      "items": 9,
       "new_candidates": 0
     },
     {
@@ -83,13 +82,11 @@
     },
     {
       "id": "social_youtube",
-      "items": 98,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "social_x",
-      "items": 100,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "social_tiktok",
@@ -202,11 +199,31 @@
       "source": "Jobicy",
       "source_id": "jobicy",
       "kind": "jobicy",
-      "title": "Senior Rust Engineer",
-      "url": "https://jobicy.com/jobs/167675-senior-rust-engineer",
-      "location": "APAC, EMEA, LATAM, Canada, USA",
-      "company": "Polygon Labs",
-      "published": 1796531161.0,
+      "title": "Senior AI & ML Engineer - AML Search Quality",
+      "url": "https://jobicy.com/jobs/167709-senior-ai-ml-engineer-aml-search-quality",
+      "location": "Europe",
+      "company": "SEON",
+      "published": 1796545992.0,
+      "salary": "22860182–30928404 HUF / yearly",
+      "remote": true,
+      "discovery_only": false,
+      "relocation_employer": false,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 10,
+      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1796576490.352622,
+      "category": "job"
+    },
+    {
+      "source": "Remote OK",
+      "source_id": "remoteok",
+      "kind": "remoteok",
+      "title": "Manager, Solution Engineering (Acquisition)",
+      "url": "https://remoteok.com/remote-jobs/remote-manager-solution-engineering-acquisition-snowflake-1138607",
+      "location": "Europe",
+      "company": "Snowflake",
+      "published": 1796458803.0,
       "salary": "",
       "remote": true,
       "discovery_only": false,
@@ -214,76 +231,18 @@
       "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 8,
-      "region": "Kaugtöö: APAC, EMEA, LATAM, Canada, USA — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796544428.400167,
+      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1796576490.352622,
       "category": "job"
     },
     {
-      "source": "Jobicy",
-      "source_id": "jobicy",
-      "kind": "jobicy",
-      "title": "AI Platform Engineer",
-      "url": "https://jobicy.com/jobs/167674-ai-platform-engineer-2",
-      "location": "EMEA, USA",
-      "company": "Polygon Labs",
-      "published": 1796531158.0,
-      "salary": "",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": false,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 8,
-      "region": "Kaugtöö: EMEA, USA — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796544428.400167,
-      "category": "job"
-    },
-    {
-      "source": "Jobicy",
-      "source_id": "jobicy",
-      "kind": "jobicy",
-      "title": "Platform Engineer",
-      "url": "https://jobicy.com/jobs/167667-platform-engineer-5",
-      "location": "EMEA",
-      "company": "Polygon Labs",
-      "published": 1796531122.0,
-      "salary": "",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": false,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 8,
-      "region": "Kaugtöö: EMEA — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796544428.400167,
-      "category": "job"
-    },
-    {
-      "source": "Jobicy",
-      "source_id": "jobicy",
-      "kind": "jobicy",
-      "title": "Senior Backend Software Engineer",
-      "url": "https://jobicy.com/jobs/167617-senior-backend-software-engineer-2",
-      "location": "EMEA, LATAM, Canada, USA",
-      "company": "Amplemarket",
-      "published": 1796530082.0,
-      "salary": "",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": false,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 8,
-      "region": "Kaugtöö: EMEA, LATAM, Canada, USA — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796544428.400167,
-      "category": "job"
-    },
-    {
-      "source": "SEB careers (direct)",
-      "source_id": "direct_seb",
-      "kind": "lever",
-      "title": "Senior Software Developer (Vecākais izstrādātājs) in Internet Bank Customer Journey | SEB, Riga",
-      "url": "https://jobs.eu.lever.co/seb/0fb4c78a-fa31-4364-8049-f96763c66bcf",
-      "location": "Rīga",
-      "company": "SEB",
+      "source": "Anthropic careers (direct)",
+      "source_id": "direct_anthropic",
+      "kind": "greenhouse",
+      "title": "Applied AI Architect, Democratic Partnerships",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5473198008",
+      "location": "San Francisco, CA | New York City, NY",
+      "company": "Anthropic",
       "published": null,
       "salary": "",
       "remote": false,
@@ -292,10 +251,49 @@
       "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
-      "region": "Kolimine pärast pakkumist: Rīga — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1793978713.8022501,
+      "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793998718.8169196,
+      "category": "job"
+    },
+    {
+      "source": "Anthropic careers (direct)",
+      "source_id": "direct_anthropic",
+      "kind": "greenhouse",
+      "title": "Web Design Manager",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472952008",
+      "location": "San Francisco, CA | New York City, NY",
+      "company": "Anthropic",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793998718.8169196,
+      "category": "job"
+    },
+    {
+      "source": "OpenAI careers (direct)",
+      "source_id": "direct_openai",
+      "kind": "ashby",
+      "title": "Forward Deployed Engineer (FDE), Life Sciences - NYC",
+      "url": "https://jobs.ashbyhq.com/openai/a12c3c93-51df-437d-862f-4892367fea32",
+      "location": "New York City",
+      "company": "OpenAI",
+      "published": null,
+      "salary": "",
+      "remote": true,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: New York City — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1793998718.8169196,
       "category": "job"
     }
   ],
-  "queued_candidates": 340
+  "queued_candidates": 335
 }
