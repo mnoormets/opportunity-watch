@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-07T04:12:59+00:00",
+  "checked_at": "2026-12-07T15:17:09+00:00",
   "sources": [
     {
       "id": "remoteok",
       "items": 99,
-      "new_candidates": 2
+      "new_candidates": 0
     },
     {
       "id": "arbeitnow",
@@ -17,13 +17,18 @@
       "new_candidates": 0
     },
     {
+      "id": "remotive",
+      "items": 14,
+      "new_candidates": 0
+    },
+    {
       "id": "news_fellowships",
       "items": 15,
       "new_candidates": 0
     },
     {
       "id": "news_paid_training",
-      "items": 51,
+      "items": 49,
       "new_candidates": 0
     },
     {
@@ -33,17 +38,17 @@
     },
     {
       "id": "news_hackathons",
-      "items": 62,
+      "items": 59,
       "new_candidates": 0
     },
     {
       "id": "news_grants",
-      "items": 69,
+      "items": 67,
       "new_candidates": 0
     },
     {
       "id": "news_bounties",
-      "items": 34,
+      "items": 33,
       "new_candidates": 0
     },
     {
@@ -59,11 +64,11 @@
     {
       "id": "jobicy",
       "items": 100,
-      "new_candidates": 0
+      "new_candidates": 5
     },
     {
       "id": "hn_ai",
-      "items": 8,
+      "items": 6,
       "new_candidates": 0
     },
     {
@@ -77,18 +82,38 @@
       "new_candidates": 0
     },
     {
+      "id": "social_youtube",
+      "items": 98,
+      "new_candidates": 0
+    },
+    {
+      "id": "social_x",
+      "items": 100,
+      "new_candidates": 0
+    },
+    {
+      "id": "social_tiktok",
+      "items": 100,
+      "new_candidates": 0
+    },
+    {
       "id": "news_corps",
       "items": 1,
       "new_candidates": 0
     },
     {
-      "id": "direct_seb",
-      "items": 137,
+      "id": "news_clients",
+      "items": 0,
       "new_candidates": 0
     },
     {
+      "id": "direct_seb",
+      "items": 144,
+      "new_candidates": 1
+    },
+    {
       "id": "direct_welo",
-      "items": 472,
+      "items": 474,
       "new_candidates": 0
     },
     {
@@ -103,22 +128,22 @@
     },
     {
       "id": "direct_anthropic",
-      "items": 666,
-      "new_candidates": 0
+      "items": 674,
+      "new_candidates": 3
     },
     {
       "id": "direct_openai",
-      "items": 883,
-      "new_candidates": 0
+      "items": 887,
+      "new_candidates": 2
     },
     {
       "id": "direct_stripe",
-      "items": 750,
+      "items": 747,
       "new_candidates": 0
     },
     {
       "id": "direct_datadog",
-      "items": 391,
+      "items": 388,
       "new_candidates": 0
     },
     {
@@ -133,7 +158,7 @@
     },
     {
       "id": "direct_gitlab",
-      "items": 229,
+      "items": 228,
       "new_candidates": 0
     },
     {
@@ -174,14 +199,33 @@
   ],
   "selected": [
     {
-      "source": "Remote OK",
-      "source_id": "remoteok",
-      "kind": "remoteok",
-      "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
-      "url": "https://remoteok.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639",
+      "source": "Jobicy",
+      "source_id": "jobicy",
+      "kind": "jobicy",
+      "title": "Platform Infrastructure Engineer EU/UK remote (m/f/d)",
+      "url": "https://jobicy.com/jobs/167818-platform-infrastructure-engineer-eu-uk-remote-m-f-d",
       "location": "Europe",
-      "company": "Grafana Labs",
-      "published": 1796524804.0,
+      "company": "Pliant",
+      "published": 1796618688.0,
+      "salary": "",
+      "remote": true,
+      "discovery_only": false,
+      "relocation_employer": false,
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 8,
+      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1796656629.4480085,
+      "category": "job"
+    },
+    {
+      "source": "Jobicy",
+      "source_id": "jobicy",
+      "kind": "jobicy",
+      "title": "Lead Software Engineer",
+      "url": "https://jobicy.com/jobs/167812-lead-software-engineer-3",
+      "location": "Europe",
+      "company": "saas.group",
+      "published": 1796618643.0,
       "salary": "",
       "remote": true,
       "discovery_only": false,
@@ -190,18 +234,18 @@
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 8,
       "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796616779.3135438,
+      "found_at": 1796656629.4480085,
       "category": "job"
     },
     {
-      "source": "Remote OK",
-      "source_id": "remoteok",
-      "kind": "remoteok",
-      "title": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
-      "url": "https://remoteok.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638",
+      "source": "Jobicy",
+      "source_id": "jobicy",
+      "kind": "jobicy",
+      "title": "Engineering Manager - Authentication & Authorisation *remote* (m/f/d)",
+      "url": "https://jobicy.com/jobs/167811-engineering-manager-authentication-authorisation-remote-m-f-d",
       "location": "Europe",
-      "company": "Grafana Labs",
-      "published": 1796523605.0,
+      "company": "Pliant",
+      "published": 1796618641.0,
       "salary": "",
       "remote": true,
       "discovery_only": false,
@@ -210,67 +254,48 @@
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 8,
       "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796616779.3135438,
+      "found_at": 1796656629.4480085,
       "category": "job"
     },
     {
-      "source": "OpenAI careers (direct)",
-      "source_id": "direct_openai",
-      "kind": "ashby",
-      "title": "Research Engineer / Research Scientist- Post Training",
-      "url": "https://jobs.ashbyhq.com/openai/1c516e9f-c97d-4a40-8529-9871dac615a5",
-      "location": "San Francisco",
-      "company": "OpenAI",
-      "published": null,
+      "source": "Jobicy",
+      "source_id": "jobicy",
+      "kind": "jobicy",
+      "title": "Full-Stack Engineer",
+      "url": "https://jobicy.com/jobs/167800-full-stack-engineer-13",
+      "location": "Europe",
+      "company": "saas.group",
+      "published": 1796618557.0,
       "salary": "",
-      "remote": false,
+      "remote": true,
       "discovery_only": false,
-      "relocation_employer": true,
+      "relocation_employer": false,
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1794033216.5155542,
+      "score": 8,
+      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1796656629.4480085,
       "category": "job"
     },
     {
-      "source": "OpenAI careers (direct)",
-      "source_id": "direct_openai",
-      "kind": "ashby",
-      "title": "Controls Engineer, BMS & EPMS",
-      "url": "https://jobs.ashbyhq.com/openai/a46ffc60-39c6-4b1e-bd0f-9c33a8b06703",
-      "location": "San Francisco",
-      "company": "OpenAI",
-      "published": null,
+      "source": "Jobicy",
+      "source_id": "jobicy",
+      "kind": "jobicy",
+      "title": "Security Engineer *EU/UK remote* (m/f/d)",
+      "url": "https://jobicy.com/jobs/167798-security-engineer-eu-uk-remote-m-f-d",
+      "location": "Europe",
+      "company": "Pliant",
+      "published": 1796618553.0,
       "salary": "",
-      "remote": false,
+      "remote": true,
       "discovery_only": false,
-      "relocation_employer": true,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1794033216.5155542,
-      "category": "job"
-    },
-    {
-      "source": "OpenAI careers (direct)",
-      "source_id": "direct_openai",
-      "kind": "ashby",
-      "title": "Controls Engineer, Power Generation and Microgird",
-      "url": "https://jobs.ashbyhq.com/openai/554a6565-0c9a-42e8-8f6f-a22ba23f336b",
-      "location": "San Francisco",
-      "company": "OpenAI",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
+      "relocation_employer": false,
       "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1794033216.5155542,
+      "score": 8,
+      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1796656629.4480085,
       "category": "job"
     }
   ],
-  "queued_candidates": 313
+  "queued_candidates": 318
 }
