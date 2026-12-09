@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-09T01:27:57+00:00",
+  "checked_at": "2026-12-09T13:15:31+00:00",
   "sources": [
     {
       "id": "remoteok",
       "items": 100,
-      "new_candidates": 1
+      "new_candidates": 2
     },
     {
       "id": "arbeitnow",
@@ -18,17 +18,17 @@
     },
     {
       "id": "remotive",
-      "items": 15,
+      "items": 13,
       "new_candidates": 0
     },
     {
       "id": "news_fellowships",
-      "items": 10,
+      "items": 9,
       "new_candidates": 0
     },
     {
       "id": "news_paid_training",
-      "items": 63,
+      "items": 65,
       "new_candidates": 0
     },
     {
@@ -38,17 +38,17 @@
     },
     {
       "id": "news_hackathons",
-      "items": 59,
+      "items": 60,
       "new_candidates": 0
     },
     {
       "id": "news_grants",
-      "items": 63,
+      "items": 66,
       "new_candidates": 0
     },
     {
       "id": "news_bounties",
-      "items": 29,
+      "items": 26,
       "new_candidates": 0
     },
     {
@@ -64,7 +64,7 @@
     {
       "id": "jobicy",
       "items": 100,
-      "new_candidates": 0
+      "new_candidates": 1
     },
     {
       "id": "hn_ai",
@@ -88,8 +88,7 @@
     },
     {
       "id": "social_x",
-      "items": 100,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "social_tiktok",
@@ -103,17 +102,17 @@
     },
     {
       "id": "news_clients",
-      "items": 1,
+      "items": 0,
       "new_candidates": 0
     },
     {
       "id": "direct_seb",
-      "items": 143,
-      "new_candidates": 0
+      "items": 148,
+      "new_candidates": 2
     },
     {
       "id": "direct_welo",
-      "items": 458,
+      "items": 463,
       "new_candidates": 0
     },
     {
@@ -128,33 +127,33 @@
     },
     {
       "id": "direct_anthropic",
-      "items": 679,
-      "new_candidates": 12
-    },
-    {
-      "id": "direct_openai",
-      "items": 880,
+      "items": 682,
       "new_candidates": 1
     },
     {
+      "id": "direct_openai",
+      "items": 882,
+      "new_candidates": 0
+    },
+    {
       "id": "direct_stripe",
-      "items": 738,
-      "new_candidates": 6
+      "items": 737,
+      "new_candidates": 1
     },
     {
       "id": "direct_datadog",
-      "items": 394,
-      "new_candidates": 4
+      "items": 395,
+      "new_candidates": 0
     },
     {
       "id": "direct_hpiq",
       "items": 27,
-      "new_candidates": 1
+      "new_candidates": 0
     },
     {
       "id": "direct_roblox",
       "items": 259,
-      "new_candidates": 2
+      "new_candidates": 0
     },
     {
       "id": "direct_gitlab",
@@ -163,12 +162,12 @@
     },
     {
       "id": "direct_cohere",
-      "items": 108,
+      "items": 109,
       "new_candidates": 0
     },
     {
       "id": "direct_n8n",
-      "items": 83,
+      "items": 81,
       "new_candidates": 0
     },
     {
@@ -199,14 +198,53 @@
   ],
   "selected": [
     {
+      "source": "Jobicy",
+      "source_id": "jobicy",
+      "kind": "jobicy",
+      "title": "Lead ML/AI Platform Engineer (EU, EMEA Remote)",
+      "url": "https://jobicy.com/jobs/168136-lead-ml-ai-platform-engineer-eu-emea-remote",
+      "location": "EMEA, Europe",
+      "company": "SavvyMoney",
+      "published": 1796789388.0,
+      "salary": "",
+      "remote": true,
+      "discovery_only": false,
+      "relocation_employer": false,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 8,
+      "region": "Kaugtöö: EMEA, Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1796822131.5970516,
+      "category": "job"
+    },
+    {
       "source": "Remote OK",
       "source_id": "remoteok",
       "kind": "remoteok",
-      "title": "System Engineering Manager, Commercial",
-      "url": "https://remoteok.com/remote-jobs/remote-system-engineering-manager-commercial-everpure-1138736",
+      "title": "DevOps Engineer (Deployment)",
+      "url": "https://remoteok.com/remote-jobs/remote-devops-engineer-deployment-intermedia-1138756",
       "location": "Europe",
-      "company": "Everpure",
-      "published": 1796691609.0,
+      "company": "Intermedia",
+      "published": 1796715609.0,
+      "salary": "",
+      "remote": true,
+      "discovery_only": false,
+      "relocation_employer": false,
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 8,
+      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1796822131.5970516,
+      "category": "job"
+    },
+    {
+      "source": "Remote OK",
+      "source_id": "remoteok",
+      "kind": "remoteok",
+      "title": "Senior Project Manager, Automation & AI Transformation",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-project-manager-automation-ai-transformation-ensono-1138743",
+      "location": "Europe",
+      "company": "Ensono",
+      "published": 1796700013.0,
       "salary": "",
       "remote": true,
       "discovery_only": false,
@@ -215,37 +253,17 @@
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 8,
       "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796779677.458857,
+      "found_at": 1796822131.5970516,
       "category": "job"
     },
     {
-      "source": "OpenAI careers (direct)",
-      "source_id": "direct_openai",
-      "kind": "ashby",
-      "title": "Solutions Engineer, Ads Solutions - NYC",
-      "url": "https://jobs.ashbyhq.com/openai/eb3b695e-6c60-4875-b8bc-8f4d5d8a9bbb",
-      "location": "San Francisco",
-      "company": "OpenAI",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1794251580.9036696,
-      "category": "job"
-    },
-    {
-      "source": "Datadog careers (direct)",
-      "source_id": "direct_datadog",
+      "source": "Anthropic careers (direct)",
+      "source_id": "direct_anthropic",
       "kind": "greenhouse",
-      "title": "Senior AI Research Engineer - GPU Systems & Kernels",
-      "url": "https://careers.datadoghq.com/detail/8365206?gh_jid=8365206",
-      "location": "Paris, France",
-      "company": "Datadog",
+      "title": "AI Outcomes Manager, Enterprise Tech",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454800008",
+      "location": "San Francisco, CA | New York City, NY",
+      "company": "Anthropic",
       "published": null,
       "salary": "",
       "remote": false,
@@ -254,18 +272,18 @@
       "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
-      "region": "Kolimine pärast pakkumist: Paris, France — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1794251580.9036696,
+      "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1794276396.840059,
       "category": "job"
     },
     {
-      "source": "Datadog careers (direct)",
-      "source_id": "direct_datadog",
+      "source": "Anthropic careers (direct)",
+      "source_id": "direct_anthropic",
       "kind": "greenhouse",
-      "title": "Senior AI Research Engineer - LLM Training & Inference Infrastructure",
-      "url": "https://careers.datadoghq.com/detail/8364908?gh_jid=8364908",
-      "location": "Paris, France",
-      "company": "Datadog",
+      "title": "Product Marketing Manager, Knowledge Work - Enterprise",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5470528008",
+      "location": "San Francisco, CA | New York City, NY",
+      "company": "Anthropic",
       "published": null,
       "salary": "",
       "remote": false,
@@ -274,30 +292,10 @@
       "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
-      "region": "Kolimine pärast pakkumist: Paris, France — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1794251580.9036696,
-      "category": "job"
-    },
-    {
-      "source": "Cohere careers (direct)",
-      "source_id": "direct_cohere",
-      "kind": "ashby",
-      "title": "Staff Software Engineer, Agentic Analytics",
-      "url": "https://jobs.ashbyhq.com/cohere/39cab400-c976-41d9-9002-880ac6985b64",
-      "location": "United States",
-      "company": "Cohere",
-      "published": null,
-      "salary": "",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: United States — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1794251580.9036696,
+      "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1794276396.840059,
       "category": "job"
     }
   ],
-  "queued_candidates": 355
+  "queued_candidates": 357
 }
