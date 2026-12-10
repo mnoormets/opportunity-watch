@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T04:16:30+00:00",
+  "checked_at": "2026-12-10T19:49:35+00:00",
   "sources": [
     {
       "id": "remoteok",
@@ -18,7 +18,7 @@
     },
     {
       "id": "remotive",
-      "items": 13,
+      "items": 14,
       "new_candidates": 0
     },
     {
@@ -28,27 +28,27 @@
     },
     {
       "id": "news_paid_training",
-      "items": 62,
-      "new_candidates": 0
-    },
-    {
-      "id": "news_ai_tasks",
-      "items": 7,
-      "new_candidates": 0
-    },
-    {
-      "id": "news_hackathons",
-      "items": 54,
-      "new_candidates": 0
-    },
-    {
-      "id": "news_grants",
       "items": 63,
       "new_candidates": 0
     },
     {
+      "id": "news_ai_tasks",
+      "items": 6,
+      "new_candidates": 0
+    },
+    {
+      "id": "news_hackathons",
+      "items": 58,
+      "new_candidates": 0
+    },
+    {
+      "id": "news_grants",
+      "items": 61,
+      "new_candidates": 0
+    },
+    {
       "id": "news_bounties",
-      "items": 30,
+      "items": 27,
       "new_candidates": 0
     },
     {
@@ -64,12 +64,12 @@
     {
       "id": "jobicy",
       "items": 100,
-      "new_candidates": 0
+      "new_candidates": 2
     },
     {
       "id": "hn_ai",
-      "items": 5,
-      "new_candidates": 0
+      "items": 8,
+      "new_candidates": 1
     },
     {
       "id": "hn_ml",
@@ -108,12 +108,12 @@
     },
     {
       "id": "direct_seb",
-      "items": 148,
+      "items": 150,
       "new_candidates": 0
     },
     {
       "id": "direct_welo",
-      "items": 462,
+      "items": 473,
       "new_candidates": 0
     },
     {
@@ -128,23 +128,23 @@
     },
     {
       "id": "direct_anthropic",
-      "items": 684,
-      "new_candidates": 4
+      "items": 701,
+      "new_candidates": 6
     },
     {
       "id": "direct_openai",
-      "items": 877,
-      "new_candidates": 5
+      "items": 895,
+      "new_candidates": 7
     },
     {
       "id": "direct_stripe",
-      "items": 737,
-      "new_candidates": 1
+      "items": 726,
+      "new_candidates": 0
     },
     {
       "id": "direct_datadog",
-      "items": 390,
-      "new_candidates": 0
+      "items": 385,
+      "new_candidates": 1
     },
     {
       "id": "direct_hpiq",
@@ -153,8 +153,8 @@
     },
     {
       "id": "direct_roblox",
-      "items": 259,
-      "new_candidates": 3
+      "items": 258,
+      "new_candidates": 1
     },
     {
       "id": "direct_gitlab",
@@ -168,7 +168,7 @@
     },
     {
       "id": "direct_n8n",
-      "items": 81,
+      "items": 84,
       "new_candidates": 0
     },
     {
@@ -199,50 +199,52 @@
   ],
   "selected": [
     {
-      "source": "SEB careers (direct)",
-      "source_id": "direct_seb",
-      "kind": "lever",
-      "title": "Android Developer | SEB, Solna",
-      "url": "https://jobs.eu.lever.co/seb/83ba27de-8085-4f05-b901-8d53112fa722",
-      "location": "Solna",
-      "company": "SEB",
-      "published": null,
-      "salary": "",
-      "remote": false,
+      "source": "Jobicy",
+      "source_id": "jobicy",
+      "kind": "jobicy",
+      "title": "Engineering Manager, Rewards",
+      "url": "https://jobicy.com/jobs/168393-engineering-manager-rewards",
+      "location": "EMEA, USA",
+      "company": "Consensys",
+      "published": 1796918421.0,
+      "salary": "185000–261000 USD / yearly",
+      "remote": true,
       "discovery_only": false,
-      "relocation_employer": true,
+      "relocation_employer": false,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Solna — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1794303673.8996994,
+      "score": 10,
+      "region": "Kaugtöö: EMEA, USA — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1796932175.7960694,
       "category": "job"
     },
     {
-      "source": "SEB careers (direct)",
-      "source_id": "direct_seb",
-      "kind": "lever",
-      "title": "iOS Developer | SEB, Solna",
-      "url": "https://jobs.eu.lever.co/seb/e1bad732-04d5-4476-aeae-b08e54e05183",
-      "location": "Solna",
-      "company": "SEB",
-      "published": null,
+      "source": "Jobicy",
+      "source_id": "jobicy",
+      "kind": "jobicy",
+      "title": "Senior Solutions Engineer EMEA, GraphAware",
+      "url": "https://jobicy.com/jobs/168363-senior-solutions-engineer-emea-graphaware",
+      "location": "Europe",
+      "company": "Neo4j",
+      "published": 1796906898.0,
       "salary": "",
-      "remote": false,
+      "remote": true,
       "discovery_only": false,
-      "relocation_employer": true,
+      "relocation_employer": false,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Solna — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1794303673.8996994,
+      "score": 8,
+      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1796932175.7960694,
       "category": "job"
     },
     {
       "source": "Anthropic careers (direct)",
       "source_id": "direct_anthropic",
       "kind": "greenhouse",
-      "title": "Global Head of Renewals, Product & Engineering",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5237923008",
-      "location": "San Francisco, CA | New York City, NY",
+      "title": "Engineering Manager, Agent Security Partnerships",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5394611008",
+      "location": "New York City, NY | Seattle, WA; San Francisco, CA | New York City, NY",
       "company": "Anthropic",
       "published": null,
       "salary": "",
@@ -252,49 +254,48 @@
       "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
+      "region": "Kolimine pärast pakkumist: New York City, NY | Seattle, WA; San Francisco, CA | New York City, NY — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1794349479.744783,
+      "category": "job"
+    },
+    {
+      "source": "Anthropic careers (direct)",
+      "source_id": "direct_anthropic",
+      "kind": "greenhouse",
+      "title": "Security Engineer, RF and Technical Surveillance Countermeasures",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5476579008",
+      "location": "San Francisco, CA | New York City, NY",
+      "company": "Anthropic",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
       "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1794303673.8996994,
+      "found_at": 1794349479.744783,
       "category": "job"
     },
     {
-      "source": "OpenAI careers (direct)",
-      "source_id": "direct_openai",
-      "kind": "ashby",
-      "title": "Applied AI Engineering Manager, Startups | Greenfield",
-      "url": "https://jobs.ashbyhq.com/openai/c0586c46-6b10-482f-af1c-a5b7eb196b3b",
-      "location": "London, UK",
-      "company": "OpenAI",
-      "published": null,
+      "source": "Hacker News: ai",
+      "source_id": "hn_ai",
+      "kind": "hn",
+      "title": "MLT Business Consulting | Commission-only Closer / Setter | REMOTE (worldwide) | Commission only, 40% per sale We're a small consulting firm based in Rome, Italy, selling personalized action plans for entrepreneurs (stra",
+      "url": "https://news.ycombinator.com/item?id=50838749",
+      "location": "",
+      "company": "",
+      "published": 1796913232.0,
       "salary": "",
       "remote": true,
       "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "relocation_employer": false,
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: London, UK — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1794303673.8996994,
-      "category": "job"
-    },
-    {
-      "source": "OpenAI careers (direct)",
-      "source_id": "direct_openai",
-      "kind": "ashby",
-      "title": "RTL Design Engineer, Networking / NoC",
-      "url": "https://jobs.ashbyhq.com/openai/ead83ff6-7a58-43dd-b7da-b85e7ddd679c",
-      "location": "San Francisco",
-      "company": "OpenAI",
-      "published": null,
-      "salary": "",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1794303673.8996994,
-      "category": "job"
+      "score": 8,
+      "region": "Kaugtöö Eestist — kuulutuses ülemaailmne või Eestit hõlmav piirkond",
+      "found_at": 1796932175.7960694,
+      "category": "secondary"
     }
   ],
-  "queued_candidates": 356
+  "queued_candidates": 363
 }
