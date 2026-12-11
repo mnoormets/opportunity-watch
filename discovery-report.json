@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T19:49:35+00:00",
+  "checked_at": "2026-12-11T09:53:15+00:00",
   "sources": [
     {
       "id": "remoteok",
@@ -23,12 +23,12 @@
     },
     {
       "id": "news_fellowships",
-      "items": 10,
+      "items": 9,
       "new_candidates": 0
     },
     {
       "id": "news_paid_training",
-      "items": 63,
+      "items": 64,
       "new_candidates": 0
     },
     {
@@ -38,17 +38,17 @@
     },
     {
       "id": "news_hackathons",
-      "items": 58,
-      "new_candidates": 0
-    },
-    {
-      "id": "news_grants",
       "items": 61,
       "new_candidates": 0
     },
     {
+      "id": "news_grants",
+      "items": 63,
+      "new_candidates": 0
+    },
+    {
       "id": "news_bounties",
-      "items": 27,
+      "items": 38,
       "new_candidates": 0
     },
     {
@@ -64,16 +64,16 @@
     {
       "id": "jobicy",
       "items": 100,
-      "new_candidates": 2
+      "new_candidates": 0
     },
     {
       "id": "hn_ai",
-      "items": 8,
-      "new_candidates": 1
+      "items": 7,
+      "new_candidates": 0
     },
     {
       "id": "hn_ml",
-      "items": 0,
+      "items": 1,
       "new_candidates": 0
     },
     {
@@ -108,7 +108,7 @@
     },
     {
       "id": "direct_seb",
-      "items": 150,
+      "items": 141,
       "new_candidates": 0
     },
     {
@@ -128,23 +128,23 @@
     },
     {
       "id": "direct_anthropic",
-      "items": 701,
-      "new_candidates": 6
+      "items": 704,
+      "new_candidates": 0
     },
     {
       "id": "direct_openai",
-      "items": 895,
-      "new_candidates": 7
+      "items": 901,
+      "new_candidates": 0
     },
     {
       "id": "direct_stripe",
-      "items": 726,
+      "items": 727,
       "new_candidates": 0
     },
     {
       "id": "direct_datadog",
-      "items": 385,
-      "new_candidates": 1
+      "items": 396,
+      "new_candidates": 0
     },
     {
       "id": "direct_hpiq",
@@ -153,12 +153,12 @@
     },
     {
       "id": "direct_roblox",
-      "items": 258,
-      "new_candidates": 1
+      "items": 257,
+      "new_candidates": 0
     },
     {
       "id": "direct_gitlab",
-      "items": 233,
+      "items": 232,
       "new_candidates": 0
     },
     {
@@ -199,53 +199,13 @@
   ],
   "selected": [
     {
-      "source": "Jobicy",
-      "source_id": "jobicy",
-      "kind": "jobicy",
-      "title": "Engineering Manager, Rewards",
-      "url": "https://jobicy.com/jobs/168393-engineering-manager-rewards",
-      "location": "EMEA, USA",
-      "company": "Consensys",
-      "published": 1796918421.0,
-      "salary": "185000–261000 USD / yearly",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": false,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 10,
-      "region": "Kaugtöö: EMEA, USA — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796932175.7960694,
-      "category": "job"
-    },
-    {
-      "source": "Jobicy",
-      "source_id": "jobicy",
-      "kind": "jobicy",
-      "title": "Senior Solutions Engineer EMEA, GraphAware",
-      "url": "https://jobicy.com/jobs/168363-senior-solutions-engineer-emea-graphaware",
-      "location": "Europe",
-      "company": "Neo4j",
-      "published": 1796906898.0,
-      "salary": "",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": false,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 8,
-      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1796932175.7960694,
-      "category": "job"
-    },
-    {
-      "source": "Anthropic careers (direct)",
-      "source_id": "direct_anthropic",
-      "kind": "greenhouse",
-      "title": "Engineering Manager, Agent Security Partnerships",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5394611008",
-      "location": "New York City, NY | Seattle, WA; San Francisco, CA | New York City, NY",
-      "company": "Anthropic",
+      "source": "SEB careers (direct)",
+      "source_id": "direct_seb",
+      "kind": "lever",
+      "title": "Senior Database Developer to Payment Platform | SEB, Örebro",
+      "url": "https://jobs.eu.lever.co/seb/967179a1-33c6-40d4-bd12-0a2b30a3d4d6",
+      "location": "Örebro",
+      "company": "SEB",
       "published": null,
       "salary": "",
       "remote": false,
@@ -254,18 +214,78 @@
       "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
-      "region": "Kolimine pärast pakkumist: New York City, NY | Seattle, WA; San Francisco, CA | New York City, NY — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1794349479.744783,
+      "region": "Kolimine pärast pakkumist: Örebro — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1794417264.4611142,
       "category": "job"
     },
     {
-      "source": "Anthropic careers (direct)",
-      "source_id": "direct_anthropic",
+      "source": "SEB careers (direct)",
+      "source_id": "direct_seb",
+      "kind": "lever",
+      "title": "Senior Security Engineer – Microsoft Security | SEB, Solna",
+      "url": "https://jobs.eu.lever.co/seb/1a8cc050-4f08-4bdb-acea-b77733aa6876",
+      "location": "Solna",
+      "company": "SEB",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: Solna — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1794417264.4611142,
+      "category": "job"
+    },
+    {
+      "source": "OpenAI careers (direct)",
+      "source_id": "direct_openai",
+      "kind": "ashby",
+      "title": "Manager, Applied AI Architects (Australia)",
+      "url": "https://jobs.ashbyhq.com/openai/f4552c9d-e15f-4f2c-bf03-fd2cc1e11068",
+      "location": "Sydney, Australia",
+      "company": "OpenAI",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: Sydney, Australia — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1794417264.4611142,
+      "category": "job"
+    },
+    {
+      "source": "Stripe careers (direct)",
+      "source_id": "direct_stripe",
       "kind": "greenhouse",
-      "title": "Security Engineer, RF and Technical Surveillance Countermeasures",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5476579008",
-      "location": "San Francisco, CA | New York City, NY",
-      "company": "Anthropic",
+      "title": "Engineering Manager, Adaptive Pricing",
+      "url": "https://stripe.com/jobs/search?gh_jid=8350430",
+      "location": "N/A",
+      "company": "Stripe",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: N/A — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1794417264.4611142,
+      "category": "job"
+    },
+    {
+      "source": "Stripe careers (direct)",
+      "source_id": "direct_stripe",
+      "kind": "greenhouse",
+      "title": "Finance and Strategy Data Analyst",
+      "url": "https://stripe.com/jobs/search?gh_jid=8364868",
+      "location": "Bengaluru",
+      "company": "Stripe",
       "published": null,
       "salary": "",
       "remote": false,
@@ -273,29 +293,10 @@
       "relocation_employer": true,
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1794349479.744783,
+      "region": "Kolimine pärast pakkumist: Bengaluru — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1794417264.4611142,
       "category": "job"
-    },
-    {
-      "source": "Hacker News: ai",
-      "source_id": "hn_ai",
-      "kind": "hn",
-      "title": "MLT Business Consulting | Commission-only Closer / Setter | REMOTE (worldwide) | Commission only, 40% per sale We're a small consulting firm based in Rome, Italy, selling personalized action plans for entrepreneurs (stra",
-      "url": "https://news.ycombinator.com/item?id=50838749",
-      "location": "",
-      "company": "",
-      "published": 1796913232.0,
-      "salary": "",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": false,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 8,
-      "region": "Kaugtöö Eestist — kuulutuses ülemaailmne või Eestit hõlmav piirkond",
-      "found_at": 1796932175.7960694,
-      "category": "secondary"
     }
   ],
-  "queued_candidates": 363
+  "queued_candidates": 346
 }
