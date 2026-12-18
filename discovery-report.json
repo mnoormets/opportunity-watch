@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T19:29:52+00:00",
+  "checked_at": "2026-12-18T22:58:58+00:00",
   "sources": [
     {
       "id": "remoteok",
@@ -17,18 +17,23 @@
       "new_candidates": 0
     },
     {
+      "id": "remotive",
+      "items": 13,
+      "new_candidates": 0
+    },
+    {
       "id": "news_fellowships",
       "items": 6,
       "new_candidates": 0
     },
     {
       "id": "news_paid_training",
-      "items": 66,
+      "items": 65,
       "new_candidates": 0
     },
     {
       "id": "news_ai_tasks",
-      "items": 3,
+      "items": 2,
       "new_candidates": 0
     },
     {
@@ -38,7 +43,7 @@
     },
     {
       "id": "news_grants",
-      "items": 70,
+      "items": 69,
       "new_candidates": 0
     },
     {
@@ -63,7 +68,7 @@
     },
     {
       "id": "hn_ai",
-      "items": 6,
+      "items": 5,
       "new_candidates": 0
     },
     {
@@ -77,8 +82,28 @@
       "new_candidates": 0
     },
     {
+      "id": "social_youtube",
+      "items": 98,
+      "new_candidates": 0
+    },
+    {
+      "id": "social_x",
+      "items": 100,
+      "new_candidates": 0
+    },
+    {
+      "id": "social_tiktok",
+      "items": 100,
+      "new_candidates": 0
+    },
+    {
       "id": "news_corps",
       "items": 3,
+      "new_candidates": 0
+    },
+    {
+      "id": "news_clients",
+      "items": 1,
       "new_candidates": 0
     },
     {
@@ -103,23 +128,23 @@
     },
     {
       "id": "direct_anthropic",
-      "items": 722,
+      "items": 726,
       "new_candidates": 2
     },
     {
       "id": "direct_openai",
-      "items": 904,
-      "new_candidates": 1
+      "items": 908,
+      "new_candidates": 5
     },
     {
       "id": "direct_stripe",
-      "items": 744,
-      "new_candidates": 1
+      "items": 742,
+      "new_candidates": 0
     },
     {
       "id": "direct_datadog",
-      "items": 393,
-      "new_candidates": 0
+      "items": 392,
+      "new_candidates": 1
     },
     {
       "id": "direct_hpiq",
@@ -128,8 +153,8 @@
     },
     {
       "id": "direct_roblox",
-      "items": 255,
-      "new_candidates": 3
+      "items": 260,
+      "new_candidates": 4
     },
     {
       "id": "direct_gitlab",
@@ -138,8 +163,8 @@
     },
     {
       "id": "direct_cohere",
-      "items": 131,
-      "new_candidates": 0
+      "items": 134,
+      "new_candidates": 2
     },
     {
       "id": "direct_n8n",
@@ -172,103 +197,6 @@
       "new_candidates": 0
     }
   ],
-  "selected": [
-    {
-      "source": "Datadog careers (direct)",
-      "source_id": "direct_datadog",
-      "kind": "greenhouse",
-      "title": "AI Research Engineer - Datadog AI Research",
-      "url": "https://careers.datadoghq.com/detail/7194969?gh_jid=7194969",
-      "location": "Paris, France",
-      "company": "Datadog",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Paris, France — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1795127329.287652,
-      "category": "job"
-    },
-    {
-      "source": "Datadog careers (direct)",
-      "source_id": "direct_datadog",
-      "kind": "greenhouse",
-      "title": "AI Research Scientist - Datadog AI Research",
-      "url": "https://careers.datadoghq.com/detail/6652564?gh_jid=6652564",
-      "location": "Paris, France",
-      "company": "Datadog",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Paris, France — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1795127329.287652,
-      "category": "job"
-    },
-    {
-      "source": "Datadog careers (direct)",
-      "source_id": "direct_datadog",
-      "kind": "greenhouse",
-      "title": "Enterprise Automation Engineer",
-      "url": "https://careers.datadoghq.com/detail/8404061?gh_jid=8404061",
-      "location": "New York, New York, USA",
-      "company": "Datadog",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: New York, New York, USA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1795127329.287652,
-      "category": "job"
-    },
-    {
-      "source": "Datadog careers (direct)",
-      "source_id": "direct_datadog",
-      "kind": "greenhouse",
-      "title": "Mid-Market Sales Engineer (Dubai)",
-      "url": "https://careers.datadoghq.com/detail/8383542?gh_jid=8383542",
-      "location": "Dubai, United Arab Emirates",
-      "company": "Datadog",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Dubai, United Arab Emirates — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1795127329.287652,
-      "category": "job"
-    },
-    {
-      "source": "Anthropic careers (direct)",
-      "source_id": "direct_anthropic",
-      "kind": "greenhouse",
-      "title": "Applied AI Architect, Beneficial Deployment",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
-      "location": "Sydney, Australia",
-      "company": "Anthropic",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Sydney, Australia — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1795145945.7887836,
-      "category": "job"
-    }
-  ],
-  "queued_candidates": 346
+  "selected": [],
+  "queued_candidates": 360
 }
