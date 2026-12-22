@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-21T22:50:03+00:00",
+  "checked_at": "2026-12-22T03:34:40+00:00",
   "sources": [
     {
       "id": "remoteok",
       "items": 99,
-      "new_candidates": 0
+      "new_candidates": 1
     },
     {
       "id": "arbeitnow",
       "items": 300,
-      "new_candidates": 1
+      "new_candidates": 0
     },
     {
       "id": "startup",
@@ -17,49 +17,36 @@
       "new_candidates": 0
     },
     {
-      "id": "remotive",
-      "items": 13,
-      "new_candidates": 0
-    },
-    {
       "id": "news_fellowships",
-      "items": 15,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_paid_training",
-      "items": 72,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_ai_tasks",
-      "items": 3,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_hackathons",
-      "items": 73,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_grants",
-      "items": 68,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_bounties",
-      "items": 68,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_paid_research",
-      "items": 0,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_estonia",
-      "items": 0,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "jobicy",
@@ -68,7 +55,7 @@
     },
     {
       "id": "hn_ai",
-      "items": 1,
+      "items": 0,
       "new_candidates": 0
     },
     {
@@ -82,34 +69,13 @@
       "new_candidates": 0
     },
     {
-      "id": "social_youtube",
-      "items": 96,
-      "new_candidates": 0
-    },
-    {
-      "id": "social_x",
-      "items": 100,
-      "new_candidates": 0
-    },
-    {
-      "id": "social_tiktok",
-      "items": 100,
-      "new_candidates": 0
-    },
-    {
       "id": "news_corps",
-      "items": 3,
-      "new_candidates": 0
-    },
-    {
-      "id": "news_clients",
-      "items": 1,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "direct_seb",
-      "items": 122,
-      "new_candidates": 1
+      "items": 112,
+      "new_candidates": 0
     },
     {
       "id": "direct_welo",
@@ -128,23 +94,23 @@
     },
     {
       "id": "direct_anthropic",
-      "items": 723,
-      "new_candidates": 3
+      "items": 730,
+      "new_candidates": 0
     },
     {
       "id": "direct_openai",
-      "items": 895,
+      "items": 892,
       "new_candidates": 0
     },
     {
       "id": "direct_stripe",
-      "items": 733,
+      "items": 732,
       "new_candidates": 0
     },
     {
       "id": "direct_datadog",
-      "items": 393,
-      "new_candidates": 3
+      "items": 395,
+      "new_candidates": 0
     },
     {
       "id": "direct_hpiq",
@@ -153,7 +119,7 @@
     },
     {
       "id": "direct_roblox",
-      "items": 257,
+      "items": 256,
       "new_candidates": 0
     },
     {
@@ -164,7 +130,7 @@
     {
       "id": "direct_cohere",
       "items": 139,
-      "new_candidates": 1
+      "new_candidates": 0
     },
     {
       "id": "direct_n8n",
@@ -183,66 +149,103 @@
     },
     {
       "id": "news_estonia_jobs",
-      "items": 0,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_early_career",
-      "items": 1,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_shopify",
-      "items": 0,
-      "new_candidates": 0
+      "error": "FetchError"
     }
   ],
   "selected": [
     {
-      "source": "Arbeitnow",
-      "source_id": "arbeitnow",
-      "kind": "arbeitnow",
-      "title": "Product Marketing Manager | AI-native (d/f/m)",
-      "url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-product-marketing-manager-ai-native-57143",
-      "location": "🇪🇺 Europe (remote)",
-      "company": "Luminovo GmbH",
-      "published": 1797878420.0,
+      "source": "Remote OK",
+      "source_id": "remoteok",
+      "kind": "remoteok",
+      "title": "Senior Manager, Software Engineering",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
+      "location": "Worldwide",
+      "company": "Freenome",
+      "published": 1797811210.0,
       "salary": "",
-      "remote": false,
+      "remote": true,
       "discovery_only": false,
       "relocation_employer": false,
       "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 8,
-      "region": "Kaugtöö: 🇪🇺 Europe (remote) — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1797893402.9900181,
+      "region": "Kaugtöö: Worldwide — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1797910479.9693086,
       "category": "job"
     },
     {
-      "source": "SEB careers (direct)",
-      "source_id": "direct_seb",
-      "kind": "lever",
-      "title": "Business Developer in Digital Channels Tribe | SEB, Tallinn",
-      "url": "https://jobs.eu.lever.co/seb/c2039888-9a53-4d22-87fc-69c7e8074f51",
-      "location": "Tallinn",
-      "company": "SEB",
+      "source": "Datadog careers (direct)",
+      "source_id": "direct_datadog",
+      "kind": "greenhouse",
+      "title": "Manager 2, Forward Deployed Engineering - Implementation Services",
+      "url": "https://careers.datadoghq.com/detail/8380309?gh_jid=8380309",
+      "location": "New York, New York, USA",
+      "company": "Datadog",
       "published": null,
       "salary": "",
       "remote": false,
       "discovery_only": false,
       "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 8,
-      "region": "Eesti — kohapeal või kaugtöö",
-      "found_at": 1797893402.9900181,
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: New York, New York, USA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1795542847.4611712,
+      "category": "job"
+    },
+    {
+      "source": "Anthropic careers (direct)",
+      "source_id": "direct_anthropic",
+      "kind": "greenhouse",
+      "title": "Engineering Manager, Labs",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5369102008",
+      "location": "San Francisco, CA | New York City, NY",
+      "company": "Anthropic",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1795571648.121298,
       "category": "job"
     },
     {
       "source": "OpenAI careers (direct)",
       "source_id": "direct_openai",
       "kind": "ashby",
-      "title": "Global Head of Applied AI Engineering, SMB / Mid-Market",
-      "url": "https://jobs.ashbyhq.com/openai/07fddd60-30a7-45fb-8564-f0ad1cd75716",
+      "title": "Forward Deployed Engineer (FDE), Life Sciences - London",
+      "url": "https://jobs.ashbyhq.com/openai/d2ab1c9b-5c0c-4b43-a7c3-c9301854c023",
+      "location": "London, UK",
+      "company": "OpenAI",
+      "published": null,
+      "salary": "",
+      "remote": true,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: London, UK — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1795571648.121298,
+      "category": "job"
+    },
+    {
+      "source": "OpenAI careers (direct)",
+      "source_id": "direct_openai",
+      "kind": "ashby",
+      "title": "Product Marketing Manager, SMB",
+      "url": "https://jobs.ashbyhq.com/openai/894ba35c-c6b6-4cf0-9451-f996aa695e49",
       "location": "San Francisco",
       "company": "OpenAI",
       "published": null,
@@ -254,47 +257,9 @@
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
       "region": "Kolimine pärast pakkumist: San Francisco — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1795542847.4611712,
-      "category": "job"
-    },
-    {
-      "source": "Stripe careers (direct)",
-      "source_id": "direct_stripe",
-      "kind": "greenhouse",
-      "title": "Infrastructure Engineer, Workflow Engine",
-      "url": "https://stripe.com/jobs/search?gh_jid=8414532",
-      "location": "Seattle, WA",
-      "company": "Stripe",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Seattle, WA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1795542847.4611712,
-      "category": "job"
-    },
-    {
-      "source": "Stripe careers (direct)",
-      "source_id": "direct_stripe",
-      "kind": "greenhouse",
-      "title": "Software Engineer, Experimental Projects",
-      "url": "https://stripe.com/jobs/search?gh_jid=8394936",
-      "location": "New York City",
-      "company": "Stripe",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: New York City — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1795542847.4611712,
+      "found_at": 1795571648.121298,
       "category": "job"
     }
   ],
-  "queued_candidates": 325
+  "queued_candidates": 321
 }

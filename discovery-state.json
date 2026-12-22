@@ -83358,27 +83358,115 @@
     "5cf82b494da930558ad0d099701e56b262f351ca47cf45c62cfda5d5e97d317f": 1797893402.9900181,
     "16d27ded90ea8df257fd9cead84d42e13bd12aa04c789ed1920b74cfa8964ac3": 1797893402.9900181,
     "cae2e4a113a2b09c6fbdd6edff145adb88a28a560f6380703c24bd622d42d980": 1797893402.9900181,
-    "1013b99745863ea4394e2f614a6135922f4fc887b9b1096d4bafaddea63bf55c": 1797893402.9900181
+    "1013b99745863ea4394e2f614a6135922f4fc887b9b1096d4bafaddea63bf55c": 1797893402.9900181,
+    "7df045d81555d2e14ee3820335d4ff39f994892ec4bb3817eb3553c4c6a0ea0c": 1797910479.9693086,
+    "c460bc1dc15a5a43859c355556086ef3f8bdcbdd6247e5b604149767cf5ed23c": 1797910479.9693086,
+    "32a904fd7f4017c910532c42b93cf1980705c4460c22545e9fa04210cee10e60": 1797910479.9693086,
+    "81f1094a839a2d271ece0889372b8bc51c37ec91ccb6686d962cacc1025b3b1d": 1797910479.9693086,
+    "6f8727dcfa1380395bdd0a8d4f0753e91f57e0c5a3a24d1dc0b26584603c17d6": 1797910479.9693086,
+    "cfa68ecf7098c7cf40fc2ab9df02b09a841a6cfb810326d81b6ce462afbb521e": 1797910479.9693086,
+    "038183bc57f2b2e72880aebf1ac9a784c0891e55556f72dc842be4b2f731a0ef": 1797910479.9693086,
+    "8bae913124f4218ffd765cc94c413db30609f6418394ef3d791271c746c212f2": 1797910479.9693086,
+    "ee70d08652be702094da7acfdc975229ded0949082643cce129ff652e3ad022c": 1797910479.9693086,
+    "2fc357cb93e3514b8b88b366087fee145d991749c9d62eb9e2decf412ada6f6a": 1797910479.9693086,
+    "e45a839d8bd52964824a2dae9548e34840c7514516fe233cf74222654f8e4048": 1797910479.9693086,
+    "52c78c4bf54291a83c6441bace808b73ae337fb1ba9589f9203db603643b7b9a": 1797910479.9693086,
+    "fab9d6320da548f7c93c565928a6ca9e57ad66b122667aaa6fb44aff4a84aae0": 1797910479.9693086,
+    "05b78e9f51b02383ce01d6e57819949a013931f06658929e082b9edb48b82428": 1797910479.9693086,
+    "5579d18ea39b3eea7d97f71fbdf2dca1dc421405d5f1c0fe4a2ab014a8250aad": 1797910479.9693086,
+    "a61a43d366db2657502a6980645d97d65330dccb1c94194c42407ca352fc5e5d": 1797910479.9693086,
+    "3faa64499b2b0cbcd31c29c09561ee415d22131894ac6f1fd2cd9f2d622a9f27": 1797910479.9693086,
+    "d69ee87569699c1433a48ece6147690f82d6bce07bcfc27200ae6f0af0ed88ce": 1797910479.9693086,
+    "56bf2dc8251a06d0bf525deca39fa821fbc800e324496e5c5e866eb05bcd16a8": 1797910479.9693086,
+    "4e6146bdac91b3754cc88dd24df7c91712f238998e7251f3f058df6e36112d3a": 1797910479.9693086,
+    "ce5eaedc6cd51829d7e273557c789ce91ee1e3bdfba38b3c13cba48495be7871": 1797910479.9693086,
+    "bbf457a5670d05e0c5316f6c9e97fea9d210675ba7aab6e30f54aa3b5ac9de67": 1797910479.9693086,
+    "c744bb14e26cd7d035c2fad951cf346e4047ad6ebf5ba15a512efe3fa12d26eb": 1797910479.9693086,
+    "5ed45509c2ef42010006dd6695d904b759c3c2386004ca0a6c941251e1bc208c": 1797910479.9693086,
+    "1aa221d1c16bac48b38cc48c456e7a39c00c495b9e98d1d4033c4ba6f7803869": 1797910479.9693086,
+    "d562498b608c3c7d195af8f52a507d7b05f4706f9429f74c9c79778668550690": 1797910479.9693086,
+    "6846926d33aeefbd87ce21620d1433261f13af614499211cd5f788924f087b86": 1797910479.9693086,
+    "0fc85989fd3bdba35e3a7ae60d1c0fd8f2766c466b13e1a87182c61e2347c998": 1797910479.9693086,
+    "73aec1ae17136ec39334458c20110a4a98ccf0dd5f5094e979956341dba22e42": 1797910479.9693086,
+    "d482598c2841f5479762682956b64b747e3e917d8e6621ccdbf77a2aafe5e82e": 1797910479.9693086,
+    "9f8e88680ed322e1681eaea0a5d71b36c441498bdb7a07a9741fe7f7b8b44b82": 1797910479.9693086,
+    "d6ec2d94fcde512eacb4b98b373ec03fe7d55c39d55700f34aa99b084b7e6d9b": 1797910479.9693086,
+    "51624080f64a658dcb28675a2a7f9b71118df3fa8940e3f625457ba443e804a7": 1797910479.9693086,
+    "1b4318386c2c4ac848e9b4206f31668240a13f624796141dd1006c6be715c195": 1797910479.9693086,
+    "b0b0661540fbb8ad114451d75d0a0419a844503e6950745fe41e09a1a0123aa2": 1797910479.9693086,
+    "9733060c87f8224f7039ae55f9229711d520e6440763a35016baccee7afd6669": 1797910479.9693086,
+    "d96dacde473e5680cd8322c3c01b63147313ba049a28ed20e3a46fa368c508a1": 1797910479.9693086,
+    "2ed290f33ff1b7e72a6c3d9a330e534d8aa33a36310c6268216f1c135cb9cb1f": 1797910479.9693086,
+    "47afdf0c4d7dd9f376d6aa6e0c9e684ebd64f05acfff6dc0381068a22506d35b": 1797910479.9693086,
+    "7afc6a599adc8648a80099c932d5c65e4d046153b4c75ab97adc1a77f39062e6": 1797910479.9693086,
+    "2b265488be7524a48e577f415aa7ffd7a4ae3bd8dddcb2241beb298fef23f6f3": 1797910479.9693086,
+    "9c003b5738fee126c537b459abc480c7b171e53f5abd8f055a27b4830028b761": 1797910479.9693086,
+    "5a84fea0d5bc1598f29eb37423c5fc911160f207e487cc4a7b9c6e1d0f3895f8": 1797910479.9693086,
+    "761f452c67d8eb399e9a49400dccdf15629aa61ceb31a3da943a12a7b261ff0c": 1797910479.9693086,
+    "94259823848e8a69bbd8b0a2ac0008aafabe97d936a44d702a284e506e679f91": 1797910479.9693086,
+    "eaea2ad0847ac25b043211e7f957075e80f99743d70714b54bd17497266f725c": 1797910479.9693086,
+    "9f5b7a05c058d54bba689d77ce6227a8eca359c2a0e951f8516b08104cd7524e": 1797910479.9693086,
+    "f0ca02863a0641afb0080d85c28fbacc0f93002f7cd1fc4f92d3ca9ed764a269": 1797910479.9693086,
+    "1224ed329b3bc76662ac5066c83764f1898713f9ebe9a25a5bb5fd8e0b98d4b4": 1797910479.9693086,
+    "b90e02483d6ecb98a1eae0b3e5fbb978f8e421d2a4a364ecde6b064de59edd97": 1797910479.9693086,
+    "cfec6fbcf60e8b7053e2f5961c11afd5bf1a80733ab4b83f5fbf20e618f2ee42": 1797910479.9693086,
+    "5f76fc429082cd07db61b784eda3933d3e733219f89db6f2ebfb40a0f51ab6d6": 1797910479.9693086,
+    "fd3edfa293e0d69b9e189e6356971b5d5898e611264be8b30a2053cace6e29f8": 1797910479.9693086,
+    "991ef992522322dd4d2fc5b7c3b0b4bec4c89e212253b2ccbf6de9792a1ef55e": 1797910479.9693086,
+    "3570322b86b1fca313a0628ba1f0fb88b3a6bd3da2916eb4b45ab87ff2bf597b": 1797910479.9693086,
+    "447f641e54ce010a5905d4e7ae06bb33a3e13bb7288e7e298f2753fb282676cd": 1797910479.9693086,
+    "5b057958bf5db071508ff2082ad6488c509fe969c629651b3cb3c579b6041fbf": 1797910479.9693086,
+    "a8ada6c77fcec19ae661feeefff2a61862af881a019fd2efff615e95ce313ea4": 1797910479.9693086,
+    "7d2f36b0ab651af9f850a35c6dc476e056c3374467a12ee3d24fc361c74dc826": 1797910479.9693086,
+    "b2b1fb226bd3a1805168f961425f5d384fc3e7d7ec08d36de228194f98611838": 1797910479.9693086,
+    "ce0311d9d04a9b72932b6a9846f1e68fd4cfea22ca7856a0520fa9f3fef4e1a5": 1797910479.9693086,
+    "e41f71ea09154ee5fe9a4005f2b18e39b80661f11f1d347c060002a50447fbcf": 1797910479.9693086,
+    "d3ca637f1ea29735110c813303ca423c1a26e9db97bac77353ca8fc8603aa507": 1797910479.9693086,
+    "eef526df4030eaa08cae6f1a529fbd37b52de47f0d5e65c21898db079e9e0cc6": 1797910479.9693086,
+    "33e14fb707550bfb0072cd73ab1ec873f28b6277e770a9f79fa6e2fb38021661": 1797910479.9693086,
+    "d04b0fb39a38674fe3c24be94493d88112213c0abee61ceb2a4295afa28df6fd": 1797910479.9693086,
+    "3b3c4af2e1e3532fc0b5b2e4c0c56bc03e764e7a240acdd9df61c9d449ed900d": 1797910479.9693086,
+    "8dbcec01fe83013ea652b8955f6264782fa1f7af6525cfab1b2f15f9a65f6e78": 1797910479.9693086,
+    "6670f670c3a52111bea4abd0682a68528908faa5792f1c724e6a81ef8e5ee67d": 1797910479.9693086,
+    "f27a28da798ac07ed0302d4a3172a1ed2068c0c5d01640ff671b92f346f8414c": 1797910479.9693086,
+    "1eea98bd362b1554be5de78c06e4fb092952561b634887351e98157da8103b33": 1797910479.9693086,
+    "4e804ffd1b9e21ce232e34d4577a3beef79acb9c8938778f2e86dd5e4565ab5e": 1797910479.9693086,
+    "7e956876e22f9180e2468d05d958077a45d5c89541925cc9422e665d82d275f4": 1797910479.9693086,
+    "996c439406b871ad7c56b37f1c6ddbf1bf8de6a60b3ba2fed5905834299b467a": 1797910479.9693086,
+    "d96c8d383fe4e863b210f0f51ebefa91108b022b1a0b1bf0fcfbba6b34d6a15f": 1797910479.9693086,
+    "49445c049c22d9c9daacac64d926db72440af360b04aae0a221f8f4c48b47ed3": 1797910479.9693086,
+    "9a3f40652b3fae83119449fc31b2ecc568cc2f77ddabb2e087b6cade2e00265b": 1797910479.9693086,
+    "8a291cbbb8b43c3aaa0913398c758667f96904a99e994812f981a956685c7db6": 1797910479.9693086,
+    "5d5d79802818f594d5349bf0fdc486792415d9512a1c464fbbbba18094a48108": 1797910479.9693086,
+    "4cc4ff9977523d32f02abf60b5879e80dcdb60665ddcacbb7f71e2d558946e0c": 1797910479.9693086,
+    "0b0e93bf9146f65d07d739bce55150d424d21d5998ee2d50fa66d3d95df9055e": 1797910479.9693086,
+    "861988c23540e0ad20074f0784a6bf29171a48e9efb6b1af286d7547e333eb65": 1797910479.9693086,
+    "d892cfff4090ff3c43e138587fb9654383e8a1f58e01cb591cc08a38c558561a": 1797910479.9693086,
+    "79191e27bc1663b25d328d9545dc16769351e9062a31eda99abd5c30568041b9": 1797910479.9693086,
+    "4748cd60b6b5a4bbd0d3e14a0748a6cc5f695a1847de17d6349bd020e189d73a": 1797910479.9693086,
+    "5d4deb3db97471eba6a0725b68d43de5832d636a0dca4f242f565b2fd86e2836": 1797910479.9693086,
+    "5d50074e205244435501142126af0ccba2768d1aa07b72f30ede879fa85257bf": 1797910479.9693086,
+    "debb059ea7b84830e1c92d6a20fb42a24a227deadec513225bc8cd79c00d8bd6": 1797910479.9693086
   },
   "sources": {
     "remoteok": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:50:03+00:00",
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:34:40+00:00",
       "items": 99,
-      "accepted": 0
+      "accepted": 1
     },
     "arbeitnow": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:50:05+00:00",
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:34:42+00:00",
       "items": 300,
-      "accepted": 1
+      "accepted": 0
     },
     "startup": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:50:06+00:00",
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:34:43+00:00",
       "items": 50,
       "accepted": 0
     },
@@ -83390,86 +83478,86 @@
       "accepted": 0
     },
     "news_fellowships": {
-      "failures": 0,
-      "next_check": 1797897002.9900181,
+      "failures": 1,
+      "next_check": 1797914079.9693086,
       "last_success": "2026-12-21T22:50:09+00:00",
       "items": 15,
       "accepted": 0
     },
     "news_paid_training": {
-      "failures": 0,
-      "next_check": 1797897002.9900181,
+      "failures": 1,
+      "next_check": 1797914079.9693086,
       "last_success": "2026-12-21T22:50:11+00:00",
       "items": 72,
       "accepted": 0
     },
     "news_ai_tasks": {
-      "failures": 0,
-      "next_check": 1797897002.9900181,
+      "failures": 1,
+      "next_check": 1797914079.9693086,
       "last_success": "2026-12-21T22:50:12+00:00",
       "items": 3,
       "accepted": 0
     },
     "news_hackathons": {
-      "failures": 0,
-      "next_check": 1797897002.9900181,
+      "failures": 1,
+      "next_check": 1797914079.9693086,
       "last_success": "2026-12-21T22:50:13+00:00",
       "items": 73,
       "accepted": 0
     },
     "news_grants": {
-      "failures": 0,
-      "next_check": 1797897002.9900181,
+      "failures": 1,
+      "next_check": 1797914079.9693086,
       "last_success": "2026-12-21T22:50:15+00:00",
       "items": 68,
       "accepted": 0
     },
     "news_bounties": {
-      "failures": 0,
-      "next_check": 1797897002.9900181,
+      "failures": 1,
+      "next_check": 1797914079.9693086,
       "last_success": "2026-12-21T22:50:16+00:00",
       "items": 68,
       "accepted": 0
     },
     "news_paid_research": {
-      "failures": 0,
-      "next_check": 1797897002.9900181,
+      "failures": 1,
+      "next_check": 1797914079.9693086,
       "last_success": "2026-12-21T22:50:18+00:00",
       "items": 0,
       "accepted": 0
     },
     "news_estonia": {
-      "failures": 0,
-      "next_check": 1797897002.9900181,
+      "failures": 1,
+      "next_check": 1797914079.9693086,
       "last_success": "2026-12-21T22:50:19+00:00",
       "items": 0,
       "accepted": 0
     },
     "jobicy": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:50:21+00:00",
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:35:56+00:00",
       "items": 100,
       "accepted": 0
     },
     "hn_ai": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:50:22+00:00",
-      "items": 1,
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:35:57+00:00",
+      "items": 0,
       "accepted": 0
     },
     "hn_ml": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:50:24+00:00",
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:35:59+00:00",
       "items": 0,
       "accepted": 0
     },
     "hn_projects": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:50:26+00:00",
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:36:00+00:00",
       "items": 0,
       "accepted": 0
     },
@@ -83495,8 +83583,8 @@
       "accepted": 0
     },
     "news_corps": {
-      "failures": 0,
-      "next_check": 1797897002.9900181,
+      "failures": 1,
+      "next_check": 1797914079.9693086,
       "last_success": "2026-12-21T22:50:32+00:00",
       "items": 3,
       "accepted": 0
@@ -83510,211 +83598,132 @@
     },
     "direct_seb": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:50:36+00:00",
-      "items": 122,
-      "accepted": 1
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:36:13+00:00",
+      "items": 112,
+      "accepted": 0
     },
     "direct_welo": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:50:41+00:00",
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:36:15+00:00",
       "items": 451,
       "accepted": 0
     },
     "direct_pipedrive": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:50:43+00:00",
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:36:17+00:00",
       "items": 0,
       "accepted": 0
     },
     "direct_veriff": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:50:44+00:00",
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:36:18+00:00",
       "items": 7,
       "accepted": 0
     },
     "direct_anthropic": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:50:47+00:00",
-      "items": 723,
-      "accepted": 3
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:36:21+00:00",
+      "items": 730,
+      "accepted": 0
     },
     "direct_openai": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:50:49+00:00",
-      "items": 895,
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:36:23+00:00",
+      "items": 892,
       "accepted": 0
     },
     "direct_stripe": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:50:51+00:00",
-      "items": 733,
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:36:25+00:00",
+      "items": 732,
       "accepted": 0
     },
     "direct_datadog": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:50:53+00:00",
-      "items": 393,
-      "accepted": 3
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:36:27+00:00",
+      "items": 395,
+      "accepted": 0
     },
     "news_estonia_jobs": {
-      "failures": 0,
-      "next_check": 1797897002.9900181,
+      "failures": 1,
+      "next_check": 1797914079.9693086,
       "last_success": "2026-12-21T22:51:03+00:00",
       "items": 0,
       "accepted": 0
     },
     "news_early_career": {
-      "failures": 0,
-      "next_check": 1797897002.9900181,
+      "failures": 1,
+      "next_check": 1797914079.9693086,
       "last_success": "2026-12-21T22:51:05+00:00",
       "items": 1,
       "accepted": 0
     },
     "news_shopify": {
-      "failures": 0,
-      "next_check": 1797897002.9900181,
+      "failures": 1,
+      "next_check": 1797914079.9693086,
       "last_success": "2026-12-21T22:51:06+00:00",
       "items": 0,
       "accepted": 0
     },
     "direct_hpiq": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:50:54+00:00",
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:36:28+00:00",
       "items": 24,
       "accepted": 0
     },
     "direct_roblox": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:50:55+00:00",
-      "items": 257,
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:36:30+00:00",
+      "items": 256,
       "accepted": 0
     },
     "direct_gitlab": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:50:57+00:00",
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:36:31+00:00",
       "items": 230,
       "accepted": 0
     },
     "direct_cohere": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:50:58+00:00",
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:36:33+00:00",
       "items": 139,
-      "accepted": 1
+      "accepted": 0
     },
     "direct_n8n": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:51:00+00:00",
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:36:34+00:00",
       "items": 76,
       "accepted": 0
     },
     "direct_sentry": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:51:01+00:00",
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:36:35+00:00",
       "items": 36,
       "accepted": 0
     },
     "direct_uplane": {
       "failures": 0,
-      "next_check": 1797897002.9900181,
-      "last_success": "2026-12-21T22:51:02+00:00",
+      "next_check": 1797914079.9693086,
+      "last_success": "2026-12-22T03:36:36+00:00",
       "items": 17,
       "accepted": 0
     }
   },
   "candidates": {
-    "384e3230a269c6cdda25b23340d0b42f36753abcafa8f2d99a8aa48891475f36": {
-      "source": "Datadog careers (direct)",
-      "source_id": "direct_datadog",
-      "kind": "greenhouse",
-      "title": "Manager 2, Forward Deployed Engineering - Implementation Services",
-      "url": "https://careers.datadoghq.com/detail/8380309?gh_jid=8380309",
-      "location": "New York, New York, USA",
-      "company": "Datadog",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: New York, New York, USA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1795542847.4611712,
-      "category": "job"
-    },
-    "9ad11e3bcc8497db95461da4cfe67fa89aac66171b3857c77e3dd3a2f4864a8f": {
-      "source": "Anthropic careers (direct)",
-      "source_id": "direct_anthropic",
-      "kind": "greenhouse",
-      "title": "Engineering Manager, Labs",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5369102008",
-      "location": "San Francisco, CA | New York City, NY",
-      "company": "Anthropic",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1795571648.121298,
-      "category": "job"
-    },
-    "64935c2315b8cddfc43e546823190f5caaee92bdbbd560fa57aa7449422d56fb": {
-      "source": "OpenAI careers (direct)",
-      "source_id": "direct_openai",
-      "kind": "ashby",
-      "title": "Forward Deployed Engineer (FDE), Life Sciences - London",
-      "url": "https://jobs.ashbyhq.com/openai/d2ab1c9b-5c0c-4b43-a7c3-c9301854c023",
-      "location": "London, UK",
-      "company": "OpenAI",
-      "published": null,
-      "salary": "",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: London, UK — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1795571648.121298,
-      "category": "job"
-    },
-    "f024e11466ae69a036253d4693dfb84e603c00decaf80e37a2fcba5ba7af4dab": {
-      "source": "OpenAI careers (direct)",
-      "source_id": "direct_openai",
-      "kind": "ashby",
-      "title": "Product Marketing Manager, SMB",
-      "url": "https://jobs.ashbyhq.com/openai/894ba35c-c6b6-4cf0-9451-f996aa695e49",
-      "location": "San Francisco",
-      "company": "OpenAI",
-      "published": null,
-      "salary": "",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1795571648.121298,
-      "category": "job"
-    },
     "d417216322159793f9ffe603b7cc088fa4ab92a7de1c3ad4fd002b0b84d368f6": {
       "source": "OpenAI careers (direct)",
       "source_id": "direct_openai",
@@ -90029,12 +90038,12 @@
   "outbox": [],
   "delivery_after": {},
   "daily": {
-    "day": "2026-12-21",
-    "sent": 20,
+    "day": "2026-12-22",
+    "sent": 5,
     "secondary": 0
   },
   "initialized": true,
-  "last_run_utc": "2026-12-21T22:51:07+00:00",
+  "last_run_utc": "2026-12-22T03:37:00+00:00",
   "opportunities": {
     "b80d1e466f51065435882b9898c9ef4dbb874a8d99404eb295d8194df93f7670": {
       "first_seen_at": "2026-09-20T19:46:10+00:00",
@@ -154011,9 +154020,9 @@
       "category": "job",
       "reference": "OW-1C20F58E2E",
       "discord_pending": false,
-      "discord_sent_at": "2026-12-19T17:47:41+00:00",
+      "discord_sent_at": "2026-12-22T03:37:03+00:00",
       "delivery_evidence": "api_success",
-      "discord_url": "https://discord.com/channels/787327675949121567/1550872949165260831/1583903664068628510"
+      "discord_url": "https://discord.com/channels/787327675949121567/1550872949165260831/1584776761671942194"
     },
     "af306b54c82bdde8b4e838eaf49dbd7e64a98fc866d6c665b87a3cc2a29eb143": {
       "first_seen_at": "2026-11-20T20:04:50+00:00",
@@ -154883,9 +154892,9 @@
       "category": "job",
       "reference": "OW-43224F1E93",
       "discord_pending": false,
-      "discord_sent_at": "2026-12-21T06:28:14+00:00",
+      "discord_sent_at": "2026-12-22T03:37:02+00:00",
       "delivery_evidence": "api_success",
-      "discord_url": "https://discord.com/channels/787327675949121567/1550872949165260831/1584457452902948874"
+      "discord_url": "https://discord.com/channels/787327675949121567/1550872949165260831/1584776750620221600"
     },
     "337e624612ec7ea28603c26866006ae71003aae2b7484d514607e16a6f32368f": {
       "first_seen_at": "2026-11-23T22:29:47+00:00",
@@ -155213,7 +155222,11 @@
       "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
       "found_at": 1795571648.121298,
       "category": "job",
-      "reference": "OW-8107861545"
+      "reference": "OW-8107861545",
+      "discord_pending": false,
+      "discord_sent_at": "2026-12-22T03:37:02+00:00",
+      "delivery_evidence": "api_success",
+      "discord_url": "https://discord.com/channels/787327675949121567/1550872949165260831/1584776757209464872"
     },
     "350edb2fb328f322ee2d3c5765e3ee72a9deb18055bfe7a8786a8661f14c1554": {
       "first_seen_at": "2026-11-25T01:55:05+00:00",
@@ -155234,7 +155247,11 @@
       "region": "Kolimine pärast pakkumist: London, UK — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
       "found_at": 1795571648.121298,
       "category": "job",
-      "reference": "OW-350EDB2FB3"
+      "reference": "OW-350EDB2FB3",
+      "discord_pending": false,
+      "discord_sent_at": "2026-12-22T03:37:03+00:00",
+      "delivery_evidence": "api_success",
+      "discord_url": "https://discord.com/channels/787327675949121567/1550872949165260831/1584776759512014892"
     },
     "efc6ca2a8b7fe8cbfae78405057f9b5b93e061cc727df92e429a87f02cdb7ae3": {
       "first_seen_at": "2026-11-25T01:55:05+00:00",
@@ -163057,6 +163074,32 @@
       "found_at": 1797893402.9900181,
       "category": "job",
       "reference": "OW-9E1C61AAF8"
+    },
+    "2d41149604fb712464e10d7ff18c25f28f407dba3dd386d6ed4eeb1f7aaa6c5e": {
+      "first_seen_at": "2026-12-22T03:34:40+00:00",
+      "source": "Remote OK",
+      "source_id": "remoteok",
+      "kind": "remoteok",
+      "title": "Senior Manager, Software Engineering",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
+      "location": "Worldwide",
+      "company": "Freenome",
+      "published": 1797811210.0,
+      "salary": "",
+      "remote": true,
+      "discovery_only": false,
+      "relocation_employer": false,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 8,
+      "region": "Kaugtöö: Worldwide — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1797910479.9693086,
+      "category": "job",
+      "reference": "OW-2D41149604",
+      "discord_pending": false,
+      "discord_sent_at": "2026-12-22T03:37:00+00:00",
+      "delivery_evidence": "api_success",
+      "discord_url": "https://discord.com/channels/787327675949121567/1550872949165260831/1584776747789058100"
     }
   },
   "filter_policy": "estonia-remote-selected-relocation-all-levels-v3"
