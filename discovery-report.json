@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-22T03:34:40+00:00",
+  "checked_at": "2026-12-22T10:44:33+00:00",
   "sources": [
     {
       "id": "remoteok",
       "items": 99,
-      "new_candidates": 1
+      "new_candidates": 0
     },
     {
       "id": "arbeitnow",
@@ -17,36 +17,49 @@
       "new_candidates": 0
     },
     {
+      "id": "remotive",
+      "items": 13,
+      "new_candidates": 0
+    },
+    {
       "id": "news_fellowships",
-      "error": "FetchError"
+      "items": 16,
+      "new_candidates": 0
     },
     {
       "id": "news_paid_training",
-      "error": "FetchError"
+      "items": 71,
+      "new_candidates": 0
     },
     {
       "id": "news_ai_tasks",
-      "error": "FetchError"
+      "items": 3,
+      "new_candidates": 0
     },
     {
       "id": "news_hackathons",
-      "error": "FetchError"
+      "items": 72,
+      "new_candidates": 0
     },
     {
       "id": "news_grants",
-      "error": "FetchError"
+      "items": 68,
+      "new_candidates": 0
     },
     {
       "id": "news_bounties",
-      "error": "FetchError"
+      "items": 54,
+      "new_candidates": 0
     },
     {
       "id": "news_paid_research",
-      "error": "FetchError"
+      "items": 0,
+      "new_candidates": 0
     },
     {
       "id": "news_estonia",
-      "error": "FetchError"
+      "items": 0,
+      "new_candidates": 0
     },
     {
       "id": "jobicy",
@@ -69,17 +82,37 @@
       "new_candidates": 0
     },
     {
-      "id": "news_corps",
+      "id": "social_youtube",
+      "items": 98,
+      "new_candidates": 0
+    },
+    {
+      "id": "social_x",
       "error": "FetchError"
     },
     {
+      "id": "social_tiktok",
+      "items": 100,
+      "new_candidates": 0
+    },
+    {
+      "id": "news_corps",
+      "items": 4,
+      "new_candidates": 0
+    },
+    {
+      "id": "news_clients",
+      "items": 1,
+      "new_candidates": 0
+    },
+    {
       "id": "direct_seb",
-      "items": 112,
+      "items": 116,
       "new_candidates": 0
     },
     {
       "id": "direct_welo",
-      "items": 451,
+      "items": 434,
       "new_candidates": 0
     },
     {
@@ -89,28 +122,28 @@
     },
     {
       "id": "direct_veriff",
-      "items": 7,
+      "items": 6,
       "new_candidates": 0
     },
     {
       "id": "direct_anthropic",
-      "items": 730,
-      "new_candidates": 0
+      "items": 732,
+      "new_candidates": 1
     },
     {
       "id": "direct_openai",
-      "items": 892,
+      "items": 893,
       "new_candidates": 0
     },
     {
       "id": "direct_stripe",
-      "items": 732,
+      "items": 731,
       "new_candidates": 0
     },
     {
       "id": "direct_datadog",
-      "items": 395,
-      "new_candidates": 0
+      "items": 396,
+      "new_candidates": 1
     },
     {
       "id": "direct_hpiq",
@@ -119,7 +152,7 @@
     },
     {
       "id": "direct_roblox",
-      "items": 256,
+      "items": 257,
       "new_candidates": 0
     },
     {
@@ -134,7 +167,7 @@
     },
     {
       "id": "direct_n8n",
-      "items": 76,
+      "items": 75,
       "new_candidates": 0
     },
     {
@@ -149,103 +182,27 @@
     },
     {
       "id": "news_estonia_jobs",
-      "error": "FetchError"
+      "items": 0,
+      "new_candidates": 0
     },
     {
       "id": "news_early_career",
-      "error": "FetchError"
+      "items": 1,
+      "new_candidates": 0
     },
     {
       "id": "news_shopify",
-      "error": "FetchError"
+      "items": 0,
+      "new_candidates": 0
     }
   ],
   "selected": [
     {
-      "source": "Remote OK",
-      "source_id": "remoteok",
-      "kind": "remoteok",
-      "title": "Senior Manager, Software Engineering",
-      "url": "https://remoteok.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
-      "location": "Worldwide",
-      "company": "Freenome",
-      "published": 1797811210.0,
-      "salary": "",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": false,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 8,
-      "region": "Kaugtöö: Worldwide — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
-      "found_at": 1797910479.9693086,
-      "category": "job"
-    },
-    {
-      "source": "Datadog careers (direct)",
-      "source_id": "direct_datadog",
-      "kind": "greenhouse",
-      "title": "Manager 2, Forward Deployed Engineering - Implementation Services",
-      "url": "https://careers.datadoghq.com/detail/8380309?gh_jid=8380309",
-      "location": "New York, New York, USA",
-      "company": "Datadog",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: New York, New York, USA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1795542847.4611712,
-      "category": "job"
-    },
-    {
-      "source": "Anthropic careers (direct)",
-      "source_id": "direct_anthropic",
-      "kind": "greenhouse",
-      "title": "Engineering Manager, Labs",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5369102008",
-      "location": "San Francisco, CA | New York City, NY",
-      "company": "Anthropic",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1795571648.121298,
-      "category": "job"
-    },
-    {
       "source": "OpenAI careers (direct)",
       "source_id": "direct_openai",
       "kind": "ashby",
-      "title": "Forward Deployed Engineer (FDE), Life Sciences - London",
-      "url": "https://jobs.ashbyhq.com/openai/d2ab1c9b-5c0c-4b43-a7c3-c9301854c023",
-      "location": "London, UK",
-      "company": "OpenAI",
-      "published": null,
-      "salary": "",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: London, UK — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1795571648.121298,
-      "category": "job"
-    },
-    {
-      "source": "OpenAI careers (direct)",
-      "source_id": "direct_openai",
-      "kind": "ashby",
-      "title": "Product Marketing Manager, SMB",
-      "url": "https://jobs.ashbyhq.com/openai/894ba35c-c6b6-4cf0-9451-f996aa695e49",
+      "title": "Software Engineer, Full Stack — ChatGPT Voice",
+      "url": "https://jobs.ashbyhq.com/openai/0d06daee-298b-4594-a67b-8955d07adb22",
       "location": "San Francisco",
       "company": "OpenAI",
       "published": null,
@@ -253,13 +210,89 @@
       "remote": true,
       "discovery_only": false,
       "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
       "region": "Kolimine pärast pakkumist: San Francisco — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
       "found_at": 1795571648.121298,
       "category": "job"
+    },
+    {
+      "source": "OpenAI careers (direct)",
+      "source_id": "direct_openai",
+      "kind": "ashby",
+      "title": "Head of Applied AI Architects – Commercial Sales (Midmarket, SMB)",
+      "url": "https://jobs.ashbyhq.com/openai/c58aecd7-b306-4c06-9648-8090d0a93217",
+      "location": "US - Remote",
+      "company": "OpenAI",
+      "published": null,
+      "salary": "",
+      "remote": true,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: US - Remote — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1795571648.121298,
+      "category": "job"
+    },
+    {
+      "source": "OpenAI careers (direct)",
+      "source_id": "direct_openai",
+      "kind": "ashby",
+      "title": "Software Engineer, Backend — ChatGPT Voice",
+      "url": "https://jobs.ashbyhq.com/openai/d22b6934-3bdc-459f-b801-87195d79be8a",
+      "location": "San Francisco",
+      "company": "OpenAI",
+      "published": null,
+      "salary": "",
+      "remote": true,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: San Francisco — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1795571648.121298,
+      "category": "job"
+    },
+    {
+      "source": "OpenAI careers (direct)",
+      "source_id": "direct_openai",
+      "kind": "ashby",
+      "title": "Software Engineer, Space Foundations — Real-Time Systems",
+      "url": "https://jobs.ashbyhq.com/openai/e1823ba3-a94c-410f-b064-217a1d71c866",
+      "location": "Seattle",
+      "company": "OpenAI",
+      "published": null,
+      "salary": "",
+      "remote": true,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: Seattle — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1795571648.121298,
+      "category": "job"
+    },
+    {
+      "source": "OpenAI careers (direct)",
+      "source_id": "direct_openai",
+      "kind": "ashby",
+      "title": "Software Engineer, Space Foundations — Search & Databases",
+      "url": "https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092",
+      "location": "Seattle",
+      "company": "OpenAI",
+      "published": null,
+      "salary": "",
+      "remote": true,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: Seattle — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1795571648.121298,
+      "category": "job"
     }
   ],
-  "queued_candidates": 321
+  "queued_candidates": 318
 }
