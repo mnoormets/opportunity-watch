@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T22:31:07+00:00",
+  "checked_at": "2026-12-23T02:46:30+00:00",
   "sources": [
     {
       "id": "remoteok",
@@ -9,11 +9,16 @@
     {
       "id": "arbeitnow",
       "items": 300,
-      "new_candidates": 0
+      "new_candidates": 2
     },
     {
       "id": "startup",
       "items": 50,
+      "new_candidates": 0
+    },
+    {
+      "id": "remotive",
+      "items": 13,
       "new_candidates": 0
     },
     {
@@ -23,12 +28,12 @@
     },
     {
       "id": "news_paid_training",
-      "items": 72,
+      "items": 73,
       "new_candidates": 0
     },
     {
       "id": "news_ai_tasks",
-      "items": 3,
+      "items": 2,
       "new_candidates": 0
     },
     {
@@ -38,7 +43,8 @@
     },
     {
       "id": "news_grants",
-      "error": "FetchError"
+      "items": 68,
+      "new_candidates": 0
     },
     {
       "id": "news_bounties",
@@ -52,7 +58,8 @@
     },
     {
       "id": "news_estonia",
-      "error": "FetchError"
+      "items": 0,
+      "new_candidates": 0
     },
     {
       "id": "jobicy",
@@ -61,7 +68,7 @@
     },
     {
       "id": "hn_ai",
-      "items": 3,
+      "items": 2,
       "new_candidates": 0
     },
     {
@@ -75,13 +82,33 @@
       "new_candidates": 0
     },
     {
+      "id": "social_youtube",
+      "items": 98,
+      "new_candidates": 0
+    },
+    {
+      "id": "social_x",
+      "items": 100,
+      "new_candidates": 0
+    },
+    {
+      "id": "social_tiktok",
+      "items": 100,
+      "new_candidates": 0
+    },
+    {
       "id": "news_corps",
       "items": 3,
       "new_candidates": 0
     },
     {
+      "id": "news_clients",
+      "items": 1,
+      "new_candidates": 0
+    },
+    {
       "id": "direct_seb",
-      "items": 116,
+      "items": 112,
       "new_candidates": 0
     },
     {
@@ -101,28 +128,28 @@
     },
     {
       "id": "direct_anthropic",
-      "items": 732,
-      "new_candidates": 2
+      "items": 736,
+      "new_candidates": 0
     },
     {
       "id": "direct_openai",
-      "items": 893,
+      "items": 891,
       "new_candidates": 0
     },
     {
       "id": "direct_stripe",
-      "items": 728,
-      "new_candidates": 0
+      "items": 726,
+      "new_candidates": 1
     },
     {
       "id": "direct_datadog",
       "items": 392,
-      "new_candidates": 1
+      "new_candidates": 0
     },
     {
       "id": "direct_hpiq",
       "items": 24,
-      "new_candidates": 1
+      "new_candidates": 0
     },
     {
       "id": "direct_roblox",
@@ -172,104 +199,103 @@
   ],
   "selected": [
     {
+      "source": "Arbeitnow",
+      "source_id": "arbeitnow",
+      "kind": "arbeitnow",
+      "title": "Senior/Lead Platform Engineer - Remote (Europe)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/mimica/senior-lead-platform-engineer-remote-europe-348403",
+      "location": "Europe",
+      "company": "Mimica",
+      "published": 1797975613.0,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": false,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 8,
+      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1797993990.865084,
+      "category": "job"
+    },
+    {
+      "source": "Arbeitnow",
+      "source_id": "arbeitnow",
+      "kind": "arbeitnow",
+      "title": "Senior/Lead Machine Learning Engineer - Remote (Europe)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/mimica/senior-lead-machine-learning-engineer-remote-europe-390732",
+      "location": "Europe",
+      "company": "Mimica",
+      "published": 1797975613.0,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": false,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 8,
+      "region": "Kaugtöö: Europe — piirkond hõlmab Eestit; kontrolli tööandja lõplikke tingimusi",
+      "found_at": 1797993990.865084,
+      "category": "job"
+    },
+    {
+      "source": "Datadog careers (direct)",
+      "source_id": "direct_datadog",
+      "kind": "greenhouse",
+      "title": "Enterprise Sales Engineer - Germany",
+      "url": "https://careers.datadoghq.com/detail/8414434?gh_jid=8414434",
+      "location": "Germany, Remote",
+      "company": "Datadog",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: Germany, Remote — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1795693962.8225827,
+      "category": "job"
+    },
+    {
+      "source": "Roblox careers (direct)",
+      "source_id": "direct_roblox",
+      "kind": "greenhouse",
+      "title": "Principal Security Software Engineer - Identity Access Management (IAM)",
+      "url": "https://careers.roblox.com/jobs/8283619?gh_jid=8283619",
+      "location": "San Mateo, CA, United States",
+      "company": "Roblox",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: San Mateo, CA, United States — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1795749315.8594475,
+      "category": "job"
+    },
+    {
       "source": "Stripe careers (direct)",
       "source_id": "direct_stripe",
       "kind": "greenhouse",
-      "title": "Staff Software Engineer, Batch Compute",
-      "url": "https://stripe.com/jobs/search?gh_jid=8417797",
-      "location": "Seattle",
+      "title": "Software Engineer, Full Stack Atlas",
+      "url": "https://stripe.com/jobs/search?gh_jid=8421000",
+      "location": "South San Francisco, CA",
       "company": "Stripe",
       "published": null,
       "salary": "",
       "remote": false,
       "discovery_only": false,
       "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
-      "region": "Kolimine pärast pakkumist: Seattle — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1795637673.245863,
-      "category": "job"
-    },
-    {
-      "source": "Datadog careers (direct)",
-      "source_id": "direct_datadog",
-      "kind": "greenhouse",
-      "title": "Senior Automation Engineer",
-      "url": "https://careers.datadoghq.com/detail/8404061?gh_jid=8404061",
-      "location": "New York, New York, USA",
-      "company": "Datadog",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: New York, New York, USA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1795637673.245863,
-      "category": "job"
-    },
-    {
-      "source": "Datadog careers (direct)",
-      "source_id": "direct_datadog",
-      "kind": "greenhouse",
-      "title": "Senior Director, Growth Marketing",
-      "url": "https://careers.datadoghq.com/detail/8416965?gh_jid=8416965",
-      "location": "New York, New York, USA; San Francisco, California, USA",
-      "company": "Datadog",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: New York, New York, USA; San Francisco, California, USA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1795637673.245863,
-      "category": "job"
-    },
-    {
-      "source": "Datadog careers (direct)",
-      "source_id": "direct_datadog",
-      "kind": "greenhouse",
-      "title": "Senior Developer Advocate, OpenTelemetry",
-      "url": "https://careers.datadoghq.com/detail/8418089?gh_jid=8418089",
-      "location": "California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote",
-      "company": "Datadog",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1795661609.5841253,
-      "category": "job"
-    },
-    {
-      "source": "SEB careers (direct)",
-      "source_id": "direct_seb",
-      "kind": "lever",
-      "title": "Cloud Developer | SEB, Vilnius",
-      "url": "https://jobs.eu.lever.co/seb/8890a8c5-ab20-49ce-8edd-a2438d146e81",
-      "location": "Vilnius",
-      "company": "SEB",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Vilnius — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1795693962.8225827,
+      "region": "Kolimine pärast pakkumist: South San Francisco, CA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1795815483.9258668,
       "category": "job"
     }
   ],
-  "queued_candidates": 314
+  "queued_candidates": 312
 }
