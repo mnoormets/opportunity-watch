@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T21:31:51+00:00",
+  "checked_at": "2026-12-24T01:45:20+00:00",
   "sources": [
     {
       "id": "remoteok",
@@ -17,6 +17,11 @@
       "new_candidates": 0
     },
     {
+      "id": "remotive",
+      "items": 12,
+      "new_candidates": 0
+    },
+    {
       "id": "news_fellowships",
       "items": 12,
       "new_candidates": 0
@@ -28,12 +33,12 @@
     },
     {
       "id": "news_ai_tasks",
-      "items": 4,
+      "items": 3,
       "new_candidates": 0
     },
     {
       "id": "news_hackathons",
-      "items": 71,
+      "items": 69,
       "new_candidates": 0
     },
     {
@@ -77,13 +82,33 @@
       "new_candidates": 0
     },
     {
+      "id": "social_youtube",
+      "items": 99,
+      "new_candidates": 0
+    },
+    {
+      "id": "social_x",
+      "items": 100,
+      "new_candidates": 0
+    },
+    {
+      "id": "social_tiktok",
+      "items": 100,
+      "new_candidates": 0
+    },
+    {
       "id": "news_corps",
       "items": 3,
       "new_candidates": 0
     },
     {
+      "id": "news_clients",
+      "items": 1,
+      "new_candidates": 0
+    },
+    {
       "id": "direct_seb",
-      "items": 112,
+      "items": 103,
       "new_candidates": 0
     },
     {
@@ -103,22 +128,22 @@
     },
     {
       "id": "direct_anthropic",
-      "items": 735,
+      "items": 736,
       "new_candidates": 0
     },
     {
       "id": "direct_openai",
-      "items": 888,
-      "new_candidates": 0
+      "items": 885,
+      "new_candidates": 3
     },
     {
       "id": "direct_stripe",
       "items": 726,
-      "new_candidates": 2
+      "new_candidates": 0
     },
     {
       "id": "direct_datadog",
-      "items": 380,
+      "items": 379,
       "new_candidates": 0
     },
     {
@@ -133,7 +158,7 @@
     },
     {
       "id": "direct_gitlab",
-      "items": 240,
+      "items": 241,
       "new_candidates": 0
     },
     {
@@ -174,69 +199,11 @@
   ],
   "selected": [
     {
-      "source": "HP IQ careers (direct)",
-      "source_id": "direct_hpiq",
-      "kind": "greenhouse",
-      "title": "Software Engineer, Device Experiences",
-      "url": "https://job-boards.greenhouse.io/hpiq/jobs/5543232004",
-      "location": "San Francisco, CA",
-      "company": "HP IQ",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco, CA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1796104312.0284274,
-      "category": "job"
-    },
-    {
-      "source": "SEB careers (direct)",
-      "source_id": "direct_seb",
-      "kind": "lever",
-      "title": "Cloud developer to Customer & Offering Insights team | SEB, Solna",
-      "url": "https://jobs.eu.lever.co/seb/a05edd0e-f981-47cf-be68-abb5d77d8f2c",
-      "location": "Solna",
-      "company": "SEB",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Solna — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1796171322.02734,
-      "category": "job"
-    },
-    {
-      "source": "SEB careers (direct)",
-      "source_id": "direct_seb",
-      "kind": "lever",
-      "title": "Data Engineer to Customer & Offering Insights team | SEB, Solna",
-      "url": "https://jobs.eu.lever.co/seb/c40d5bf1-2ebc-4d4f-ba8d-4c9dc434ec8f",
-      "location": "Solna",
-      "company": "SEB",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Solna — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1796171322.02734,
-      "category": "job"
-    },
-    {
       "source": "Anthropic careers (direct)",
       "source_id": "direct_anthropic",
       "kind": "greenhouse",
-      "title": "Analyst Relations Lead, Enterprise Marketing",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497045008",
+      "title": "Customer Marketing Manager, Enterprise Tech",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497271008",
       "location": "San Francisco, CA | New York City, NY",
       "company": "Anthropic",
       "published": null,
@@ -255,8 +222,8 @@
       "source": "Anthropic careers (direct)",
       "source_id": "direct_anthropic",
       "kind": "greenhouse",
-      "title": "Content Marketing Manager, Enterprise",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497268008",
+      "title": "Staff Forward Deployed Engineer, Life Sciences",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5495262008",
       "location": "San Francisco, CA | New York City, NY",
       "company": "Anthropic",
       "published": null,
@@ -268,9 +235,68 @@
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
       "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1796171322.02734,
+      "category": "job"
+    },
+    {
+      "source": "OpenAI careers (direct)",
+      "source_id": "direct_openai",
+      "kind": "ashby",
+      "title": "Software Engineer, Research Sandboxing",
+      "url": "https://jobs.ashbyhq.com/openai/c1316397-25bb-4add-9e9d-0e3ea8ba929a",
+      "location": "San Francisco",
+      "company": "OpenAI",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: San Francisco — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1796171322.02734,
+      "category": "job"
+    },
+    {
+      "source": "Stripe careers (direct)",
+      "source_id": "direct_stripe",
+      "kind": "greenhouse",
+      "title": "Americas Field Marketing, Velocity",
+      "url": "https://stripe.com/jobs/search?gh_jid=8332884",
+      "location": "US Remote",
+      "company": "Stripe",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: US Remote — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1796171322.02734,
+      "category": "job"
+    },
+    {
+      "source": "Datadog careers (direct)",
+      "source_id": "direct_datadog",
+      "kind": "greenhouse",
+      "title": "Enterprise Sales Engineer - SLED",
+      "url": "https://careers.datadoghq.com/detail/8413903?gh_jid=8413903",
+      "location": "California, USA, Remote; Colorado, USA, Remote; Oregon, USA, Remote; Texas, USA, Remote; Washington, USA, Remote",
+      "company": "Datadog",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: California, USA, Remote; Colorado, USA, Remote; Oregon, USA, Remote; Texas, USA, Remote; Washington, USA, Remote — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
       "found_at": 1796171322.02734,
       "category": "job"
     }
   ],
-  "queued_candidates": 304
+  "queued_candidates": 302
 }
