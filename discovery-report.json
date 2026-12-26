@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T20:31:06+00:00",
+  "checked_at": "2026-12-26T23:55:10+00:00",
   "sources": [
     {
       "id": "remoteok",
@@ -17,13 +17,9 @@
       "new_candidates": 0
     },
     {
-      "id": "remotive",
-      "items": 11,
-      "new_candidates": 0
-    },
-    {
       "id": "news_fellowships",
-      "error": "FetchError"
+      "items": 10,
+      "new_candidates": 0
     },
     {
       "id": "news_paid_training",
@@ -32,21 +28,22 @@
     },
     {
       "id": "news_ai_tasks",
-      "error": "FetchError"
+      "items": 2,
+      "new_candidates": 0
     },
     {
       "id": "news_hackathons",
-      "items": 64,
+      "items": 62,
       "new_candidates": 0
     },
     {
       "id": "news_grants",
-      "items": 71,
+      "items": 69,
       "new_candidates": 0
     },
     {
       "id": "news_bounties",
-      "items": 43,
+      "items": 44,
       "new_candidates": 0
     },
     {
@@ -80,28 +77,8 @@
       "new_candidates": 0
     },
     {
-      "id": "social_youtube",
-      "items": 100,
-      "new_candidates": 0
-    },
-    {
-      "id": "social_x",
-      "items": 100,
-      "new_candidates": 0
-    },
-    {
-      "id": "social_tiktok",
-      "items": 100,
-      "new_candidates": 0
-    },
-    {
       "id": "news_corps",
       "items": 2,
-      "new_candidates": 0
-    },
-    {
-      "id": "news_clients",
-      "items": 0,
       "new_candidates": 0
     },
     {
@@ -126,7 +103,7 @@
     },
     {
       "id": "direct_anthropic",
-      "items": 737,
+      "items": 738,
       "new_candidates": 0
     },
     {
@@ -195,104 +172,6 @@
       "new_candidates": 0
     }
   ],
-  "selected": [
-    {
-      "source": "Datadog careers (direct)",
-      "source_id": "direct_datadog",
-      "kind": "greenhouse",
-      "title": "Field Marketing Manager (Dubai)",
-      "url": "https://careers.datadoghq.com/detail/8417134?gh_jid=8417134",
-      "location": "Dubai, United Arab Emirates",
-      "company": "Datadog",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Dubai, United Arab Emirates — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1796412355.2211258,
-      "category": "job"
-    },
-    {
-      "source": "Datadog careers (direct)",
-      "source_id": "direct_datadog",
-      "kind": "greenhouse",
-      "title": "Regional Manager, Sales Engineering - Key Accounts (Central)",
-      "url": "https://careers.datadoghq.com/detail/8443249?gh_jid=8443249",
-      "location": "Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote",
-      "company": "Datadog",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1796412355.2211258,
-      "category": "job"
-    },
-    {
-      "source": "Roblox careers (direct)",
-      "source_id": "direct_roblox",
-      "kind": "greenhouse",
-      "title": "Software Engineer, ROS Knowledge Discovery",
-      "url": "https://careers.roblox.com/jobs/8262223?gh_jid=8262223",
-      "location": "San Mateo, CA, United States",
-      "company": "Roblox",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: San Mateo, CA, United States — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1796412355.2211258,
-      "category": "job"
-    },
-    {
-      "source": "Anthropic careers (direct)",
-      "source_id": "direct_anthropic",
-      "kind": "greenhouse",
-      "title": "Frontend Chip Design Engineer",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5500970008",
-      "location": "San Francisco, CA",
-      "company": "Anthropic",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco, CA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1796435911.4578438,
-      "category": "job"
-    },
-    {
-      "source": "Anthropic careers (direct)",
-      "source_id": "direct_anthropic",
-      "kind": "greenhouse",
-      "title": "Research Engineer/Research Scientist, Computer Use",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5285246008",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "company": "Anthropic",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY | Seattle, WA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1796435911.4578438,
-      "category": "job"
-    }
-  ],
+  "selected": [],
   "queued_candidates": 257
 }

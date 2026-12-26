@@ -87011,27 +87011,62 @@
     "1565264841c24766a631e27d8db78f3ae1b93f827c978cb753b2246a55eb7b44": 1798317066.4738698,
     "e11a10a85cd0321b07833b85bce216504a29a14f8c882b99bcf82b48eb1989e7": 1798317066.4738698,
     "2deb54e4891e497817b46eea0268aaee5372cc84ecad555c1530ffbc364c6122": 1798317066.4738698,
-    "3aa9cd4450bc88879556fa131fdae5c124a99b6bd28a6733e1cf6e7a22df641f": 1798317066.4738698
+    "3aa9cd4450bc88879556fa131fdae5c124a99b6bd28a6733e1cf6e7a22df641f": 1798317066.4738698,
+    "a5dfc61f2934a0c9ac0c21ddad3c28250f1231759fd38d8c39f6b5d0dcef32b0": 1798329310.0164485,
+    "203e3d4a0787900d000f376ca3fa8081c5a12def6aa895182948b50a1a10e885": 1798329310.0164485,
+    "c7c4a1eed684c154e978f4be1c79d700d577f48cc92e98b61dde9619befea068": 1798329310.0164485,
+    "749c30dc3c4a12ff5aed78d0e10e82818d2ca7e2587c2f01635dda0089eb58ae": 1798329310.0164485,
+    "0dd7071026dd9f184eb1a78ef699d2051b4f6f3badc06b9c4b89202a3a6db24f": 1798329310.0164485,
+    "fb5ddef513a4cf68f3d806eb4714785f4c9a9a6edc2e3cf621f56ec589f80b89": 1798329310.0164485,
+    "a758da5228062fe61db6682a1b447237ffc3b70d900f55f3a55e16afad8425a2": 1798329310.0164485,
+    "07d77da394160cf62a374196011aba54c440aee7f95613870470e059056673dd": 1798329310.0164485,
+    "6dde21a0b85c0c8cd199f01db15bff020c1e549f00e5f0ff14b578aa7215e809": 1798329310.0164485,
+    "ec84cd61cec959d4e4ab632e103f7975709a36b52c71558ca284456a087f08ea": 1798329310.0164485,
+    "d4f40dcca4b8070498a85e9820c59a67217b82604dcb7e6894ca0f78e57b78ca": 1798329310.0164485,
+    "729b4d43673b8f3300cc048d68b9bf6216ebc0c6d845226b4617b8d1a66f0f13": 1798329310.0164485,
+    "7346a0af5fe1cc7d64231e55036113984bf75b368c874f0484f8372426b76962": 1798329310.0164485,
+    "e33d8de081213c9f99e00544b4329dd30b0ee1b37cae751461d8a3d9aa842850": 1798329310.0164485,
+    "d3596fd44841fd87c5e1959b55d06d1fa24aa18c2b9601a942f07f9320e7551d": 1798329310.0164485,
+    "5614237a9ed5e95bc4c4b8264f52e502a54051e55bef26a3e8a6d4e0ea6ddf14": 1798329310.0164485,
+    "ea4817563c152856a0a0e801ca0d0736ae32f54468412fd778aa4f60022ac786": 1798329310.0164485,
+    "b6476fd6a9a358262b557c11022048ebed6557c4f1391441154a37ff97757195": 1798329310.0164485,
+    "442bb0059536fcf6fe094b675ecec27c5693db994cc18fee3e16c2b49a13dbcb": 1798329310.0164485,
+    "5c5e5a227bba0883954fd26bfb65145fcbc6c55f444ce2f6310a847103ee677c": 1798329310.0164485,
+    "1a424262b4f1b2bc029942b6ffe20360b0d95adb135397279e5fe3c4b4b04272": 1798329310.0164485,
+    "c1489fd7d291c495a0ecf7c06de818552d4bbffc4916c014e403054ecb2ac81b": 1798329310.0164485,
+    "8d335f1be9992d0374684b4e7f516b3a3bf9b5cb3294e4cd6bb8a0005b28cea6": 1798329310.0164485,
+    "dfc890db1e57da1ec419a7fb87f4493cc3fffb5dee017326813c443c47a91004": 1798329310.0164485,
+    "b89f1a8b91ab548bb04fa37f9e8425c13678a4a90c4974d4b7396ea35dc90b18": 1798329310.0164485,
+    "277b85a59271563d98b8ad495ac3f3276d2ed7ce22c16206bd5a451e1b2e247b": 1798329310.0164485,
+    "af09a6cc53c8dda7bd0cce91deaf94a6563b16165c2bb09460999ae83b63f5ce": 1798329310.0164485,
+    "d885d2aff7c5031a746d3c90f926af40699358da47503cba425d0f376e7d975c": 1798329310.0164485,
+    "6a83224cbe7c743dc7c9902aee4456d39afd9021400e93bcef643eb030648dbe": 1798329310.0164485,
+    "7e2778ea28f6d523347815995b3f0a53eb0249b3ec123348af59c7af071b97d7": 1798329310.0164485,
+    "1f2ca158bf1627d8f0f2bec51ff2683b527352dcd52f5dc79a7152ccc7b2b481": 1798329310.0164485,
+    "59cebc540bf9d9180adfea9ca0d0b57f59d78aea5c3486c649e997f8e549ac15": 1798329310.0164485,
+    "2059a50f87f977945fdaf3f5ec3a0110ecc26e0c0304538dc97ee798e200e289": 1798329310.0164485,
+    "ef01b1848fd792a2b385c10b59e0181e52d82deb1f8435fb6abacaea0552be87": 1798329310.0164485,
+    "bfd287d4f10700712fc71d35afc0da348e92e01b07994d9da33af78000ea409a": 1798329310.0164485
   },
   "sources": {
     "remoteok": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:07+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:10+00:00",
       "items": 100,
       "accepted": 0
     },
     "arbeitnow": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:08+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:12+00:00",
       "items": 300,
       "accepted": 0
     },
     "startup": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:10+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:13+00:00",
       "items": 50,
       "accepted": 0
     },
@@ -87043,86 +87078,86 @@
       "accepted": 0
     },
     "news_fellowships": {
-      "failures": 1,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T16:53:04+00:00",
+      "failures": 0,
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:14+00:00",
       "items": 10,
       "accepted": 0
     },
     "news_paid_training": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:14+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:16+00:00",
       "items": 71,
       "accepted": 0
     },
     "news_ai_tasks": {
-      "failures": 1,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T16:53:07+00:00",
+      "failures": 0,
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:17+00:00",
       "items": 2,
       "accepted": 0
     },
     "news_hackathons": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:17+00:00",
-      "items": 64,
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:19+00:00",
+      "items": 62,
       "accepted": 0
     },
     "news_grants": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:19+00:00",
-      "items": 71,
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:20+00:00",
+      "items": 69,
       "accepted": 0
     },
     "news_bounties": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:20+00:00",
-      "items": 43,
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:22+00:00",
+      "items": 44,
       "accepted": 0
     },
     "news_paid_research": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:22+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:23+00:00",
       "items": 0,
       "accepted": 0
     },
     "news_estonia": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:23+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:24+00:00",
       "items": 0,
       "accepted": 0
     },
     "jobicy": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:24+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:26+00:00",
       "items": 100,
       "accepted": 0
     },
     "hn_ai": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:26+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:27+00:00",
       "items": 0,
       "accepted": 0
     },
     "hn_ml": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:28+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:29+00:00",
       "items": 0,
       "accepted": 0
     },
     "hn_projects": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:30+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:30+00:00",
       "items": 0,
       "accepted": 0
     },
@@ -87149,8 +87184,8 @@
     },
     "news_corps": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:36+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:32+00:00",
       "items": 2,
       "accepted": 0
     },
@@ -87163,127 +87198,127 @@
     },
     "direct_seb": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:39+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:34+00:00",
       "items": 103,
       "accepted": 0
     },
     "direct_welo": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:42+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:36+00:00",
       "items": 419,
       "accepted": 0
     },
     "direct_pipedrive": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:43+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:37+00:00",
       "items": 0,
       "accepted": 0
     },
     "direct_veriff": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:44+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:38+00:00",
       "items": 6,
       "accepted": 0
     },
     "direct_anthropic": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:47+00:00",
-      "items": 737,
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:41+00:00",
+      "items": 738,
       "accepted": 0
     },
     "direct_openai": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:49+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:43+00:00",
       "items": 878,
       "accepted": 0
     },
     "direct_stripe": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:51+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:45+00:00",
       "items": 721,
       "accepted": 0
     },
     "direct_datadog": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:53+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:47+00:00",
       "items": 375,
       "accepted": 0
     },
     "news_estonia_jobs": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:32:03+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:58+00:00",
       "items": 0,
       "accepted": 0
     },
     "news_early_career": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:32:05+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:59+00:00",
       "items": 1,
       "accepted": 0
     },
     "news_shopify": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:32:06+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:56:01+00:00",
       "items": 1,
       "accepted": 0
     },
     "direct_hpiq": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:54+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:48+00:00",
       "items": 24,
       "accepted": 0
     },
     "direct_roblox": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:55+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:50+00:00",
       "items": 254,
       "accepted": 0
     },
     "direct_gitlab": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:57+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:52+00:00",
       "items": 246,
       "accepted": 0
     },
     "direct_cohere": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:31:58+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:53+00:00",
       "items": 141,
       "accepted": 0
     },
     "direct_n8n": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:32:00+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:54+00:00",
       "items": 75,
       "accepted": 0
     },
     "direct_sentry": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:32:01+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:55+00:00",
       "items": 32,
       "accepted": 0
     },
     "direct_uplane": {
       "failures": 0,
-      "next_check": 1798320666.4738698,
-      "last_success": "2026-12-26T20:32:02+00:00",
+      "next_check": 1798332910.0164485,
+      "last_success": "2026-12-26T23:55:57+00:00",
       "items": 17,
       "accepted": 0
     }
@@ -92360,7 +92395,7 @@
     "secondary": 0
   },
   "initialized": true,
-  "last_run_utc": "2026-12-26T20:32:07+00:00",
+  "last_run_utc": "2026-12-26T23:56:02+00:00",
   "opportunities": {
     "b80d1e466f51065435882b9898c9ef4dbb874a8d99404eb295d8194df93f7670": {
       "first_seen_at": "2026-09-20T19:46:10+00:00",
@@ -160117,7 +160152,7 @@
       "source": "Datadog careers (direct)",
       "source_id": "direct_datadog",
       "kind": "greenhouse",
-      "title": "Regional Manager, Sales Engineering - Key Accounts (Central)",
+      "title": "Regional Manager, Sales Engineering - Major Accounts (Central)",
       "url": "https://careers.datadoghq.com/detail/8443249?gh_jid=8443249",
       "location": "Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote",
       "company": "Datadog",
@@ -160130,7 +160165,7 @@
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
       "region": "Kolimine pärast pakkumist: Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1796412355.2211258,
+      "found_at": 1796779677.458857,
       "category": "job",
       "reference": "OW-4A3C5980CD",
       "discord_pending": false,
