@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T16:52:58+00:00",
+  "checked_at": "2026-12-26T20:31:06+00:00",
   "sources": [
     {
       "id": "remoteok",
@@ -17,28 +17,31 @@
       "new_candidates": 0
     },
     {
-      "id": "news_fellowships",
-      "items": 10,
+      "id": "remotive",
+      "items": 11,
       "new_candidates": 0
     },
     {
+      "id": "news_fellowships",
+      "error": "FetchError"
+    },
+    {
       "id": "news_paid_training",
-      "items": 72,
+      "items": 71,
       "new_candidates": 0
     },
     {
       "id": "news_ai_tasks",
-      "items": 2,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_hackathons",
-      "items": 62,
+      "items": 64,
       "new_candidates": 0
     },
     {
       "id": "news_grants",
-      "items": 70,
+      "items": 71,
       "new_candidates": 0
     },
     {
@@ -77,8 +80,28 @@
       "new_candidates": 0
     },
     {
+      "id": "social_youtube",
+      "items": 100,
+      "new_candidates": 0
+    },
+    {
+      "id": "social_x",
+      "items": 100,
+      "new_candidates": 0
+    },
+    {
+      "id": "social_tiktok",
+      "items": 100,
+      "new_candidates": 0
+    },
+    {
       "id": "news_corps",
       "items": 2,
+      "new_candidates": 0
+    },
+    {
+      "id": "news_clients",
+      "items": 0,
       "new_candidates": 0
     },
     {
@@ -104,7 +127,7 @@
     {
       "id": "direct_anthropic",
       "items": 737,
-      "new_candidates": 1
+      "new_candidates": 0
     },
     {
       "id": "direct_openai",
@@ -174,32 +197,53 @@
   ],
   "selected": [
     {
-      "source": "OpenAI careers (direct)",
-      "source_id": "direct_openai",
-      "kind": "ashby",
-      "title": "Hardware Design Engineer, AI for Chip Design",
-      "url": "https://jobs.ashbyhq.com/openai/5d258f2f-6031-477d-b49c-aabd9e4ca443",
-      "location": "San Francisco",
-      "company": "OpenAI",
+      "source": "Datadog careers (direct)",
+      "source_id": "direct_datadog",
+      "kind": "greenhouse",
+      "title": "Field Marketing Manager (Dubai)",
+      "url": "https://careers.datadoghq.com/detail/8417134?gh_jid=8417134",
+      "location": "Dubai, United Arab Emirates",
+      "company": "Datadog",
       "published": null,
       "salary": "",
-      "remote": true,
+      "remote": false,
       "discovery_only": false,
       "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1796380760.3846912,
+      "region": "Kolimine pärast pakkumist: Dubai, United Arab Emirates — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1796412355.2211258,
       "category": "job"
     },
     {
-      "source": "SEB careers (direct)",
-      "source_id": "direct_seb",
-      "kind": "lever",
-      "title": "Platform Engineer – AI developmet enablers | SEB, Solna",
-      "url": "https://jobs.eu.lever.co/seb/72a2e1f5-afd8-412a-bfac-35b2002eafa8",
-      "location": "Solna",
-      "company": "SEB",
+      "source": "Datadog careers (direct)",
+      "source_id": "direct_datadog",
+      "kind": "greenhouse",
+      "title": "Regional Manager, Sales Engineering - Key Accounts (Central)",
+      "url": "https://careers.datadoghq.com/detail/8443249?gh_jid=8443249",
+      "location": "Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote",
+      "company": "Datadog",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1796412355.2211258,
+      "category": "job"
+    },
+    {
+      "source": "Roblox careers (direct)",
+      "source_id": "direct_roblox",
+      "kind": "greenhouse",
+      "title": "Software Engineer, ROS Knowledge Discovery",
+      "url": "https://careers.roblox.com/jobs/8262223?gh_jid=8262223",
+      "location": "San Mateo, CA, United States",
+      "company": "Roblox",
       "published": null,
       "salary": "",
       "remote": false,
@@ -207,7 +251,7 @@
       "relocation_employer": true,
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
-      "region": "Kolimine pärast pakkumist: Solna — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "region": "Kolimine pärast pakkumist: San Mateo, CA, United States — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
       "found_at": 1796412355.2211258,
       "category": "job"
     },
@@ -215,8 +259,8 @@
       "source": "Anthropic careers (direct)",
       "source_id": "direct_anthropic",
       "kind": "greenhouse",
-      "title": "Manager, Account Executive - Strategic AI Native Businesses",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5492007008",
+      "title": "Frontend Chip Design Engineer",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5500970008",
       "location": "San Francisco, CA",
       "company": "Anthropic",
       "published": null,
@@ -224,53 +268,31 @@
       "remote": false,
       "discovery_only": false,
       "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
       "region": "Kolimine pärast pakkumist: San Francisco, CA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1796412355.2211258,
+      "found_at": 1796435911.4578438,
       "category": "job"
     },
     {
       "source": "Anthropic careers (direct)",
       "source_id": "direct_anthropic",
       "kind": "greenhouse",
-      "title": "Security Software Engineer, Claude Code",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501749008",
-      "location": "San Francisco, CA | New York City, NY",
+      "title": "Research Engineer/Research Scientist, Computer Use",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5285246008",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
       "company": "Anthropic",
       "published": null,
       "salary": "",
       "remote": false,
       "discovery_only": false,
       "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1796412355.2211258,
-      "category": "job"
-    },
-    {
-      "source": "Stripe careers (direct)",
-      "source_id": "direct_stripe",
-      "kind": "greenhouse",
-      "title": "Staff Engineer, ML Platform",
-      "url": "https://stripe.com/jobs/search?gh_jid=7939868",
-      "location": "San Francisco, Seattle, New York City",
-      "company": "Stripe",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco, Seattle, New York City — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1796412355.2211258,
+      "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY | Seattle, WA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1796435911.4578438,
       "category": "job"
     }
   ],
-  "queued_candidates": 262
+  "queued_candidates": 257
 }
