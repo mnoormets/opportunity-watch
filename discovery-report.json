@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T17:25:19+00:00",
+  "checked_at": "2026-12-27T21:31:28+00:00",
   "sources": [
     {
       "id": "remoteok",
@@ -17,13 +17,8 @@
       "new_candidates": 0
     },
     {
-      "id": "remotive",
-      "items": 11,
-      "new_candidates": 0
-    },
-    {
       "id": "news_fellowships",
-      "items": 9,
+      "items": 10,
       "new_candidates": 0
     },
     {
@@ -33,22 +28,21 @@
     },
     {
       "id": "news_ai_tasks",
-      "items": 3,
+      "items": 5,
       "new_candidates": 0
     },
     {
       "id": "news_hackathons",
-      "items": 53,
+      "items": 59,
       "new_candidates": 0
     },
     {
       "id": "news_grants",
-      "items": 70,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_bounties",
-      "items": 37,
+      "items": 42,
       "new_candidates": 0
     },
     {
@@ -82,28 +76,8 @@
       "new_candidates": 0
     },
     {
-      "id": "social_youtube",
-      "items": 100,
-      "new_candidates": 0
-    },
-    {
-      "id": "social_x",
-      "items": 100,
-      "new_candidates": 0
-    },
-    {
-      "id": "social_tiktok",
-      "items": 100,
-      "new_candidates": 0
-    },
-    {
       "id": "news_corps",
       "items": 2,
-      "new_candidates": 0
-    },
-    {
-      "id": "news_clients",
-      "items": 0,
       "new_candidates": 0
     },
     {
@@ -133,7 +107,7 @@
     },
     {
       "id": "direct_openai",
-      "items": 878,
+      "items": 877,
       "new_candidates": 0
     },
     {
@@ -202,9 +176,9 @@
       "source": "Anthropic careers (direct)",
       "source_id": "direct_anthropic",
       "kind": "greenhouse",
-      "title": "Staff+ Software Engineer, ML Infrastructure",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499347008",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "title": "Engineering Manager, Commerce Platform",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504497008",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
       "company": "Anthropic",
       "published": null,
       "salary": "",
@@ -214,67 +188,7 @@
       "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY | Seattle, WA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1796656629.4480085,
-      "category": "job"
-    },
-    {
-      "source": "OpenAI careers (direct)",
-      "source_id": "direct_openai",
-      "kind": "ashby",
-      "title": "EMEA Product Marketing Manager, ChatGPT",
-      "url": "https://jobs.ashbyhq.com/openai/e4b8cbbd-0ae9-468c-9bb2-7c3cb7edd0ee",
-      "location": "Paris, France",
-      "company": "OpenAI",
-      "published": null,
-      "salary": "",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Paris, France — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1796656629.4480085,
-      "category": "job"
-    },
-    {
-      "source": "OpenAI careers (direct)",
-      "source_id": "direct_openai",
-      "kind": "ashby",
-      "title": "Controls Engineer, Power Generation & Microgrid",
-      "url": "https://jobs.ashbyhq.com/openai/13aea5c2-b971-48a7-8e8a-c105afd6c2ef",
-      "location": "US - Remote",
-      "company": "OpenAI",
-      "published": null,
-      "salary": "",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: US - Remote — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1796656629.4480085,
-      "category": "job"
-    },
-    {
-      "source": "SEB careers (direct)",
-      "source_id": "direct_seb",
-      "kind": "lever",
-      "title": "Lead Site Reliability Engineer (Middleware) | SEB, Vilnius",
-      "url": "https://jobs.eu.lever.co/seb/d6eaa613-f5ab-4147-ae2f-c234b5027a3c",
-      "location": "Vilnius",
-      "company": "SEB",
-      "published": null,
-      "salary": "",
-      "remote": false,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Vilnius — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "region": "Kolimine pärast pakkumist: New York City, NY; San Francisco, CA; Seattle, WA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
       "found_at": 1796704064.3030136,
       "category": "job"
     },
@@ -282,8 +196,46 @@
       "source": "Anthropic careers (direct)",
       "source_id": "direct_anthropic",
       "kind": "greenhouse",
-      "title": "Community Marketing Manager",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503250008",
+      "title": "Platform Security Engineering — Robotics Security Researcher",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502405008",
+      "location": "San Francisco, CA; Seattle, WA",
+      "company": "Anthropic",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: San Francisco, CA; Seattle, WA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1796704064.3030136,
+      "category": "job"
+    },
+    {
+      "source": "Anthropic careers (direct)",
+      "source_id": "direct_anthropic",
+      "kind": "greenhouse",
+      "title": "Research Engineer, Visual Safety",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503602008",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "company": "Anthropic",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: New York City, NY; San Francisco, CA; Seattle, WA — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1796704064.3030136,
+      "category": "job"
+    },
+    {
+      "source": "Anthropic careers (direct)",
+      "source_id": "direct_anthropic",
+      "kind": "greenhouse",
+      "title": "Supplier Industrialization Engineer",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504201008",
       "location": "San Francisco, CA | New York City, NY",
       "company": "Anthropic",
       "published": null,
@@ -291,13 +243,31 @@
       "remote": false,
       "discovery_only": false,
       "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
       "region": "Kolimine pärast pakkumist: San Francisco, CA | New York City, NY — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
       "found_at": 1796704064.3030136,
       "category": "job"
+    },
+    {
+      "source": "OpenAI careers (direct)",
+      "source_id": "direct_openai",
+      "kind": "ashby",
+      "title": "Engineering Leader, Agent Kernel",
+      "url": "https://jobs.ashbyhq.com/openai/2eb52315-a00b-4322-a3c8-dc722f08f8ad",
+      "location": "San Francisco",
+      "company": "OpenAI",
+      "published": null,
+      "salary": "",
+      "remote": true,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: San Francisco — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1796704064.3030136,
+      "category": "job"
     }
   ],
-  "queued_candidates": 243
+  "queued_candidates": 238
 }
