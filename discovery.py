@@ -18,16 +18,28 @@ import requests
 import monitor as m
 
 AI = re.compile(r"\b(ai|artificial intelligence|machine learning|llm|generative|data annotat\w*|data label\w*|prompt engineer\w*|search evaluat\w*|internet assess\w*|tehisintellekt)\b", re.I)
-OPPORTUNITY = re.compile(r"\b(fellowship\w*|residenc\w*|internship\w*|scholarship\w*|stipend\w*|hackathon\w*|bount\w*|grant\w*|accelerator\w*|paid research|paid user testing|paid participants|häkaton\w*|stipendium\w*|toetus\w*|taotlusvoor\w*)\b", re.I)
+OPPORTUNITY = re.compile(r"\b(fellowship\w*|fellow\b|residenc\w*|internship\w*|scholarship\w*|stipend\w*|research (?:program|programme)|undergraduate research|hackathon\w*|bount\w*|grant\w*|accelerator\w*|paid research|paid user testing|paid participants|häkaton\w*|stipendium\w*|toetus\w*|taotlusvoor\w*)\b", re.I)
 ACTION = re.compile(r"\b(apply|application\w*|open|launch\w*|hiring|recruit\w*|register|registration|prize\w*|announc\w*|kandideeri\w*|taotlusvoor\w*|auhinnafond\w*|tasustatud)\b", re.I)
-NEGATIVE = re.compile(r"\b(how to|guide to|tips for|residency applications|medical residency|joins? .*fellowship|selected for|accepted into|graduates? from|layoffs?|scams?|fraud|applications? (?:are )?closed|deadline (?:has )?passed|winners? announced|awarded|receives? grant|lands? .*grant|unpaid|volunteer|pay to apply|get rich|passive income|crypto airdrop)\b", re.I)
+NEGATIVE = re.compile(r"\b(how to|guide to|tips for|medical residency|joins? .*fellowship|selected for|accepted into|graduates? from|layoffs?|scams?|fraud|applications? (?:are )?closed|deadline (?:has )?passed|winners? announced|awarded|receives? grant|lands? .*grant|unpaid|volunteer|pay to apply|get rich|passive income|crypto airdrop)\b", re.I)
 EU = re.compile(r"\b(europe|european|eu|eea|emea|estonia|eesti|tallinn|tartu|germany|deutschland|berlin|munich|france|paris|netherlands|amsterdam|ireland|dublin|spain|portugal|poland|italy|sweden|finland|denmark|belgium|austria|czech|latvia|lithuania|romania|bulgaria|croatia|slovenia|slovakia|hungary|greece|cyprus|malta|luxembourg)\b", re.I)
 WORLD = re.compile(r"\b(worldwide|global|anywhere|international|all countries|work from anywhere)\b", re.I)
 OUTSIDE = re.compile(r"\b(united states|usa|us only|u\.s\.|canada|united kingdom|uk only|australia|new zealand|india|pakistan|philippines|singapore|brazil|latam|north america)\b", re.I)
-BEGINNER = re.compile(r"\b(junior|entry.level|no experience|intern(?:ship)?s?|trainee|annotat\w*|rater|evaluator|trainer|fellowship\w*)\b", re.I)
+BEGINNER = re.compile(r"\b(junior|entry.level|no experience|intern(?:ship)?s?|trainee|annotat\w*|rater|evaluator|trainer|fellow(?:ship)?s?)\b", re.I)
 PAY = re.compile(r"\b(paid|stipend\w*|funded|salary|prize\w*|bount\w*|grant\w*|scholarship\w*|stipendium\w*|auhinnafond\w*|tasustatud|toetus\w*)\b|[$€£]\s*\d", re.I)
 RELEVANT = re.compile(r"software|developer|engineer|IT support|technical support|helpdesk|service desk|quality assurance|\bQA\b|tester|Shopify|e.commerce|automation|web|data analyst|customer support|content|video|marketing|arendaja|kasutajatugi|praktik", re.I)
 SENIOR = re.compile(r"\b(senior|staff|principal|lead|head|director|manager|architect|VP)\b", re.I)
+MIN_EXPERIENCE = re.compile(
+    r"\b(?:at least |minimum of )?(?:3|[4-9]|\d{2,})\+?\s*(?:years?|yrs?)\b.{0,55}\b(?:experience|professional|work)\b|"
+    r"\b(?:experience|professional|work)\b.{0,55}\b(?:3|[4-9]|\d{2,})\+?\s*(?:years?|yrs?)\b", re.I)
+TARGET_ROLE = re.compile(
+    r"\b(?:AI|artificial intelligence|machine learning|ML|software|SWE|developer|data|research|robotics|"
+    r"automation|web|backend|back-end|frontend|front-end|full.?stack|devops|site reliability|"
+    r"technical support|IT support|product support|QA|quality assurance|product engineer|programmer|"
+    r"informatics|computer science|Shopify developer|e-commerce developer)\b", re.I)
+TARGET_DOMAIN = re.compile(
+    r"\b(?:AI|artificial intelligence|machine learning|ML|LLM|agentic|data science|computer science|"
+    r"software|programming|developer|robotics|computer vision|NLP|informatics|Python|React|TypeScript|"
+    r"web development)\b", re.I)
 RELOCATION_AREA = re.compile(r"\b(USA|United States|San Francisco|New York|Seattle|Boston|London|United Kingdom|UK|Zurich|Switzerland)\b", re.I)
 EARLY = re.compile(r"\b(junior|entry.level|early.career|new.grad(?:uate)?|graduate|intern(?:ship)?s?|trainee|apprentice\w*|fellowship\w*|residenc\w*)\b", re.I)
 OTHER_LANGUAGE = re.compile(r"\b(Swedish|Spanish|French|Danish|Norwegian|Finnish|Italian|Portuguese|Polish|Dutch|Arabic|Chinese|Japanese|Korean|Hindi|Russian|Turkish)\b", re.I)
@@ -67,7 +79,8 @@ def item(source, title, url, description="", location="", company="", date=None,
             "title": plain(title)[:220], "url": canonical(url), "description": plain(description)[:8000],
             "location": plain(location)[:180], "company": plain(company)[:120], "published": timestamp(date),
             "salary": plain(salary)[:180], "remote": bool(remote), "discovery_only": bool(source.get("discovery_only")),
-            "relocation_employer": bool(source.get("relocation_employer"))}
+            "relocation_employer": bool(source.get("relocation_employer")),
+            "university_program": bool(source.get("university_program"))}
 
 
 def parse(source, body):
@@ -151,7 +164,7 @@ def unrelated_bounty(row):
 
 def category(row):
     title = row["title"]
-    if re.search(r"fellowship|residenc|\bintern(?:ship)?s?\b|trainee|praktik|apprentice|claude corps|paid (?:training|bootcamp)|tasustatud .*õpe", title, re.I):
+    if row.get("university_program") or re.search(r"fellow(?:ship)?s?|residenc|\bintern(?:ship)?s?\b|trainee|praktik|apprentice|research (?:program|programme)|summer research|undergraduate research|graduate program|graduate programme|claude corps|paid (?:training|bootcamp)|tasustatud .*õpe", title, re.I):
         return "programme"
     if re.search(r"hackathon|häkaton|bount|grant|scholarship|paid research|paid user testing|paid participants|paid project|seeking freelancer|otsin tegijat|stipendium|toetus", title, re.I):
         return "secondary"
@@ -173,7 +186,7 @@ def choose(candidates, limit, secondary_limit):
     return chosen + secondary[:max(0, min(secondary_limit, limit - len(chosen)))]
 
 
-GEO_POLICY = "estonia-remote-selected-relocation-all-levels-v3"
+GEO_POLICY = "estonia-remote-selected-relocation-funded-research-earlycareer-v4"
 ESTONIA = re.compile(r"\b(estonia|eesti|tallinn|tartu|pärnu|narva)\b", re.I)
 REMOTE = re.compile(r"\b(remote|kaugtöö|work from anywhere)\b", re.I)
 REMOTE_AREA = re.compile(r"\b(worldwide|anywhere|all countries|europe|european union|eu|eea|emea)\b", re.I)
@@ -213,17 +226,23 @@ def geography(row):
 
 
 def relocation(row):
-    """Only curated employer feeds can open the relocation lane; never keyword brand mentions."""
-    if not row.get("relocation_employer"):
-        return None
+    """Allow curated employer roles and funded, relevant international student programmes."""
     location = row.get("location", "")
-    if not location.strip():
+    text = row.get("title", "") + " " + row.get("description", "")
+    if row.get("university_program"):
+        if not PAY.search(text) or not TARGET_DOMAIN.search(text):
+            return None
+        return "Välisülikooli rahastatud AI/CS uurimisvõimalus — asukoht ja rahvusvahelise kandideerimise tingimused kontrollida"
+    if category(row) == "programme" and PAY.search(text):
+        if location.strip():
+            return "Tasustatud praktika / varase karjääri programm: " + location + " — tööõigus ja tingimused kontrollida"
+        if row.get("kind") == "news":
+            return "Tasustatud AI/tarkvara praktika või uurimisprogramm — asukoht, rahastus ja kandideerimisõigus kontrollida"
+    if not row.get("relocation_employer") or not location.strip():
         return None
-    text = row.get("description", "")
     if re.search(r"(?:no|without|unable to|cannot|do not|not provide).{0,35}(?:visa|sponsor)|(?:US|U\.S\.|United States) citizen|security clearance", text, re.I):
         return None
     return "Kolimine pärast pakkumist: " + location + " — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist"
-
 
 def prune_geography(state):
     """Remove old queued alerts before delivery, retaining the historical archive."""
@@ -242,6 +261,9 @@ def rank(row, now, max_age_days=14):
     if date and (date < now - max_age_days * 86400 or date > now + 86400):
         return None
     if NEGATIVE.search(title) or unrelated_bounty(row):
+        return None
+    # Keep alerts at student / early-career level and reject clearly senior openings.
+    if SENIOR.search(title) or MIN_EXPERIENCE.search(text):
         return None
     news = row["kind"] == "news"
     if row.get("discovery_only"):
@@ -266,12 +288,19 @@ def rank(row, now, max_age_days=14):
     elif row["kind"] != "hn" and not (AI.search(title) or OPPORTUNITY.search(title) or RELEVANT.search(title)):
         # Avoid every ordinary job mentioning the company's use of AI.
         return None
+    role_type = category(row)
+    if role_type == "secondary":
+        return None
+    if role_type == "programme":
+        # Only send paid/funded programmes relevant to AI, software or computing.
+        if not PAY.search(text) or not TARGET_DOMAIN.search(text):
+            return None
+    elif not TARGET_ROLE.search(title):
+        return None
     if OTHER_LANGUAGE.search(title) and not re.search(r"Estonian|English", title, re.I):
         return None
     if re.search(r"\bPh\.?D\.?\b|doctoral", title, re.I):
         return None
-    if SENIOR.search(title) or re.search(r"\b(?:[4-9]|1\d)\+?\s*(?:years|aastat).{0,35}(?:experience|kogemus)", text, re.I):
-        row["experience_note"] = "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt."
     region = geography(row)
     moving = False
     if region is None:
@@ -290,6 +319,8 @@ def rank(row, now, max_age_days=14):
         return None
     geo_score = 4
     score = 4 + geo_score + (3 if BEGINNER.search(title) else 0) + (2 if row["salary"] else 0) - (2 if moving else 0)
+    if row.get("university_program"):
+        score += 4
     if news:
         score += 2 if re.search(r"applications open|apply now|call for|register|kandideeri", text, re.I) else 0
     return score, region
@@ -311,8 +342,6 @@ def message(row):
     title = row["title"].replace("@", "＠")
     group = {"programme": "PÕHIFOOKUS · PROGRAMM", "job": "PÕHIFOOKUS · TÖÖ", "secondary": "LISAVÕIMALUS"}[category(row)]
     lines = [group, label, title]
-    if row.get("experience_note"):
-        lines.append(row["experience_note"])
     if row["company"]:
         lines.append("Ettevõte: " + row["company"])
     lines.extend(["Asukoht: " + row["region"], "Avaldatud: " + date, "Allikas: " + row["source"]])
