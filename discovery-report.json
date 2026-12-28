@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-28T01:31:53+00:00",
+  "checked_at": "2026-12-28T08:44:54+00:00",
   "sources": [
     {
       "id": "remoteok",
       "items": 100,
-      "new_candidates": 1
+      "new_candidates": 0
     },
     {
       "id": "arbeitnow",
       "items": 300,
-      "new_candidates": 1
+      "new_candidates": 0
     },
     {
       "id": "startup",
@@ -23,43 +23,35 @@
     },
     {
       "id": "news_fellowships",
-      "items": 10,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_paid_training",
-      "items": 73,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_ai_tasks",
-      "items": 6,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_hackathons",
-      "items": 56,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_grants",
-      "items": 69,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_bounties",
-      "items": 41,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_paid_research",
-      "items": 0,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_estonia",
-      "items": 0,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "jobicy",
@@ -83,37 +75,32 @@
     },
     {
       "id": "social_youtube",
-      "items": 100,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "social_x",
-      "items": 100,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "social_tiktok",
-      "items": 100,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_corps",
-      "items": 2,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_clients",
-      "items": 0,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "direct_seb",
-      "items": 96,
+      "items": 98,
       "new_candidates": 0
     },
     {
       "id": "direct_welo",
-      "items": 419,
+      "items": 395,
       "new_candidates": 0
     },
     {
@@ -128,7 +115,7 @@
     },
     {
       "id": "direct_anthropic",
-      "items": 738,
+      "items": 737,
       "new_candidates": 0
     },
     {
@@ -138,12 +125,12 @@
     },
     {
       "id": "direct_stripe",
-      "items": 722,
+      "items": 721,
       "new_candidates": 0
     },
     {
       "id": "direct_datadog",
-      "items": 375,
+      "items": 374,
       "new_candidates": 0
     },
     {
@@ -158,7 +145,7 @@
     },
     {
       "id": "direct_gitlab",
-      "items": 246,
+      "items": 245,
       "new_candidates": 0
     },
     {
@@ -183,107 +170,26 @@
     },
     {
       "id": "news_estonia_jobs",
-      "items": 0,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_early_career",
-      "items": 1,
-      "new_candidates": 0
+      "error": "FetchError"
     },
     {
       "id": "news_shopify",
-      "items": 1,
-      "new_candidates": 0
+      "error": "FetchError"
     }
   ],
   "selected": [
     {
-      "source": "Arbeitnow",
-      "source_id": "arbeitnow",
-      "kind": "arbeitnow",
-      "title": "Senior Forward Deployed Engineer",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-forward-deployed-engineer-118664",
-      "location": "Remote",
-      "company": "Camunda",
-      "published": 1798407627.0,
-      "salary": "",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": false,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 8,
-      "region": "Kaugtöö Eestist — kuulutuses ülemaailmne või Eestit hõlmav piirkond",
-      "found_at": 1798421513.0084536,
-      "category": "job"
-    },
-    {
-      "source": "Remote OK",
-      "source_id": "remoteok",
-      "kind": "remoteok",
-      "title": "Content Orchestrator",
-      "url": "https://remoteok.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538",
-      "location": "",
-      "company": "Mission Inbox",
-      "published": 1798329609.0,
-      "salary": "",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": false,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 8,
-      "region": "Kaugtöö Eestist — kuulutuses ülemaailmne või Eestit hõlmav piirkond",
-      "found_at": 1798421513.0084536,
-      "category": "job"
-    },
-    {
-      "source": "OpenAI careers (direct)",
-      "source_id": "direct_openai",
-      "kind": "ashby",
-      "title": "Marketing Technology & Operations Lead, EMEA",
-      "url": "https://jobs.ashbyhq.com/openai/1b6a1087-e4fd-4cc3-8097-b3075511c184",
-      "location": "Dublin, Ireland",
-      "company": "OpenAI",
-      "published": null,
-      "salary": "",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: Dublin, Ireland — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1796704064.3030136,
-      "category": "job"
-    },
-    {
-      "source": "OpenAI careers (direct)",
-      "source_id": "direct_openai",
-      "kind": "ashby",
-      "title": "Manufacturing Optical Engineer",
-      "url": "https://jobs.ashbyhq.com/openai/495e46c2-a621-46a8-b343-392c8e64bbf4",
-      "location": "San Francisco",
-      "company": "OpenAI",
-      "published": null,
-      "salary": "",
-      "remote": true,
-      "discovery_only": false,
-      "relocation_employer": true,
-      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
-      "score": 6,
-      "region": "Kolimine pärast pakkumist: San Francisco — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
-      "found_at": 1796704064.3030136,
-      "category": "job"
-    },
-    {
-      "source": "Datadog careers (direct)",
-      "source_id": "direct_datadog",
+      "source": "Roblox careers (direct)",
+      "source_id": "direct_roblox",
       "kind": "greenhouse",
-      "title": "Senior Sales Engineer - Majors",
-      "url": "https://careers.datadoghq.com/detail/8433689?gh_jid=8433689",
-      "location": "Mexico, Remote",
-      "company": "Datadog",
+      "title": "Director, Tools & Automation, Creator Relations",
+      "url": "https://careers.roblox.com/jobs/8359458?gh_jid=8359458",
+      "location": "San Mateo, CA, United States",
+      "company": "Roblox",
       "published": null,
       "salary": "",
       "remote": false,
@@ -292,10 +198,90 @@
       "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
       "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
       "score": 6,
-      "region": "Kolimine pärast pakkumist: Mexico, Remote — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "region": "Kolimine pärast pakkumist: San Mateo, CA, United States — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1796704064.3030136,
+      "category": "job"
+    },
+    {
+      "source": "Roblox careers (direct)",
+      "source_id": "direct_roblox",
+      "kind": "greenhouse",
+      "title": "Principal Software Engineer - Communication Safety",
+      "url": "https://careers.roblox.com/jobs/8386818?gh_jid=8386818",
+      "location": "San Mateo, CA, United States",
+      "company": "Roblox",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: San Mateo, CA, United States — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1796704064.3030136,
+      "category": "job"
+    },
+    {
+      "source": "Roblox careers (direct)",
+      "source_id": "direct_roblox",
+      "kind": "greenhouse",
+      "title": "Senior Network Engineer, AI Infra",
+      "url": "https://careers.roblox.com/jobs/8440674?gh_jid=8440674",
+      "location": "San Mateo, CA, United States",
+      "company": "Roblox",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: San Mateo, CA, United States — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1796704064.3030136,
+      "category": "job"
+    },
+    {
+      "source": "Roblox careers (direct)",
+      "source_id": "direct_roblox",
+      "kind": "greenhouse",
+      "title": "Senior/Principal AI Platform Engineer, Foundation AI",
+      "url": "https://careers.roblox.com/jobs/8407613?gh_jid=8407613",
+      "location": "San Mateo, CA, United States",
+      "company": "Roblox",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: San Mateo, CA, United States — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
+      "found_at": 1796704064.3030136,
+      "category": "job"
+    },
+    {
+      "source": "Roblox careers (direct)",
+      "source_id": "direct_roblox",
+      "kind": "greenhouse",
+      "title": "Senior Software Engineer - Payments Foundation",
+      "url": "https://careers.roblox.com/jobs/8335608?gh_jid=8335608",
+      "location": "San Mateo, CA, United States",
+      "company": "Roblox",
+      "published": null,
+      "salary": "",
+      "remote": false,
+      "discovery_only": false,
+      "relocation_employer": true,
+      "experience_note": "Ambitsioonikam valik: kontrolli nõutud erialast töökogemust; AI kasutamise kestus ei asenda seda automaatselt.",
+      "geo_policy": "estonia-remote-selected-relocation-all-levels-v3",
+      "score": 6,
+      "region": "Kolimine pärast pakkumist: San Mateo, CA, United States — viisa/tööluba ja õpingutega sobivus vajavad kinnitamist",
       "found_at": 1796704064.3030136,
       "category": "job"
     }
   ],
-  "queued_candidates": 235
+  "queued_candidates": 230
 }
