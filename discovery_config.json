@@ -1,10 +1,10 @@
 {
-  "region": "estonia_remote_or_selected_employer_relocation",
-  "experience": "all_levels_including_senior",
+  "region": "estonia_remote_selected_relocation_funded_university",
+  "experience": "student_and_early_career_only_no_senior_roles",
   "max_age_days": 30,
-  "initial_alerts": 4,
-  "alerts_per_run": 5,
-  "alerts_per_day": 20,
+  "initial_alerts": 2,
+  "alerts_per_run": 1,
+  "alerts_per_day": 4,
   "sources": [
     {
       "id": "remoteok",
@@ -36,58 +36,24 @@
     },
     {
       "id": "news_fellowships",
-      "name": "Google News: AI fellowships",
+      "name": "Paid AI research fellowships and residencies",
       "kind": "news",
-      "query": "(\"AI fellowship\" OR \"AI residency\" OR \"artificial intelligence fellowship\") (applications OR apply OR open OR launch) when:14d",
-      "interval_seconds": 3600
+      "query": "(\"AI research fellowship\" OR \"machine learning research internship\" OR \"AI residency\") (undergraduate OR bachelor OR students OR early career) (stipend OR paid OR funded OR scholarship) (apply OR applications OR open OR 2027) when:30d",
+      "interval_seconds": 3600,
+      "university_program": true
     },
     {
       "id": "news_paid_training",
-      "name": "Google News: paid AI training",
+      "name": "Paid AI and software internships",
       "kind": "news",
-      "query": "(\"AI\" OR \"artificial intelligence\") (\"paid training\" OR \"paid internship\" OR \"paid fellowship\" OR \"stipend\") (apply OR applications OR hiring OR open OR launch) when:14d",
-      "interval_seconds": 3600
-    },
-    {
-      "id": "news_ai_tasks",
-      "name": "Google News: AI tasks",
-      "kind": "news",
-      "query": "(\"AI trainer\" OR \"AI evaluator\" OR \"data annotation\" OR \"AI rater\") (hiring OR jobs OR remote OR freelance) when:14d",
-      "interval_seconds": 3600
-    },
-    {
-      "id": "news_hackathons",
-      "name": "Google News: hackathons",
-      "kind": "news",
-      "query": "(AI OR tech OR coding) (hackathon OR challenge OR competition) (prize OR prizes OR register OR registration OR applications) when:14d",
-      "interval_seconds": 3600
-    },
-    {
-      "id": "news_grants",
-      "name": "Google News: open grants",
-      "kind": "news",
-      "query": "(AI OR technology OR startup) (grant OR grants OR scholarship OR accelerator) (\"applications open\" OR \"call for applications\" OR \"apply now\" OR \"open call\") when:14d",
-      "interval_seconds": 3600
-    },
-    {
-      "id": "news_bounties",
-      "name": "Google News: bounties",
-      "kind": "news",
-      "query": "(AI OR software OR \"open source\") (bounty OR bounties OR \"paid project\") (launch OR open OR apply OR announces) when:14d",
-      "interval_seconds": 3600
-    },
-    {
-      "id": "news_paid_research",
-      "name": "Google News: paid research",
-      "kind": "news",
-      "query": "(\"paid research study\" OR \"paid user testing\" OR \"paid participants\") (online OR remote OR Europe) when:14d",
+      "query": "(\"paid AI internship\" OR \"paid software internship\" OR \"AI engineering internship\" OR \"machine learning internship\") (Europe OR European OR Estonia OR remote OR worldwide) (2027 OR apply OR applications OR open) when:30d",
       "interval_seconds": 3600
     },
     {
       "id": "news_estonia",
-      "name": "Google News: Eesti",
+      "name": "Eesti AI ja tarkvarapraktikad",
       "kind": "news",
-      "query": "(tehisintellekt OR AI OR häkaton OR stipendium OR toetus) (kandideerimine OR kandideeri OR taotlusvoor OR auhinnafond OR tasustatud) when:30d",
+      "query": "(AI OR tehisintellekt OR tarkvaraarendaja OR nooremarendaja OR praktikant) (praktika OR praktikant OR junior OR arendaja) (tasustatud OR palk OR stipendium OR kandideeri) when:30d",
       "interval_seconds": 3600
     },
     {
@@ -110,54 +76,6 @@
       "kind": "hn",
       "query": "machine learning",
       "interval_seconds": 3600
-    },
-    {
-      "id": "hn_projects",
-      "name": "Hacker News: projects",
-      "kind": "hn",
-      "query": "SEEKING FREELANCER",
-      "interval_seconds": 3600
-    },
-    {
-      "id": "social_youtube",
-      "name": "Google News index: youtube",
-      "kind": "news",
-      "query": "site:youtube.com (\"AI fellowship\" OR \"paid internship\" OR \"AI hiring\" OR \"paid project\" OR \"Claude Corps\") when:14d",
-      "publisher_domain": "youtube.com",
-      "discovery_only": true,
-      "interval_seconds": 21600
-    },
-    {
-      "id": "social_x",
-      "name": "Google News index: x",
-      "kind": "news",
-      "query": "site:x.com (\"AI fellowship\" OR \"paid internship\" OR \"AI hiring\" OR \"paid project\" OR \"Claude Corps\") when:14d",
-      "publisher_domain": "x.com",
-      "discovery_only": true,
-      "interval_seconds": 21600
-    },
-    {
-      "id": "social_tiktok",
-      "name": "Google News index: tiktok",
-      "kind": "news",
-      "query": "site:tiktok.com (\"AI fellowship\" OR \"paid internship\" OR \"AI hiring\" OR \"paid project\" OR \"Claude Corps\") when:14d",
-      "publisher_domain": "tiktok.com",
-      "discovery_only": true,
-      "interval_seconds": 21600
-    },
-    {
-      "id": "news_corps",
-      "name": "Google News: paid AI programmes",
-      "kind": "news",
-      "query": "(\"Claude Corps\" OR \"AI residency\" OR \"paid AI bootcamp\" OR \"paid AI training\") (apply OR applications OR open OR launch) when:14d",
-      "interval_seconds": 3600
-    },
-    {
-      "id": "news_clients",
-      "name": "Google News: paid projects",
-      "kind": "news",
-      "query": "(\"paid project\" OR \"seeking freelancer\" OR \"otsin tegijat\") (automation OR website OR video OR AI OR koduleht) when:14d",
-      "interval_seconds": 21600
     },
     {
       "id": "direct_seb",
@@ -296,26 +214,51 @@
     },
     {
       "id": "news_estonia_jobs",
-      "name": "Eesti tööd ja praktikad",
+      "name": "Eesti nooremarendaja ja AI tööd",
       "kind": "news",
-      "query": "(nooremarendaja OR tarkvaraarendaja OR kasutajatugi OR praktikant OR praktika OR Shopify) (töö OR kandideeri OR tasustatud OR palk) when:30d",
+      "query": "(nooremarendaja OR tarkvaraarendaja OR AI OR praktikant OR praktika) (töö OR kandideeri OR tasustatud OR palk) (Python OR tarkvara OR tehisintellekt OR React) when:30d",
       "interval_seconds": 3600
     },
     {
       "id": "news_early_career",
-      "name": "Paid early-career programmes",
+      "name": "Paid early-career AI/software roles",
       "kind": "news",
-      "query": "(\"paid internship\" OR \"graduate programme\" OR \"apprenticeship\") (Estonia OR \"remote Europe\" OR \"remote worldwide\") when:30d",
+      "query": "(\"junior AI engineer\" OR \"entry level software engineer\" OR \"graduate software engineer\" OR \"early career machine learning engineer\") (hiring OR jobs OR career OR applications) (Europe OR Estonia OR remote OR worldwide) when:30d",
       "interval_seconds": 3600
     },
     {
       "id": "news_shopify",
-      "name": "Shopify and automation work",
+      "name": "Junior Shopify and technical software support roles",
       "kind": "news",
-      "query": "(Shopify OR \"technical support\" OR \"junior developer\" OR automation) (hiring OR \"paid project\") (\"remote Europe\" OR \"remote worldwide\" OR Estonia) when:30d",
+      "query": "(\"Shopify developer\" OR \"e-commerce developer\" OR \"technical support engineer\" OR \"junior software developer\") (hiring OR jobs OR paid OR salary) (Europe OR remote OR Estonia) when:30d",
+      "interval_seconds": 3600
+    },
+    {
+      "id": "news_funded_university_research",
+      "name": "Funded international AI/computer-science research programmes",
+      "kind": "news",
+      "query": "(\"summer research program\" OR \"summer research internship\" OR \"undergraduate research program\" OR \"international research internship\") (\"artificial intelligence\" OR \"computer science\" OR \"machine learning\" OR robotics OR software) (undergraduate OR bachelor OR \"international students\") (stipend OR paid OR funding OR funded OR scholarship) (2027 OR apply OR applications OR open) when:30d",
+      "university_program": true,
+      "interval_seconds": 3600
+    },
+    {
+      "id": "news_funded_exchange",
+      "name": "Funded international CS/AI research placements",
+      "kind": "news",
+      "query": "(\"funded research exchange\" OR \"undergraduate research programme\" OR \"visiting student research internship\") (\"computer science\" OR AI OR \"machine learning\" OR \"data science\") (stipend OR funded OR scholarship) (2027 OR apply OR applications OR open) when:30d",
+      "university_program": true,
+      "interval_seconds": 3600
+    },
+    {
+      "id": "direct_mistral",
+      "name": "Mistral AI careers (direct)",
+      "company": "Mistral AI",
+      "kind": "ashby",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/mistral.ai",
+      "relocation_employer": true,
       "interval_seconds": 3600
     }
   ],
-  "secondary_per_run": 1,
-  "secondary_per_day": 4
+  "secondary_per_run": 0,
+  "secondary_per_day": 0
 }
